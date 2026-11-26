@@ -2,6 +2,7 @@ import fs from 'fs';
 
 const features = JSON.parse(fs.readFileSync('data/special_features.json', 'utf-8'));
 const sustainabilityData = JSON.parse(fs.readFileSync('data/sustainability_award.json', 'utf-8'));
+const portfolioItemsCount = (JSON.parse(fs.readFileSync('data/portfolio_data.json', 'utf-8')).items || []).length.toLocaleString('en-US');
 
 function escapeHtml(str) {
   if (!str || typeof str === 'object') return '';
@@ -618,9 +619,9 @@ function createPageHtml(feat) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>${escapeHtml(feat.title)} - 徐秉鴻老師旗艦教學與永續教育專題</title>
-  <meta name="description" content="${escapeHtml(feat.subtitle)}。苗栗縣頭份市永貞國小徐秉鴻老師教學成果專題。">
+  <meta name="description" content="${escapeHtml(feat.subtitle)}。苗栗縣頭份市永貞國小徐秉鴻老師教學成果專題（全站收錄 ${portfolioItemsCount} 筆數位典藏）。">
+  <link rel="canonical" href="https://binghong-xu.github.io/stem-teacher-binghong/special-${feat.id}.html">
   <link rel="icon" href="downloads/site_assets/avatar.jpg" type="image/jpeg">
-  <link rel="stylesheet" href="css/styles.css">
   <script>
     (function() {
       var savedTheme = 'light';
@@ -630,6 +631,10 @@ function createPageHtml(feat) {
       document.documentElement.setAttribute('data-theme', savedTheme);
     })();
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
   <style>
     .article-container {
       max-width: 1180px;
@@ -777,17 +782,18 @@ function createPageHtml(feat) {
   </style>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">跳至主要內容</a>
 
   <!-- Site Header -->
   <header class="site-header">
     <div class="header-container">
       <a href="index.html" class="brand-wrapper">
         <div class="brand-avatar-container">
-          <img src="downloads/site_assets/avatar.jpg" alt="徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場" class="brand-avatar">
+          <img src="downloads/site_assets/avatar.jpg" alt="徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場" class="brand-avatar" decoding="async">
           <span class="brand-status-dot"></span>
         </div>
         <div class="brand-info">
-          <span class="brand-name">徐秉鴻 老師 <span class="brand-sust-pill">🌱 傑出永續教育人物</span></span>
+          <span class="brand-name"><span class="brand-name-text">徐秉鴻 老師</span> <span class="brand-sust-pill">🌱 傑出永續教育人物</span></span>
           <span class="brand-role">苗栗縣永貞國小 · 高師大科環所博士班 · 環境教育人員</span>
         </div>
       </a>
@@ -799,27 +805,27 @@ function createPageHtml(feat) {
 
         <!-- 三大風格切換選單 (Global Skill 3-Archetypes) -->
         <div class="relative-dropdown" id="styleSwitcherWrapper">
-          <button id="styleSwitcherBtn" class="btn-outline style-switcher-btn" title="切換成果網站三大經典風格" aria-haspopup="true" aria-expanded="false">
+          <button type="button" id="styleSwitcherBtn" class="btn-outline style-switcher-btn" title="切換成果網站三大經典風格" aria-haspopup="true" aria-expanded="false" aria-controls="styleSwitcherMenu">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 10 10 0 0 0 0-20"/></svg>
-            <span>風格 (3)</span>
+            <span>風格 <span class="style-switcher-count">(3)</span></span>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
-          <div id="styleSwitcherMenu" class="style-dropdown-menu">
-            <a href="index.html" class="style-menu-item">
+          <div id="styleSwitcherMenu" class="style-dropdown-menu" role="menu">
+            <a href="index.html" class="style-menu-item" role="menuitem">
               <span class="style-item-icon">🌍</span>
               <div class="style-item-text">
                 <span class="style-item-title">1. 永續教育 × STREAM 旗艦版</span>
-                <span class="style-item-desc">傑出永續教育人物策展與 1,144 筆成果檔案庫</span>
+                <span class="style-item-desc">傑出永續教育人物策展與 ${portfolioItemsCount} 筆成果檔案庫</span>
               </div>
             </a>
-            <a href="academic.html" class="style-menu-item">
+            <a href="academic.html" class="style-menu-item" role="menuitem">
               <span class="style-item-icon">🏛️</span>
               <div class="style-item-text">
                 <span class="style-item-title">2. 學院卓越智庫版</span>
                 <span class="style-item-desc">TSSCI 論文發表與學術研究專用</span>
               </div>
             </a>
-            <a href="literary.html" class="style-menu-item">
+            <a href="literary.html" class="style-menu-item" role="menuitem">
               <span class="style-item-icon">🌿</span>
               <div class="style-item-text">
                 <span class="style-item-title">3. 自然走讀與書香人文版</span>
@@ -829,20 +835,21 @@ function createPageHtml(feat) {
           </div>
         </div>
 
-        <button id="themeToggleBtn" class="btn-icon" title="切換深淺模式">
+        <button type="button" id="themeToggleBtn" class="btn-icon" title="切換深淺模式" aria-label="切換深淺模式">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
-        <button onclick="window.print()" class="btn-icon hide-on-mobile" title="列印此專題">
+        <button type="button" onclick="window.print()" class="btn-icon hide-on-mobile" title="列印此專題" aria-label="列印此專題">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
         </button>
       </div>
     </div>
+    <div class="scroll-progress-bar" aria-hidden="true"></div>
   </header>
 
   <!-- Article Container -->
-  <main class="article-container">
+  <main id="main-content" class="article-container">
     <div class="back-nav-row">
-      <a href="index.html" class="back-nav">&larr; 返回成果首頁（1,144 筆典藏庫）</a>
+      <a href="index.html" class="back-nav">&larr; 返回成果首頁（${portfolioItemsCount} 筆典藏庫）</a>
       <div class="special-nav-pills">
         ${navPillsHtml}
       </div>
@@ -1000,7 +1007,7 @@ function createPageHtml(feat) {
         &larr; 返回徐秉鴻老師 教學成果主網站
       </a>
       <a href="index.html#portfolio-catalog" class="btn-outline" style="padding: 0.75rem 1.75rem; font-size: 1rem;">
-        🗂️ 檢索 1,144 筆成果典藏庫
+        🗂️ 檢索 ${portfolioItemsCount} 筆成果典藏庫
       </a>
     </div>
   </main>
@@ -1050,14 +1057,35 @@ function createPageHtml(feat) {
     const ALL_EVIDENCES = ${allEvidencesJson};
 
     const themeBtn = document.getElementById('themeToggleBtn');
+    const syncSpecialThemeIcon = (theme) => {
+      if (!themeBtn) return;
+      themeBtn.innerHTML = theme === 'dark'
+        ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+        : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    };
+    syncSpecialThemeIcon(document.documentElement.getAttribute('data-theme'));
     if (themeBtn) {
       themeBtn.addEventListener('click', () => {
         const cur = document.documentElement.getAttribute('data-theme');
         const nxt = cur === 'dark' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', nxt);
+        syncSpecialThemeIcon(nxt);
         try { if (window.localStorage) window.localStorage.setItem('theme', nxt); } catch (_) {}
       });
     }
+
+    const spHeader = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => {
+      if (!spHeader) return;
+      const ratio = Math.min(1, Math.max(0, window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight)));
+      spHeader.style.setProperty('--scroll-progress', ratio.toFixed(4));
+    }, { passive: true });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && document.getElementById('specialLightbox')?.classList.contains('open')) {
+        window.closeSpecialLightbox();
+      }
+    });
 
     window.openSpecialLightbox = function(title, src, type, desc) {
       const lb = document.getElementById('specialLightbox');

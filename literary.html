@@ -5,11 +5,21 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <title>徐秉鴻老師 教學歷程 - 自然走讀、環境教育與書香人文版 | 永貞國小</title>
-  <meta name="description" content="苗栗縣永貞國小 徐秉鴻老師 自然走讀、2026台灣傑出永續教育人物獎、環境教育與圖書館閱讀推動教學歷程專屬網站－自然走讀與書香人文版。" />
+  <meta name="description" content="苗栗縣永貞國小 徐秉鴻老師 自然走讀、2026台灣傑出永續教育人物獎、環境教育與圖書館閱讀推動教學歷程專屬網站－自然走讀與書香人文版（共 1,157 筆數位典藏）。" />
+  <link rel="canonical" href="https://binghong-xu.github.io/stem-teacher-binghong/literary.html" />
   <link rel="icon" href="downloads/site_assets/avatar.jpg" type="image/jpeg">
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage ? window.localStorage.getItem('theme') : null;
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+      } catch (_) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@400;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@400;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/theme-utilities.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <style>
@@ -36,18 +46,19 @@
   </style>
 </head>
 
-<body class="bg-sand-50 min-h-screen flex flex-col text-stone-800 antialiased selection:bg-forest-700 selection:text-white">
+<body class="literary-page bg-sand-50 min-h-screen flex flex-col text-stone-800 antialiased selection:bg-forest-700 selection:text-white">
+  <a href="#main-content" class="skip-link">跳至主要內容</a>
 
   <!-- 頂部導覽列 (RWD 響應式支援手機/平板抽屜選單) -->
-  <header class="site-header" id="siteHeader">
+  <header class="site-header has-sust-nav" id="siteHeader">
     <div class="header-container">
       <a href="#hero" class="brand-wrapper" aria-label="回到頁首">
         <div class="brand-avatar-container">
-          <img src="downloads/site_assets/avatar.jpg" alt="徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場" class="brand-avatar">
+          <img src="downloads/site_assets/avatar.jpg" alt="徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場" class="brand-avatar" decoding="async">
           <span class="brand-status-dot" title="環境部認證環境教育人員 · 2026台灣傑出永續教育人物參選典範"></span>
         </div>
         <div class="brand-info">
-          <span class="brand-name serif-font">徐秉鴻 自然走讀與書香人文 <span class="brand-sust-pill">🌿 走讀人文版</span></span>
+          <span class="brand-name serif-font"><span class="brand-name-text">徐秉鴻 自然走讀與書香人文</span> <span class="brand-sust-pill">🌿 走讀人文版</span></span>
           <span class="brand-role">苗栗縣永貞國小 · 2026 台灣傑出永續教育人物</span>
         </div>
       </a>
@@ -64,31 +75,31 @@
           <span>📚 晨讀 MSSR 與走讀</span>
         </a>
         <a href="#portfolio-catalog" class="btn-outline hide-on-mobile">
-          <span>🗂️ 數位典藏 (1,144)</span>
+          <span>🗂️ 數位典藏 (<span data-count="items">1,157</span>)</span>
         </a>
 
         <!-- 三大風格切換選單 -->
         <div class="relative-dropdown" id="styleSwitcherWrapper">
-          <button type="button" id="styleSwitcherBtn" class="btn-outline style-switcher-btn" aria-label="切換版型風格">
-            <span>🌿 風格 (3)</span>
+          <button type="button" id="styleSwitcherBtn" class="btn-outline style-switcher-btn" aria-label="切換版型風格" aria-haspopup="true" aria-expanded="false" aria-controls="styleSwitcherMenu">
+            <span>🌿 風格 <span class="style-switcher-count">(3)</span></span>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
-          <div id="styleSwitcherMenu" class="style-dropdown-menu">
-            <a href="index.html" class="style-menu-item">
+          <div id="styleSwitcherMenu" class="style-dropdown-menu" role="menu">
+            <a href="index.html" class="style-menu-item" role="menuitem">
               <span class="style-item-icon">🌍</span>
               <div class="style-item-text">
                 <span class="style-item-title">1. 永續教育 × STREAM 旗艦版</span>
-                <span class="style-item-desc">傑出永續教育人物策展與 1,144 筆檢索庫</span>
+                <span class="style-item-desc">傑出永續教育人物策展與 <span data-count="items">1,157</span> 筆檢索庫</span>
               </div>
             </a>
-            <a href="academic.html" class="style-menu-item">
+            <a href="academic.html" class="style-menu-item" role="menuitem">
               <span class="style-item-icon">🏛️</span>
               <div class="style-item-text">
                 <span class="style-item-title">2. 學院卓越智庫版</span>
                 <span class="style-item-desc">TSSCI 論文發表與學術研究專用</span>
               </div>
             </a>
-            <a href="literary.html" class="style-menu-item active">
+            <a href="literary.html" class="style-menu-item active" role="menuitem">
               <span class="style-item-icon">🌿</span>
               <div class="style-item-text">
                 <span class="style-item-title">3. 自然走讀與書香人文版</span>
@@ -99,20 +110,23 @@
           </div>
         </div>
 
-        <button id="printBtn" class="btn-icon hide-on-mobile" title="列印或另存 PDF">
+        <button type="button" id="printBtn" class="btn-icon hide-on-mobile" title="列印或另存 PDF" aria-label="列印或另存 PDF">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
         </button>
-        <button id="themeToggleBtn" class="btn-icon" title="切換深淺模式">
+        <button type="button" id="themeToggleBtn" class="btn-icon" title="切換深淺模式" aria-label="切換深淺模式">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
 
         <!-- 行動端導覽選單按鈕 -->
-        <button id="mobileMenuBtn" class="btn-icon show-on-mobile" aria-label="展開行動端導覽選單" title="專題與章節選單">
+        <button type="button" id="mobileMenuBtn" class="btn-icon show-on-mobile" aria-label="展開行動端導覽選單" aria-expanded="false" aria-controls="mobileNavMenu" title="專題與章節選單">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
+    <div class="scroll-progress-bar" aria-hidden="true"></div>
   </header>
+
+  <div id="mobileNavBackdrop" class="mobile-nav-backdrop" aria-hidden="true"></div>
 
   <!-- 行動端下拉抽屜選單 -->
   <nav id="mobileNavMenu" class="mobile-nav-menu" style="display: none;" aria-label="行動端選單">
@@ -135,7 +149,7 @@
         <span>&rarr;</span>
       </a>
       <a href="#portfolio-catalog" class="mobile-nav-link" onclick="window.closeMobileNav()">
-        <span>🗂️ 檢索 1,144 筆成果檔案庫</span>
+        <span>🗂️ 檢索 <span data-count="items">1,157</span> 筆成果檔案庫</span>
         <span>&rarr;</span>
       </a>
 
@@ -156,7 +170,7 @@
   </nav>
 
   <!-- 主內容 -->
-  <main class="flex-grow pt-8 pb-16 space-y-12 sm:space-y-16">
+  <main id="main-content" class="flex-grow pt-8 pb-16 space-y-12 sm:space-y-16">
     
     <!-- 自然走讀與書香人文 Hero -->
     <section id="hero" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -188,7 +202,7 @@
             </div>
 
             <p class="text-sm sm:text-base text-stone-700 leading-relaxed max-w-3xl font-medium">
-              國立高雄師範大學科學教育暨環境教育研究所博士班在讀。現任苗栗縣永貞國小專任教師兼圖書館閱讀推動教師、文書組長，兼任苗栗縣國際教育中心專業工作人員（2025迄今）。深耕中港溪流域走讀、多肉植物氣候行動、明日閱讀 MSSR 晨讀與跨國文化共學，全站完整典藏 9 大領域 43 向度共 1,144 筆真實教學紀錄。
+              國立高雄師範大學科學教育暨環境教育研究所博士班在讀。現任苗栗縣永貞國小專任教師兼圖書館閱讀推動教師、文書組長，兼任苗栗縣國際教育中心專業工作人員（2025迄今）。深耕中港溪流域走讀、多肉植物氣候行動、明日閱讀 MSSR 晨讀與跨國文化共學，全站完整典藏 9 大領域 <span data-count="sections">43</span> 向度共 <span data-count="items">1,157</span> 筆真實教學紀錄。
             </p>
 
             <div class="flex flex-wrap gap-3 pt-2">
@@ -196,17 +210,17 @@
                 🌱 閱讀「傑出永續教育人物」完整事蹟與 99 項佐證
               </a>
               <a href="#portfolio-catalog" class="px-5 py-3 rounded-xl bg-amber-700 hover:bg-amber-800 text-white font-bold text-xs sm:text-sm shadow-md transition-all">
-                🗂️ 探索 1,144 筆走讀與教學典藏
+                🗂️ 探索 <span data-count="items">1,157</span> 筆走讀與教學典藏
               </a>
             </div>
           </div>
 
           <div class="lg:col-span-4">
             <div class="p-4 rounded-2xl bg-forest-50 border border-forest-100 space-y-3 text-center">
-              <img src="downloads/site_assets/avatar.jpg" alt="徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場" class="w-full object-cover rounded-xl shadow-sm" style="aspect-ratio: 1 / 1;" />
+              <img src="downloads/site_assets/avatar.jpg" alt="徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場" class="w-full object-cover rounded-xl shadow-sm" style="aspect-ratio: 1 / 1;" decoding="async" />
               <div class="grid grid-cols-2 gap-2 text-center pt-1">
                 <div class="p-2.5 rounded-xl bg-white border border-forest-100">
-                  <span class="text-xl font-black text-forest-700 font-mono">1,144</span>
+                  <span class="text-xl font-black text-forest-700 font-mono" data-count="items">1,157</span>
                   <p class="text-[11px] text-stone-600 font-bold">數位典藏檔案</p>
                 </div>
                 <div class="p-2.5 rounded-xl bg-white border border-forest-100">
@@ -286,13 +300,13 @@
       </div>
     </section>
 
-    <!-- 歷程成果即時檢索庫 (與 js/app.js 完整連動，支援 1,140 筆與 9 大領域) -->
+    <!-- 歷程成果即時檢索庫 (與 js/app.js 完整連動，支援 1,157 筆與 9 大領域) -->
     <section class="main-container" id="portfolio-catalog">
       <div class="section-header" style="margin-bottom: 1.25rem;">
         <div>
           <span class="text-xs font-bold text-forest-700 uppercase tracking-wider">Fieldwork, Reading & Sustainability Archive</span>
-          <h2 class="text-2xl sm:text-3xl font-black text-forest-800 serif-font mt-1">走讀、閱讀與永續教育數位典藏庫（1,144 筆）</h2>
-          <p class="text-xs sm:text-sm text-stone-600 mt-1">涵蓋「永續教育與SDGs、個人簡歷、跨領域美感、多元活動、公開課程、素養評量、閱讀推動、多肉永續、科學探究」9 大領域 43 個專業向度。</p>
+          <h2 class="text-2xl sm:text-3xl font-black text-forest-800 serif-font mt-1">走讀、閱讀與永續教育數位典藏庫（<span data-count="items">1,157</span> 筆）</h2>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1">涵蓋「永續教育與SDGs、個人資歷、專業證照、競賽獲獎、學術著作、研究執行、媒體報導、多元展能、美感教育」9 大領域 <span data-count="sections">43</span> 個專業向度。</p>
         </div>
       </div>
 
@@ -321,8 +335,9 @@
         <div class="search-filter-bar">
           <div class="search-box-wrapper">
             <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="text" id="searchInput" class="search-input" placeholder="即時搜尋 1,144 筆典藏：例如「走讀」、「閱讀」、「多肉」、「SDGs」、「佐證 3-01」...">
-            <button id="searchClearBtn" class="search-clear-btn" title="清除搜尋">&times;</button>
+            <input type="text" id="searchInput" class="search-input" placeholder="即時搜尋 1,157 筆典藏：例如「走讀」、「閱讀」、「多肉」、「SDGs」、「佐證 3-01」...">
+            <kbd class="search-kbd-hint" title="按 / 鍵快速搜尋">/</kbd>
+            <button type="button" id="searchClearBtn" class="search-clear-btn" title="清除搜尋">&times;</button>
           </div>
 
           <div class="filter-actions">
@@ -369,9 +384,12 @@
 
         <!-- Results Count Info -->
         <div class="results-meta">
-          <div id="resultsCount" class="results-count">載入中...</div>
+          <div style="display: flex; flex-direction: column; gap: 0.45rem;">
+            <div id="resultsCount" class="results-count">載入中...</div>
+            <div id="activeFiltersBar" class="active-filters-bar" style="display: none;"></div>
+          </div>
           <div style="display: flex; gap: 0.5rem; align-items: center;">
-            <button class="btn-outline" style="padding: 0.35rem 0.85rem; font-size: 0.8rem;" onclick="window.clearAllFilters()">重設篩選</button>
+            <button type="button" class="btn-outline" style="padding: 0.35rem 0.85rem; font-size: 0.8rem;" onclick="window.clearAllFilters()">重設篩選</button>
           </div>
         </div>
       </div>
@@ -448,7 +466,7 @@
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
 </body>
 </html>

@@ -23,7 +23,8 @@ const server = http.createServer((req, res) => {
   if (reqPath === '/' || reqPath === '') reqPath = '/index.html';
 
   let filePath;
-  const stemArtBase = path.resolve(process.cwd(), '..', 'yongzhen-stem-art');
+  const localStemArt = path.resolve(process.cwd(), 'yongzhen-stem-art');
+  const stemArtBase = fs.existsSync(localStemArt) ? localStemArt : path.resolve(process.cwd(), '..', 'yongzhen-stem-art');
 
   if (reqPath === '/yongzhen-stem-art') {
     res.writeHead(302, { Location: '/yongzhen-stem-art/' });
@@ -95,7 +96,9 @@ function startServer(port) {
     console.log(`  瀏覽網址：${url}`);
     console.log(`  按 Ctrl + C 可停止伺服器`);
     console.log(`====================================================`);
-    exec(`start ${url}`);
+    if (!process.argv.includes('--no-open') && !process.env.NO_OPEN) {
+      exec(`start ${url}`);
+    }
   }).on('error', (err) => {
     if (err.code === 'EADDRINUSE') {
       console.log(`連接埠 ${port} 已被佔用，嘗試連接埠 ${port + 1}...`);

@@ -1,4 +1,6 @@
-# 徐秉鴻老師－教學成果與「2026 台灣傑出永續教育人物」數位典藏庫
+# 徐秉鴻老師－教學成果與「2026 台灣傑出永續教育人物」數位典藏庫（stem-teacher-binghong 旗艦優化版）
+
+> 🌐 **線上發佈網址**：https://binghong-xu.github.io/stem-teacher-binghong/
 
 本專案完整收錄**徐秉鴻老師（苗栗縣頭份市永貞國民小學專任教師、國立高雄師範大學科學教育暨環境教育研究所博士班研究生、環境部認證環境教育人員）**之所有教學成果、**「2026 台灣傑出永續教育人物獎（學校教育類）」**完整送審實證（5 份官方審查 PDF、五大評選構面、99 項編號佐證資料、17 項代表性獲獎紀錄）、**93 場 UN SDGs 活動紀實相簿（823 件現場照片與社群紀錄）**、TSSCI 核心期刊論文、全國科學探究競賽雙料第一名、2026明日閱讀典範學校與跨領域美感標竿學校紀錄，打造現代化、高互動、響應式且 **100% 支援本機離線瀏覽**的旗艦數位典藏網站。
 
@@ -6,23 +8,24 @@
 
 ## 🌟 典藏與成果概況
 
-- **收錄成果總數**：**1,143 筆**（100% 具備本機高清預覽圖與本地附件）
+- **收錄成果總數**：**1,157 筆**（動態同步計數，100% 具備本機高清預覽圖與本地附件）
 - **涵蓋專業向度**：**43 個專業章節**
-- **歸納核心領域**：**9 大主題領域**（含新增 `🌍 永續教育與SDGs` 頂層分類）
+- **歸納核心領域**：**9 大主題領域**（含 `🌍 永續教育與SDGs` 頂層分類）
 - **教學成果四大核心專區**：
   1. 🌱 **永續教育**（2026 台灣傑出永續教育人物・五大構面 × UN SDGs 17 指標）
   2. 🎓 **教育實習**（教育部實習績優獎＆師資培育傳承）
   3. 🎨 **美感教育**（教育部跨領域美感卓越領航計畫標竿學校）
   4. 📚 **閱讀教育**（2026明日閱讀典範學校・MSSR 身教晨讀與識字金銀島）
-- **六大教學紀錄精粹（Bento Grid 2.0 旗艦專題）**：
-  - [`special-sustainability.html`](special-sustainability.html)：🌍 **【傑出永續教育人物】科學探究 × 美感閱讀 × SDGs 跨域實踐**（新增！）
+- **七大教學紀錄精粹（Bento Grid 2.0 旗艦專題）**：
+  - [`special-sustainability.html`](special-sustainability.html)：🌍 **【傑出永續教育人物】科學探究 × 美感閱讀 × SDGs 跨域實踐**
   - [`special-science.html`](special-science.html)：🔬 **【生活探究 × 全國稱冠】香蕉假莖與生活仿生科學探究**
+  - [`special-learning_map.html`](special-learning_map.html)：🗺️ **【多元展能 × 全人綻放】永貞六甲多元智能 × SDGs 永續學習地圖**
   - [`special-succulent.html`](special-succulent.html)：🌵 **【多肉植療 × 跨域尋儒】校本特色課程探究**
   - [`special-aesthetic.html`](special-aesthetic.html)：🎨 **【跨領域美感卓越領航】幾何美學與生活探究**
   - [`special-reading.html`](special-reading.html)：📖 **【閱讀深耕 × 適性科技】圖推教師與「識字金銀島」實踐**
   - [`special-international.html`](special-international.html)：🏮 **【在地文化 × 國際接軌】「紅磚窗外有世界」蘆竹湳古厝國際教育**
-- **三大經典視覺風格自由切換**：
-  1. [`index.html`](index.html)：🔬 **STEAM 跨域與永續旗艦版**（支援深／淺色主題切換）
+- **三大經典視覺風格自由切換（全版型完整支援深／淺色主題）**：
+  1. [`index.html`](index.html)：🔬 **永續教育 × STREAM 旗艦版**
   2. [`academic.html`](academic.html)：🏛️ **學院卓越智庫版**
   3. [`literary.html`](literary.html)：🌿 **自然走讀與書香人文版**
 
