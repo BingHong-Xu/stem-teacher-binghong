@@ -7456,7 +7456,7 @@ body.modal-open .quick-jump-dock {
   pointer-events: none;
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1600px) {
   .quick-jump-dock {
     right: auto;
     left: 50%;
