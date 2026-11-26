@@ -346,8 +346,8 @@
         <div style="margin: 0.65rem 0 0.25rem; padding: 0.6rem 0.75rem; background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
           <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-main); flex: 1; min-width: 160px;">${escapeHtml(primaryDoc.shortLabel || primaryDoc.title)}</span>
           <div style="display: flex; gap: 0.4rem;">
-            <button type="button" class="btn-primary" style="padding: 0.28rem 0.65rem; font-size: 0.75rem;" onclick="window.previewSpotlightDoc('${escapeHtml(primaryDoc.title)}', '${primaryDoc.path}', '', 'pdf')">預覽 PDF</button>
-            <a href="${primaryDoc.path}" download class="btn-outline" style="padding: 0.28rem 0.6rem; font-size: 0.75rem;">下載</a>
+            <button type="button" class="btn-primary" style="padding: 0.35rem 0.72rem; font-size: 0.78rem;" onclick="window.previewSpotlightDoc('${escapeHtml(primaryDoc.title)}', '${primaryDoc.path}', '', 'pdf', '${primaryDoc.previewImage || ''}')">預覽 PDF</button>
+            <a href="${primaryDoc.path}" download class="btn-outline" style="padding: 0.35rem 0.68rem; font-size: 0.78rem;">下載</a>
           </div>
         </div>
       ` : '';
@@ -2286,6 +2286,8 @@
     if (isPdf) {
       const pdfSrc = item.localFile || item.fileUrl;
       const onlinePdfUrl = item.fileUrl || '';
+      const isMobileViewport = (window.matchMedia && window.matchMedia('(max-width: 768px)').matches) || document.documentElement.clientWidth <= 768;
+      const pdfCoverImg = (item.previewImage && !item.previewImage.toLowerCase().endsWith('.pdf')) ? item.previewImage : '';
       viewerContent = `
         <div class="pdf-viewer-wrapper">
           <div class="pdf-viewer-toolbar">
@@ -2294,17 +2296,26 @@
               <span>📄 PDF 成果檔案預覽器</span>
             </div>
             <div class="pdf-toolbar-actions">
-              ${onlinePdfUrl ? `<button class="pdf-toolbar-btn" onclick="window.togglePdfEngine('${escapeHtml(pdfSrc)}', '${escapeHtml(onlinePdfUrl)}')" title="若無法載入，點此切換 Google 雲端預覽器">🔄 切換預覽引擎</button>` : ''}
-              <button class="pdf-toolbar-btn" onclick="window.toggleModalFullscreen()" title="切換全螢幕沉浸閱讀模式">⛶ 全螢幕</button>
-              <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="pdf-toolbar-btn" title="在新分頁開啟完整 PDF">↗ 新分頁</a>
+              ${(!isMobileViewport && onlinePdfUrl) ? `<button class="pdf-toolbar-btn" onclick="window.togglePdfEngine('${escapeHtml(pdfSrc)}', '${escapeHtml(onlinePdfUrl)}')" title="若無法載入，點此切換 Google 雲端預覽器">🔄 切換預覽引擎</button>` : ''}
+              ${!isMobileViewport ? `<button class="pdf-toolbar-btn" onclick="window.toggleModalFullscreen()" title="切換全螢幕沉浸閱讀模式">⛶ 全螢幕</button>` : ''}
+              <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="pdf-toolbar-btn" title="在新分頁開啟完整 PDF">↗ 新分頁開啟</a>
               <a href="${pdfSrc}" download="${item.fileName || 'document.pdf'}" class="pdf-toolbar-btn btn-accent" title="下載 PDF 原始檔">💾 下載 PDF</a>
             </div>
           </div>
-          <div class="pdf-mobile-fallback-bar">
-            <span>📱 若行動裝置或 Google Sites 內嵌視窗無法直接捲動多頁 PDF：</span>
-            <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="pdf-mobile-open-btn">↗ 點此於新分頁開啟高畫質完整 PDF</a>
+          <div class="pdf-mobile-card">
+            ${pdfCoverImg ? `<img src="${pdfCoverImg}" alt="${escapeHtml(itemTitle)}" style="max-width: 100%; max-height: 32vh; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);" onerror="this.remove()">` : `<div style="font-size: 2.4rem; line-height: 1;">📕</div>`}
+            <div style="font-size: 0.84rem; color: var(--text-muted); line-height: 1.5;">行動裝置建議使用系統內建閱讀器開啟完整多頁高畫質 PDF：</div>
+            <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; max-width: 320px; justify-content: center; min-height: 44px; font-size: 0.9rem;">↗ 開啟高畫質完整 PDF 全文</a>
           </div>
-          <iframe id="activePdfIframe" src="${pdfSrc}#toolbar=1&navpanes=0" class="modal-viewer-pdf" title="${escapeHtml(item.headline)}" allowfullscreen></iframe>
+          ${isMobileViewport ? '' : `
+            <div class="pdf-desktop-embed">
+              <div class="pdf-mobile-fallback-bar">
+                <span>💡 若內嵌視窗無法直接捲動多頁 PDF：</span>
+                <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="pdf-mobile-open-btn">↗ 點此於新分頁開啟高畫質完整 PDF</a>
+              </div>
+              <iframe id="activePdfIframe" src="${pdfSrc}#toolbar=1&navpanes=0" class="modal-viewer-pdf" title="${escapeHtml(item.headline)}" allowfullscreen></iframe>
+            </div>
+          `}
         </div>
       `;
     } else if (item.mediaType === 'image') {
@@ -2728,7 +2739,7 @@
           window.focusCatalogSearch();
         }
       }
-    });
+    }, true);
 
     window.addEventListener('scroll', () => {
       if (window.scrollY > 300) {
@@ -2736,7 +2747,7 @@
       } else {
         el.backToTopBtn?.classList.remove('visible');
       }
-    });
+    }, { passive: true });
 
     el.backToTopBtn?.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -3013,7 +3024,7 @@
     printWindow.document.close();
   };
 
-  window.previewSpotlightDoc = function (title, path, onlineUrl, explicitType) {
+  window.previewSpotlightDoc = function (title, path, onlineUrl, explicitType, coverImgUrl) {
     const isPdf = explicitType === 'pdf' || (path || '').toLowerCase().endsWith('.pdf') || (onlineUrl || '').toLowerCase().includes('.pdf');
     
     el.modalSectionBadge.textContent = '🌟 旗艦教學與永續教育專題 · 官方原件預覽';
@@ -3023,6 +3034,8 @@
     
     if (isPdf) {
       const pdfSrc = path || onlineUrl;
+      const isMobileViewport = (window.matchMedia && window.matchMedia('(max-width: 768px)').matches) || document.documentElement.clientWidth <= 768;
+      const guessedCover = coverImgUrl || (pdfSrc && pdfSrc.includes('YES601') ? 'downloads/feature_photos/sdgs_learning_map_outer.jpg' : ((pdfSrc && pdfSrc.startsWith('downloads/attachments/') && pdfSrc.toLowerCase().endsWith('.pdf')) ? pdfSrc.replace(/\.pdf$/i, '_cover.jpg') : ''));
       viewerContent = `
         <div class="pdf-viewer-wrapper">
           <div class="pdf-viewer-toolbar">
@@ -3031,17 +3044,26 @@
               <span>📄 PDF 成果檔案預覽器</span>
             </div>
             <div class="pdf-toolbar-actions">
-              ${onlineUrl ? `<button class="pdf-toolbar-btn" onclick="window.togglePdfEngine('${escapeHtml(pdfSrc)}', '${escapeHtml(onlineUrl)}')">🔄 切換預覽引擎</button>` : ''}
-              <button class="pdf-toolbar-btn" onclick="window.toggleModalFullscreen()">⛶ 全螢幕</button>
-              <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="pdf-toolbar-btn">↗ 新分頁</a>
+              ${(!isMobileViewport && onlineUrl) ? `<button class="pdf-toolbar-btn" onclick="window.togglePdfEngine('${escapeHtml(pdfSrc)}', '${escapeHtml(onlineUrl)}')">🔄 切換預覽引擎</button>` : ''}
+              ${!isMobileViewport ? `<button class="pdf-toolbar-btn" onclick="window.toggleModalFullscreen()">⛶ 全螢幕</button>` : ''}
+              <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="pdf-toolbar-btn">↗ 新分頁開啟</a>
               <a href="${pdfSrc}" download="${escapeHtml(title)}.pdf" class="pdf-toolbar-btn btn-accent">💾 下載 PDF</a>
             </div>
           </div>
-          <div class="pdf-mobile-fallback-bar">
-            <span>📱 若行動裝置或 Google Sites 內嵌視窗無法直接捲動多頁 PDF：</span>
-            <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="pdf-mobile-open-btn">↗ 點此於新分頁開啟高畫質完整 PDF</a>
+          <div class="pdf-mobile-card">
+            ${guessedCover ? `<img src="${guessedCover}" alt="${escapeHtml(title)}" style="max-width: 100%; max-height: 32vh; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);" onerror="this.remove()">` : `<div style="font-size: 2.4rem; line-height: 1;">📕</div>`}
+            <div style="font-size: 0.84rem; color: var(--text-muted); line-height: 1.5;">行動裝置建議使用系統內建閱讀器開啟完整多頁高畫質 PDF：</div>
+            <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; max-width: 320px; justify-content: center; min-height: 44px; font-size: 0.9rem;">↗ 開啟高畫質完整 PDF 全文</a>
           </div>
-          <iframe id="activePdfIframe" src="${pdfSrc}#toolbar=1&navpanes=0" class="modal-viewer-pdf" title="${escapeHtml(title)}" allowfullscreen></iframe>
+          ${isMobileViewport ? '' : `
+            <div class="pdf-desktop-embed">
+              <div class="pdf-mobile-fallback-bar">
+                <span>💡 若內嵌視窗無法直接捲動多頁 PDF：</span>
+                <a href="${pdfSrc}" target="_blank" rel="noopener noreferrer" class="pdf-mobile-open-btn">↗ 點此於新分頁開啟高畫質完整 PDF</a>
+              </div>
+              <iframe id="activePdfIframe" src="${pdfSrc}#toolbar=1&navpanes=0" class="modal-viewer-pdf" title="${escapeHtml(title)}" allowfullscreen></iframe>
+            </div>
+          `}
         </div>
       `;
     } else {

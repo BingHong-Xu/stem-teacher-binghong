@@ -700,12 +700,23 @@
       document.getElementById('slTitle').textContent = title;
       const viewer = document.getElementById('slViewer');
       if (type === 'pdf' || (src || '').toLowerCase().endsWith('.pdf')) {
+        var isMob = window.matchMedia && window.matchMedia('(max-width: 768px)').matches;
+        var coverGuess = (src && src.indexOf('YES601') !== -1)
+          ? 'downloads/feature_photos/sdgs_learning_map_outer.jpg'
+          : ((src && src.indexOf('downloads/attachments/') === 0 && src.toLowerCase().endsWith('.pdf')) ? src.replace(/.pdf$/i, '_cover.jpg') : '');
         viewer.innerHTML = '<div class="pdf-viewer-wrapper">' +
-          '<div class="pdf-mobile-fallback-bar">' +
-            '<span>📱 若行動裝置或 Google Sites 內嵌視窗無法直接捲動多頁 PDF：</span>' +
-            '<a href="' + src + '" target="_blank" rel="noopener noreferrer" class="pdf-mobile-open-btn">↗ 點此於新分頁開啟高畫質完整 PDF</a>' +
+          '<div class="pdf-mobile-card">' +
+            (coverGuess ? '<img src="' + coverGuess + '" alt="' + title + '" style="max-width:100%;max-height:32vh;object-fit:contain;border-radius:8px;border:1px solid var(--border);" onerror="this.remove()">' : '<div style="font-size:2.4rem;">📕</div>') +
+            '<div style="font-size:0.84rem;color:var(--text-muted);">行動裝置建議使用系統閱讀器開啟完整多頁 PDF：</div>' +
+            '<a href="' + src + '" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%;max-width:320px;justify-content:center;min-height:44px;">↗ 開啟高畫質完整 PDF 全文</a>' +
           '</div>' +
-          '<iframe src="' + src + '#toolbar=1" class="modal-viewer-pdf" style="width:100%;height:70vh;border:none;"></iframe>' +
+          (isMob ? '' : '<div class="pdf-desktop-embed">' +
+            '<div class="pdf-mobile-fallback-bar">' +
+              '<span>💡 若內嵌視窗無法直接捲動多頁 PDF：</span>' +
+              '<a href="' + src + '" target="_blank" rel="noopener noreferrer" class="pdf-mobile-open-btn">↗ 點此於新分頁開啟高畫質完整 PDF</a>' +
+            '</div>' +
+            '<iframe src="' + src + '#toolbar=1" class="modal-viewer-pdf" style="width:100%;height:70vh;border:none;"></iframe>' +
+          '</div>') +
         '</div>';
       } else {
         viewer.innerHTML = '<div class="photo-viewer-wrapper"><div class="photo-viewer-stage"><img src="' + src + '" alt="' + title + '" class="photo-viewer-img"></div></div>';

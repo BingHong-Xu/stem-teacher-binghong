@@ -50,7 +50,7 @@
   <a href="#main-content" class="skip-link">跳至主要內容</a>
 
   <!-- 頂部導覽列 (RWD 響應式支援手機/平板抽屜選單) -->
-  <header class="site-header has-sust-nav" id="siteHeader">
+  <header class="site-header has-sust-nav has-short-brand" id="siteHeader">
     <div class="header-container">
       <a href="#hero" class="brand-wrapper" aria-label="回到頁首">
         <div class="brand-avatar-container">
@@ -58,7 +58,7 @@
           <span class="brand-status-dot" title="環境部認證環境教育人員 · 2026台灣傑出永續教育人物參選典範"></span>
         </div>
         <div class="brand-info">
-          <span class="brand-name serif-font"><span class="brand-name-text">徐秉鴻 自然走讀與書香人文</span> <span class="brand-sust-pill">🌿 走讀人文版</span></span>
+          <span class="brand-name serif-font"><span class="brand-name-text"><span class="brand-full-desktop">徐秉鴻 自然走讀與書香人文</span><span class="brand-short-mobile">徐秉鴻 走讀</span></span> <span class="brand-sust-pill">🌿 走讀人文版</span></span>
           <span class="brand-role">苗栗縣永貞國小 · 2026 台灣傑出永續教育人物</span>
         </div>
       </a>
@@ -174,7 +174,7 @@
     
     <!-- 自然走讀與書香人文 Hero -->
     <section id="hero" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="nature-card p-6 sm:p-10 relative overflow-hidden bg-gradient-to-br from-white via-[#fcfaf5] to-forest-50/70 border border-forest-100">
+      <div class="nature-card p-4 sm:p-10 relative overflow-hidden bg-gradient-to-br from-white via-[#fcfaf5] to-forest-50/70 border border-forest-100">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-8 space-y-4 sm:space-y-5">
             <div class="flex flex-wrap items-center gap-2">
@@ -461,8 +461,17 @@
     </div>
   </div>
 
+  <nav id="quickJumpDock" class="quick-jump-dock" style="--dock-cols: 5;" aria-label="章節快速導覽">
+    <a href="#hero" class="quick-jump-btn is-active" data-target="hero" title="回到頁首總覽"><span class="qj-ico">🏠</span><span class="qj-txt">總覽</span></a>
+    <a href="#sustainability-nature" class="quick-jump-btn" data-target="sustainability-nature" title="跳至五大永續走讀"><span class="qj-ico">🌍</span><span class="qj-txt">走讀</span></a>
+    <a href="#mssr" class="quick-jump-btn" data-target="mssr" title="跳至晨讀 MSSR 與植癒"><span class="qj-ico">📚</span><span class="qj-txt">晨讀</span></a>
+    <a href="#portfolio-catalog" class="quick-jump-btn" data-target="portfolio-catalog" title="跳至 1,157 筆檢索庫"><span class="qj-ico">🗂️</span><span class="qj-txt">典藏</span></a>
+    <div class="quick-jump-divider" aria-hidden="true"></div>
+    <button type="button" class="quick-jump-btn" onclick="window.focusCatalogSearch()" title="即時關鍵字搜尋 (快捷鍵 /)"><span class="qj-ico">🔍</span><span class="qj-txt">搜尋</span></button>
+  </nav>
+
   <!-- Back to Top Button -->
-  <button id="backToTopBtn" class="back-to-top" title="回到頂部">
+  <button type="button" id="backToTopBtn" class="back-to-top" title="回到頂部" aria-label="回到頂部">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 

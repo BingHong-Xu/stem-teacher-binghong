@@ -31,7 +31,7 @@
   <a href="#main-content" class="skip-link">跳至主要內容</a>
 
   <!-- 學院頂部導覽列 (RWD 響應式支援手機/平板抽屜選單) -->
-  <header class="site-header has-sust-nav" id="siteHeader">
+  <header class="site-header has-sust-nav has-short-brand" id="siteHeader">
     <div class="header-container">
       <a href="#hero" class="brand-wrapper" aria-label="回到頁首">
         <div class="brand-avatar-container">
@@ -39,7 +39,7 @@
           <span class="brand-status-dot" title="環境部認證環境教育人員 · 2026台灣傑出永續教育人物參選典範"></span>
         </div>
         <div class="brand-info">
-          <span class="brand-name academic-serif"><span class="brand-name-text">徐秉鴻 學術研究智庫</span> <span class="brand-sust-pill">🏛️ 學院智庫版</span></span>
+          <span class="brand-name academic-serif"><span class="brand-name-text"><span class="brand-full-desktop">徐秉鴻 學術研究智庫</span><span class="brand-short-mobile">徐秉鴻 智庫</span></span> <span class="brand-sust-pill">🏛️ 學院智庫版</span></span>
           <span class="brand-role">高師大科環所博士生 · 2026 台灣傑出永續教育人物</span>
         </div>
       </a>
@@ -256,7 +256,7 @@
           </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
           <div class="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1.5">
             <span class="text-xs font-bold text-emerald-400">第一構面 (19項佐證)</span>
             <h3 class="font-bold text-sm text-white">永續教育理念與班級經營</h3>
@@ -561,8 +561,18 @@
     </div>
   </div>
 
+  <nav id="quickJumpDock" class="quick-jump-dock" style="--dock-cols: 6;" aria-label="章節快速導覽">
+    <a href="#hero" class="quick-jump-btn is-active" data-target="hero" title="回到頁首總覽"><span class="qj-ico">🏠</span><span class="qj-txt">總覽</span></a>
+    <a href="#sustainability-academic" class="quick-jump-btn" data-target="sustainability-academic" title="跳至永續五大構面"><span class="qj-ico">🌍</span><span class="qj-txt">永續</span></a>
+    <a href="#publications" class="quick-jump-btn" data-target="publications" title="跳至期刊論文"><span class="qj-ico">📄</span><span class="qj-txt">論文</span></a>
+    <a href="#honors" class="quick-jump-btn" data-target="honors" title="跳至 17 項榮譽"><span class="qj-ico">🏆</span><span class="qj-txt">榮譽</span></a>
+    <a href="#portfolio-catalog" class="quick-jump-btn" data-target="portfolio-catalog" title="跳至 1,157 筆檢索庫"><span class="qj-ico">🗂️</span><span class="qj-txt">典藏</span></a>
+    <div class="quick-jump-divider" aria-hidden="true"></div>
+    <button type="button" class="quick-jump-btn" onclick="window.focusCatalogSearch()" title="即時關鍵字搜尋 (快捷鍵 /)"><span class="qj-ico">🔍</span><span class="qj-txt">搜尋</span></button>
+  </nav>
+
   <!-- Back to Top Button -->
-  <button id="backToTopBtn" class="back-to-top" title="回到頂部">
+  <button type="button" id="backToTopBtn" class="back-to-top" title="回到頂部" aria-label="回到頂部">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 

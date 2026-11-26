@@ -974,17 +974,16 @@
     </div>
   </footer>
 
-  <!-- Floating Quick-Jump Section Dock (Desktop Side Spy / Mobile Bottom Bar) -->
-  <nav id="quickJumpDock" class="quick-jump-dock" aria-label="章節快速導覽">
-    <a href="#hero" class="quick-jump-btn is-active" data-target="hero" title="回到頁首總覽">🏠 總覽</a>
-    <a href="#teaching-three-pillars" class="quick-jump-btn" data-target="teaching-three-pillars" title="跳至四大核心專區">🏆 專區</a>
-    <a href="#sustainability-showcase" class="quick-jump-btn" data-target="sustainability-showcase" title="跳至傑出永續教育人物策展">🌍 永續</a>
-    <a href="#teaching-spotlights" class="quick-jump-btn" data-target="teaching-spotlights" title="跳至 7 大旗艦專題">🌟 專題</a>
-    <a href="#portfolio-catalog" class="quick-jump-btn" data-target="portfolio-catalog" title="跳至 1,157 筆成果檢索庫">🗂️ 典藏</a>
-    <a href="#curriculum-vitae" class="quick-jump-btn" data-target="curriculum-vitae" title="跳至學術履歷">📜 履歷</a>
+  <!-- Floating Quick-Jump Section Dock (Desktop Side Spy / Mobile 7-Tab App Bar) -->
+  <nav id="quickJumpDock" class="quick-jump-dock" style="--dock-cols: 7;" aria-label="章節快速導覽">
+    <a href="#hero" class="quick-jump-btn is-active" data-target="hero" title="回到頁首總覽"><span class="qj-ico">🏠</span><span class="qj-txt">總覽</span></a>
+    <a href="#teaching-three-pillars" class="quick-jump-btn" data-target="teaching-three-pillars" title="跳至四大核心專區"><span class="qj-ico">🏆</span><span class="qj-txt">專區</span></a>
+    <a href="#sustainability-showcase" class="quick-jump-btn" data-target="sustainability-showcase" title="跳至傑出永續教育人物策展"><span class="qj-ico">🌍</span><span class="qj-txt">永續</span></a>
+    <a href="#teaching-spotlights" class="quick-jump-btn" data-target="teaching-spotlights" title="跳至 7 大旗艦專題"><span class="qj-ico">🌟</span><span class="qj-txt">專題</span></a>
+    <a href="#portfolio-catalog" class="quick-jump-btn" data-target="portfolio-catalog" title="跳至 1,157 筆成果檢索庫"><span class="qj-ico">🗂️</span><span class="qj-txt">典藏</span></a>
+    <a href="#curriculum-vitae" class="quick-jump-btn" data-target="curriculum-vitae" title="跳至學術履歷"><span class="qj-ico">📜</span><span class="qj-txt">履歷</span></a>
     <div class="quick-jump-divider" aria-hidden="true"></div>
-    <button type="button" class="quick-jump-btn" onclick="window.focusCatalogSearch()" title="即時關鍵字搜尋 (快捷鍵 /)">🔍 搜尋</button>
-    <button type="button" class="quick-jump-btn show-on-mobile" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回到頂部">↑ 頂部</button>
+    <button type="button" class="quick-jump-btn" onclick="window.focusCatalogSearch()" title="即時關鍵字搜尋 (快捷鍵 /)"><span class="qj-ico">🔍</span><span class="qj-txt">搜尋</span></button>
   </nav>
 
   <!-- Back to Top Button -->
