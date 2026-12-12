@@ -9,7 +9,7 @@
     "localBackground": "downloads/site_assets/background.jpg",
     "totalWishes": 184,
     "totalSections": 27,
-    "totalItems": 1181
+    "totalItems": 1179
   },
   "categories": [
     {
@@ -309,7 +309,7 @@
       "title": "指導語文競賽獲獎",
       "sortIndex": 1775819498,
       "categoryId": "mentorship",
-      "itemCount": 14
+      "itemCount": 12
     },
     {
       "id": "386094343",
@@ -606,56 +606,6 @@
         "SDG 3",
         "SDG 4",
         "SDG 12"
-      ]
-    },
-    {
-      "id": 4100000008,
-      "headline": "【指導全國徵件入選獎】2026 第三屆桂冠小小餐桌觀察家《百味餐桌：記憶裡的好食光》中高年級短文組（永貞國小四年乙班 何芯語）",
-      "title": "【指導全國徵件入選獎】2026 第三屆桂冠小小餐桌觀察家《百味餐桌：記憶裡的好食光》中高年級短文組（永貞國小四年乙班 何芯語）",
-      "body": "<p><strong>獲獎學生：</strong>苗栗縣永貞國小 四年乙班 何芯語（指導教師：徐秉鴻老師）</p>\n<p><strong>競賽名稱：</strong>2026 第三屆桂冠小小餐桌觀察家——《百味餐桌：記憶裡的好食光》全國兒童徵件活動（桂冠實業 × 親子天下聯合主辦）</p>\n<p><strong>獎項：</strong>中高年級短文組【入選獎】。</p>",
-      "sectionId": 386094464,
-      "sectionTitle": "指導語文競賽獲獎",
-      "categoryId": "mentorship",
-      "categoryName": "指導學生多元展能",
-      "mediaType": "pdf",
-      "fileUrl": "downloads/attachments/4100000008_2026桂冠小小餐桌觀察家_入選獎_何芯語.pdf",
-      "localFile": "downloads/attachments/4100000008_2026桂冠小小餐桌觀察家_入選獎_何芯語.pdf",
-      "previewImage": "downloads/attachments/4100000008_2026桂冠小小餐桌觀察家_入選獎_何芯語_cover.jpg",
-      "extension": "pdf",
-      "fileSize": 370790,
-      "createdAt": "2026-11-25T09:00:00.000Z",
-      "updatedAt": "2026-12-12T09:00:00.000Z",
-      "isPinned": true,
-      "status": "downloaded",
-      "fileName": "4100000008_2026桂冠小小餐桌觀察家_入選獎_何芯語.pdf",
-      "sdgs": [
-        "SDG 2",
-        "SDG 4"
-      ]
-    },
-    {
-      "id": 4100000009,
-      "headline": "【指導全國徵件入選獎】2026 第三屆桂冠小小餐桌觀察家《百味餐桌：記憶裡的好食光》中高年級短文組（永貞國小四年乙班 邱羽彤）",
-      "title": "【指導全國徵件入選獎】2026 第三屆桂冠小小餐桌觀察家《百味餐桌：記憶裡的好食光》中高年級短文組（永貞國小四年乙班 邱羽彤）",
-      "body": "<p><strong>獲獎學生：</strong>苗栗縣永貞國小 四年乙班 邱羽彤（指導教師：徐秉鴻老師）</p>\n<p><strong>競賽名稱：</strong>2026 第三屆桂冠小小餐桌觀察家——《百味餐桌：記憶裡的好食光》全國兒童徵件活動（桂冠實業 × 親子天下聯合主辦）</p>\n<p><strong>獎項：</strong>中高年級短文組【入選獎】。</p>",
-      "sectionId": 386094464,
-      "sectionTitle": "指導語文競賽獲獎",
-      "categoryId": "mentorship",
-      "categoryName": "指導學生多元展能",
-      "mediaType": "pdf",
-      "fileUrl": "downloads/attachments/4100000009_2026桂冠小小餐桌觀察家_入選獎_邱羽彤.pdf",
-      "localFile": "downloads/attachments/4100000009_2026桂冠小小餐桌觀察家_入選獎_邱羽彤.pdf",
-      "previewImage": "downloads/attachments/4100000009_2026桂冠小小餐桌觀察家_入選獎_邱羽彤_cover.jpg",
-      "extension": "pdf",
-      "fileSize": 370876,
-      "createdAt": "2026-11-25T08:00:00.000Z",
-      "updatedAt": "2026-12-12T09:00:00.000Z",
-      "isPinned": true,
-      "status": "downloaded",
-      "fileName": "4100000009_2026桂冠小小餐桌觀察家_入選獎_邱羽彤.pdf",
-      "sdgs": [
-        "SDG 2",
-        "SDG 4"
       ]
     },
     {
