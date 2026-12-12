@@ -8,7 +8,7 @@
 
 ## 🌟 典藏與成果概況
 
-- **收錄成果總數**：**1,157 筆**（動態同步計數，100% 具備本機高清預覽圖與本地附件）
+- **收錄成果總數**：**1,181 筆**（動態同步計數，100% 具備本機高清預覽圖與本地附件）
 - **涵蓋專業向度**：**43 個專業章節**
 - **歸納核心領域**：**9 大主題領域**（含 `🌍 永續教育與SDGs` 頂層分類）
 - **教學成果四大核心專區**：
@@ -89,7 +89,7 @@ binghong-teaching-portfolio/
 │   └── data.js                    # 完整內嵌資料庫（PORTFOLIO_DATA, SPECIAL_FEATURES, THREE_PILLARS, SUSTAINABILITY_AWARD）
 │
 ├── data/
-│   ├── portfolio_data.json        # 9 大領域、43 向度、1,140 筆成果結構化資料庫
+│   ├── portfolio_data.json        # 9 大領域、43 向度、1,181 筆成果結構化資料庫
 │   ├── sustainability_award.json  # 2026 台灣傑出永續教育人物獎完整結構化資料
 │   ├── three_teaching_pillars.json# 教學成果四大核心專區結構化資料
 │   └── special_features.json      # 六大主題深耕專題結構化資料

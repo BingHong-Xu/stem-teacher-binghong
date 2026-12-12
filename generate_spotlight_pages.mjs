@@ -29,12 +29,13 @@ function linkifyEvidencesStatic(item) {
 
 function buildSustainabilityExtraSections(sa) {
   const info = sa.awardInfo || {};
+  const pf = info.profileFeature || null;
   const pObj = info.portraits || {};
   const portraits = [
     { path: pObj.suit || 'downloads/sustainability_award/portrait_suit.jpg', title: '徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場（個人封面形象照）', desc: '秉持「教學維持動能、輔導點燃希望、行政懷抱熱忱」之教育初心，於全國科學教育與 STEM 展覽現場實踐跨域探究教學' },
-    { path: pObj.teaching || 'downloads/sustainability_award/portrait_teaching.jpg', title: '候選人教學實況照（帶領學童進行 STREAM 跨域實作）', desc: '於永貞國小教室帶領學童進行 STREAM 跨域實作與班級說書歷程' },
-    { path: pObj.award || 'downloads/sustainability_award/portrait_award.jpg', title: '候選人獲獎榮耀照（全國科學探究競賽金獎頒獎典禮）', desc: '指導學生榮獲全國科學探究競賽第一名（金獎）完整頒獎典禮合照' },
-    { path: pObj.id || 'downloads/sustainability_award/portrait_id.jpg', title: '候選人科普走讀照（國科會臺灣科普環島列車師生合影）', desc: '帶領全班身穿 SDGs 班服參與國科會臺灣科普環島列車跨域走讀' }
+    { path: pObj.teaching || 'downloads/sustainability_award/portrait_teaching.jpg', title: '獲獎教師教學實況照（帶領學童進行 STREAM 跨域實作）', desc: '於永貞國小教室帶領學童進行 STREAM 跨域實作與班級說書歷程' },
+    { path: pObj.award || 'downloads/sustainability_award/portrait_award.jpg', title: '獲獎教師榮耀紀實照（全國科學探究競賽金獎頒獎典禮）', desc: '指導學生榮獲全國科學探究競賽第一名（金獎）完整頒獎典禮合照' },
+    { path: pObj.id || 'downloads/sustainability_award/portrait_id.jpg', title: '獲獎教師科普走讀照（國科會臺灣科普環島列車師生合影）', desc: '帶領全班身穿 SDGs 班服參與國科會臺灣科普環島列車跨域走讀' }
   ];
   const dims = sa.dimensions || [];
   const awards = sa.awards17 || [];
@@ -42,9 +43,31 @@ function buildSustainabilityExtraSections(sa) {
   const albums = sa.sdgsAlbums || [];
   const themeIcons = { '01': '🌿', '02': '🔬', '03': '📖', '04': '🎓', '05': '⚾' };
 
-  return `
-    <!-- Principal Recommendation & 4 Candidate Teaching/Award Scenes -->
+  const profileSectionHtml = pf ? `
+    <!-- Official Award Profile Feature Article (人物專輯文字稿) -->
     <section class="article-section" style="border-top: 4px solid #059669;">
+      <h2><span>🏅 2026 台灣傑出永續教育人物獎｜人物專輯文字稿</span></h2>
+      <article class="sa-profile-card">
+        <header class="sa-profile-header">
+          <div class="sa-profile-award-kicker">🏆 ${escapeHtml(pf.awardTitle || '2026 台灣傑出永續教育人物獎')}</div>
+          <div class="sa-profile-name-row">
+            <h3 class="sa-profile-name">${escapeHtml(pf.name || '徐秉鴻')}</h3>
+            <span class="sa-profile-affiliation">${escapeHtml(pf.affiliation || '苗栗縣頭份市永貞國民小學｜教師兼文書組長')}</span>
+          </div>
+        </header>
+        <p class="sa-profile-lead">${escapeHtml(pf.lead || '')}</p>
+        <div class="sa-profile-body">
+          ${(pf.paragraphs || []).map(para => `<p>${escapeHtml(para)}</p>`).join('')}
+        </div>
+      </article>
+    </section>
+  ` : '';
+
+  return `
+    ${profileSectionHtml}
+
+    <!-- Principal Recommendation & 4 Awardee Teaching/Award Scenes -->
+    <section class="article-section" style="border-top: 4px solid #0d9488;">
       <h2><span>🏫 教學與獲獎實踐紀實、校長推薦評語與 300 字永續教育理念</span></h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
         ${portraits.map(pt => `
@@ -97,7 +120,7 @@ function buildSustainabilityExtraSections(sa) {
 
     <!-- 17 Representative Sustainability Awards Table -->
     <section class="article-section">
-      <h2><span>🏆 候選人歷年代表性永續與科學教育獲獎紀錄總表（17 項精選殊榮）</span></h2>
+      <h2><span>🏆 獲獎教師歷年代表性永續與科學教育獲獎紀錄總表（17 項精選殊榮）</span></h2>
       <div class="sa-awards-table-wrapper">
         <table class="sa-awards-table">
           <thead>

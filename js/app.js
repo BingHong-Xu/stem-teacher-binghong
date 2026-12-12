@@ -1028,11 +1028,40 @@
     const pObj = info.portraits || {};
     const portraits = [
       { path: pObj.suit || 'downloads/sustainability_award/portrait_suit.jpg', title: '徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場（個人封面形象照）' },
-      { path: pObj.teaching || 'downloads/sustainability_award/portrait_teaching.jpg', title: '候選人教學實況照（帶領學童進行 STREAM 跨域實作）' },
-      { path: pObj.award || 'downloads/sustainability_award/portrait_award.jpg', title: '候選人獲獎榮耀照（全國科學探究競賽金獎頒獎典禮）' },
-      { path: pObj.id || 'downloads/sustainability_award/portrait_id.jpg', title: '候選人科普走讀照（帶領學童參與國科會臺灣科普環島列車）' }
+      { path: pObj.teaching || 'downloads/sustainability_award/portrait_teaching.jpg', title: '獲獎教師教學實況照（帶領學童進行 STREAM 跨域實作）' },
+      { path: pObj.award || 'downloads/sustainability_award/portrait_award.jpg', title: '獲獎教師榮耀紀實照（全國科學探究競賽金獎頒獎典禮）' },
+      { path: pObj.id || 'downloads/sustainability_award/portrait_id.jpg', title: '獲獎教師科普走讀照（帶領學童參與國科會臺灣科普環島列車）' }
     ];
     const activePhoto = portraits[saState.activePortraitIdx] || portraits[0];
+    const pf = info.profileFeature || null;
+
+    const profileBlockHtml = pf ? `
+          <article class="sa-profile-card" aria-label="2026 台灣傑出永續教育人物獎 人物專輯文字稿">
+            <header class="sa-profile-header">
+              <div class="sa-profile-award-kicker">🏆 ${escapeHtml(pf.awardTitle || '2026 台灣傑出永續教育人物獎')}</div>
+              <div class="sa-profile-name-row">
+                <h3 class="sa-profile-name">${escapeHtml(pf.name || '徐秉鴻')}</h3>
+                <span class="sa-profile-affiliation">${escapeHtml(pf.affiliation || '苗栗縣頭份市永貞國民小學｜教師兼文書組長')}</span>
+              </div>
+            </header>
+            <p class="sa-profile-lead">${escapeHtml(pf.lead || '')}</p>
+            <div class="sa-profile-body">
+              ${(pf.paragraphs || []).map(para => `<p>${escapeHtml(para)}</p>`).join('')}
+            </div>
+          </article>
+    ` : `
+          <div class="sa-exec-quote-box" style="margin-bottom: 0.85rem;">
+            <div class="sa-exec-quote-title">
+              <span>🌱 永續教育理念及自我期許（附件三 300 字核心自述）</span>
+            </div>
+            <p class="sa-exec-quote-text">${escapeHtml(info.philosophySummary || '')}</p>
+          </div>
+
+          <div class="sa-exec-principal-box">
+            <strong>🏫 推薦單位（${escapeHtml(info.recommender || '苗栗縣頭份市永貞國民小學・鍾瑞蓉 校長推薦')}）推薦意見摘錄：</strong><br>
+            「${escapeHtml(info.recommendationReason || '')}」
+          </div>
+    `;
 
     el.saExecutiveBanner.innerHTML = `
       <div class="sa-exec-portrait-col">
@@ -1047,22 +1076,12 @@
       <div class="sa-exec-info-col">
         <div>
           <div class="sa-exec-badge-row" style="margin-bottom: 0.75rem;">
-            <span class="sa-exec-pill">🏆 ${escapeHtml(info.title || '2026 台灣傑出永續教育人物獎')}（${escapeHtml(info.category || '國民小學組')}）</span>
+            <span class="sa-exec-pill">🏆 榮獲 ${escapeHtml(info.title || '2026 台灣傑出永續教育人物獎')}（${escapeHtml(info.category || '國民小學組')}）</span>
             <span class="sa-exec-pill gold">📜 環境教育人員認證：(112)環署訓證字第EP106004號</span>
             <span class="sa-exec-pill">📊 五大構面 99 項佐證 × 93 場活動相簿 (823 檔)</span>
           </div>
 
-          <div class="sa-exec-quote-box" style="margin-bottom: 0.85rem;">
-            <div class="sa-exec-quote-title">
-              <span>🌱 永續教育理念及自我期許（附件三 300 字核心自述）</span>
-            </div>
-            <p class="sa-exec-quote-text">${escapeHtml(info.philosophySummary || '')}</p>
-          </div>
-
-          <div class="sa-exec-principal-box">
-            <strong>🏫 推薦單位（${escapeHtml(info.recommender || '苗栗縣頭份市永貞國民小學・鍾瑞蓉 校長推薦')}）推薦意見摘錄：</strong><br>
-            「${escapeHtml(info.recommendationReason || '')}」
-          </div>
+          ${profileBlockHtml}
         </div>
 
         <div class="sa-exec-actions">
@@ -1451,7 +1470,7 @@
 
         <div>
           <h3 style="font-size: 1.2rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.75rem;">
-            🏆 候選人歷年代表性永續與科學教育獲獎紀錄總表（17 項精選殊榮）
+            🏆 獲獎教師歷年代表性永續與科學教育獲獎紀錄總表（17 項精選殊榮）
           </h3>
           <div class="sa-awards-table-wrapper">
             <table class="sa-awards-table">
@@ -2950,11 +2969,19 @@
     
     if (currentPdfEngine === 'native') {
       currentPdfEngine = 'google';
-      const targetUrl = onlinePdfUrl || '';
-      if (targetUrl) {
-        iframe.src = `https://docs.google.com/viewer?url=${encodeURIComponent(targetUrl)}&embedded=true`;
+      const rawUrl = onlinePdfUrl || localPdfPath || '';
+      let absUrl = '';
+      try {
+        absUrl = rawUrl ? new URL(rawUrl, window.location.href).href : '';
+      } catch (_) {
+        absUrl = rawUrl;
+      }
+      if (absUrl && /^https?:\/\//i.test(absUrl) && !/^https?:\/\/(localhost|127\.0\.0\.1)/i.test(absUrl)) {
+        iframe.src = `https://docs.google.com/viewer?url=${encodeURIComponent(absUrl)}&embedded=true`;
       } else {
-        alert('此檔案僅支援本機原生 PDF 預覽');
+        alert('本機離線／localhost 環境僅支援瀏覽器原生 PDF 預覽；線上網站可切換 Google 雲端預覽引擎。');
+        currentPdfEngine = 'native';
+        return;
       }
     } else {
       currentPdfEngine = 'native';
@@ -3015,7 +3042,7 @@
           <img src="${imgSrc}" alt="${escapeHtml(title)}" onload="setTimeout(() => window.print(), 350);">
         </div>
         <div class="print-footer">
-          <span>本機原件數位封存 · 2026 台灣傑出永續教育人物參選典範</span>
+          <span>本機原件數位封存 · 榮獲 2026 台灣傑出永續教育人物獎典藏</span>
           <span>列印/另存日期：${new Date().toLocaleDateString('zh-TW')} · 永貞國小校本課程</span>
         </div>
       </body>

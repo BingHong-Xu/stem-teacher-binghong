@@ -5818,6 +5818,7 @@ mark.highlight {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+  align-self: start;
 }
 
 .sa-exec-main-photo {
@@ -5926,6 +5927,114 @@ mark.highlight {
 
 .sa-exec-principal-box strong {
   color: var(--text-main);
+}
+
+/* Official Award Profile Feature Editorial Card (2026 人物專輯文字稿) */
+.sa-profile-card {
+  background: linear-gradient(155deg, rgba(5, 150, 105, 0.08) 0%, rgba(13, 148, 136, 0.03) 55%, var(--bg-card) 100%);
+  border: 1px solid rgba(5, 150, 105, 0.28);
+  border-left: 4px solid var(--sust-emerald);
+  border-radius: 14px;
+  padding: 1.25rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.sa-profile-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(5, 150, 105, 0.2);
+}
+
+.sa-profile-award-kicker {
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--sust-emerald);
+}
+
+.sa-profile-name-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.85rem;
+}
+
+.sa-profile-name {
+  font-family: var(--font-serif);
+  font-size: 1.48rem;
+  font-weight: 900;
+  color: var(--text-main);
+  letter-spacing: 0.03em;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.sa-profile-affiliation {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.sa-profile-lead {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.72;
+  color: var(--text-main);
+  background: rgba(5, 150, 105, 0.09);
+  border-left: 3px solid var(--sust-gold);
+  border-radius: 0 10px 10px 0;
+  padding: 0.7rem 1rem;
+  margin: 0;
+}
+
+.sa-profile-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.72rem;
+}
+
+.sa-profile-body p {
+  font-size: 0.92rem;
+  line-height: 1.8;
+  color: var(--text-main);
+  margin: 0;
+  text-align: justify;
+}
+
+[data-theme="dark"] .sa-profile-card {
+  background: linear-gradient(155deg, rgba(16, 185, 129, 0.12) 0%, rgba(15, 23, 42, 0.72) 100%);
+  border-color: rgba(16, 185, 129, 0.32);
+}
+
+[data-theme="dark"] .sa-profile-lead {
+  background: rgba(16, 185, 129, 0.14);
+}
+
+@media (max-width: 640px) {
+  .sa-profile-card {
+    padding: 1rem 1.05rem;
+    gap: 0.75rem;
+  }
+  .sa-profile-name {
+    font-size: 1.28rem;
+  }
+  .sa-profile-affiliation {
+    font-size: 0.84rem;
+  }
+  .sa-profile-lead {
+    font-size: 0.95rem;
+    padding: 0.6rem 0.8rem;
+  }
+  .sa-profile-body p {
+    font-size: 0.89rem;
+    line-height: 1.76;
+    text-align: left;
+  }
 }
 
 .sa-exec-actions {

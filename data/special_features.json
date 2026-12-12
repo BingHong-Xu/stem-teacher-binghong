@@ -4,7 +4,7 @@
     "title": "2026 台灣傑出永續教育人物：STREAM × SEL × SDGs 跨域實踐典範",
     "subtitle": "立足 SDG 4 優質教育・首創五大評選構面 99 項實證與 93 場永續走讀數位典藏",
     "category": "傑出永續教育人物 × ESD 永續發展 × 17項 SDGs 全方位實踐",
-    "award": "🌍 2026 台灣傑出永續教育人物獎（永貞國小推薦參選）· 環境部環境教育人員認證 · 跨域教案首獎",
+    "award": "🌍 榮獲 2026 台灣傑出永續教育人物獎（國民小學組）· 環境部環境教育人員認證 · 跨域教案首獎",
     "duration": "2017 ～ 2026 跨階段長期深耕（涵蓋 93 場永續活動與 5 大構面）",
     "target": "國小全學段（永貞國小六年甲班核心實踐）、國中與師資培育跨階段推廣",
     "heroImage": "downloads/sustainability_award/cover_sustainability.jpg",
@@ -18,7 +18,7 @@
       "93場永續相簿",
       "823張紀實影像"
     ],
-    "overview": "徐秉鴻老師獲苗栗縣永貞國小推薦參選「2026 台灣傑出永續教育人物獎」（TAISE 台灣永續能源研究基金會與緯創資通共同主辦）。秉持「永續教育成於生命覺察，優質教育始於不落一人（Leave No One Behind）」之核心信念，首創「STREAM × SEL × SDGs」跨域教學模式，將聯合國 17 項永續發展目標無縫融入班級治理、濕地風電與古厝走讀、多肉植療愛心市集、竹節蟲與香蕉假莖科學探究、識字金銀島大數據適性扶弱及 TSSCI 核心期刊學術發表，建立兼具在地溫度與全球視野之永續教育典範。",
+    "overview": "徐秉鴻老師榮獲「2026 台灣傑出永續教育人物獎」（國民小學組，TAISE 台灣永續能源研究基金會與緯創資通共同主辦）。秉持「永續教育成於生命覺察，優質教育始於不落一人（Leave No One Behind）」核心教育信念，透過多肉植物角、校慶公益義賣、全班 17 人 SDGs 班服實踐、「識字金銀島」適性閱讀與蘆竹湳古厝、高美濕地走讀，建構五大構面 99 項實證與 93 場活動相簿（823 檔）之完整永續典藏。",
     "sdgs": [
       {
         "code": "SDG 4 & 10",
@@ -179,6 +179,10 @@
     ],
     "photos": [
       {
+        "url": "downloads/attachments/4100000005_115生命教育融入課程教案_優等獎狀.jpg",
+        "caption": "【115 生命教育教案優等】苗栗縣政府獎狀：《美感轉譯的知足常樂畫室》（著作分數 0.4）"
+      },
+      {
         "url": "downloads/feature_photos/succulent_classroom_01.jpg",
         "caption": "永貞國小多肉教室：多肉植物抗旱特化構造微觀觀察"
       },
@@ -200,6 +204,21 @@
       }
     ],
     "documents": [
+      {
+        "title": "2026 永續台灣創意教案：《以植療心、以藝養韌的「嚐(常)、肉(樂)」之道》（16 節完整教案）",
+        "localFile": "downloads/attachments/4100000011_2026永續台灣創意教案_以植療心以藝養韌.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "2026 永續台灣創意教案徵件活動感謝狀（天下雜誌 × 天下雜誌教育基金會 × 國教署）",
+        "localFile": "downloads/attachments/4100000010_2026永續台灣創意教案徵件_感謝狀.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "苗栗縣115年度生命教育議題融入課程教案優等：《美感轉譯的知足常樂畫室》完整教案",
+        "localFile": "downloads/attachments/4100000007_115生命教育教案優等_美感轉譯的知足常樂畫室.pdf",
+        "type": "pdf"
+      },
       {
         "title": "【決賽】T0011_「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究.pdf（2026全國科學探究競賽教師組決賽完整簡報）",
         "path": "downloads/attachments/【決賽】T0011_「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究.pdf",
@@ -329,6 +348,14 @@
     ],
     "photos": [
       {
+        "url": "downloads/attachments/4100000013_2026自主學習節研討會_海報C_數位學習歷程與跨域美感.jpg",
+        "caption": "【2026 自主學習節研討會】《以數位學習歷程檔案驅動國小高年級學生跨領域美感學習》發表海報"
+      },
+      {
+        "url": "downloads/attachments/4100000024_115跨領域美感_織竹嘗樂跨域實踐海報.jpg",
+        "caption": "【115 跨領域美感標竿學校】《織竹嘗樂：深化子竹嚐肉校本課程的跨域實踐》主視覺海報"
+      },
+      {
         "url": "downloads/feature_photos/aesthetic_exhibition_showcase_group.jpg",
         "caption": "永貞六甲【美數．數美】跨領域美感教育畢業成果展：全班師生手持「永貞之光」「永續貞情」「永貞好棒」於謝爾賓斯基四面體與多面體光影作品前溫馨合影"
       },
@@ -398,6 +425,16 @@
       }
     ],
     "documents": [
+      {
+        "title": "2026 自主學習節暨 AI 賦能教與學研討會論文摘要（數位學習歷程與跨領域美感）",
+        "localFile": "downloads/attachments/4100000014_2026自主學習節研討會_論文摘要_徐秉鴻蔡執仲.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "全國教師在職進修資訊網《教師專業發展電子報》錄取專文：《當理性幾何遇見感性藝術——探索「美數．數美」跨領域美感課程》",
+        "localFile": "downloads/attachments/4100000017_2026教師專業發展電子報錄取專文_美數數美跨領域美感.pdf",
+        "type": "pdf"
+      },
       {
         "title": "【NoBGM成果】2026畢業成果展.pdf（教育部跨領域美感教育卓越領航計畫・苗栗永貞國小六年甲班成果展完整簡報）",
         "path": "downloads/attachments/【NoBGM成果】2026畢業成果展.pdf",
@@ -515,6 +552,22 @@
     ],
     "photos": [
       {
+        "url": "downloads/attachments/4100000015_2026_PAIR第十六屆閱讀評量與教學研討會_發表證明.jpg",
+        "caption": "【2026 PAIR 研討會】第十六屆「閱讀評量與教學」理論與實務研討會發表證書"
+      },
+      {
+        "url": "downloads/attachments/4100000022_115_1_永貞新圖書館命名票選展板實景.jpg",
+        "caption": "【115-1 現場票選】「蘆映書院／小窩書室／時光書院」全校命名徵選展板紀實"
+      },
+      {
+        "url": "downloads/attachments/4100000021_115_1_書中自有祕密基地_圖書館命名挑戰賽海報.jpg",
+        "caption": "【115-1 圖書館共創】「書中自有祕密基地」新圖書館命名挑戰賽活動海報"
+      },
+      {
+        "url": "downloads/attachments/4100000020_115_1_書中自有祕密基地_主題書展海報.jpg",
+        "caption": "【115-1 主題書展】永貞國小「書中自有祕密基地」分齡書展主視覺海報"
+      },
+      {
         "url": "downloads/feature_photos/reading_nknu_pair_guidance_group.jpg",
         "caption": "國立高雄師範大學方金雅教授團隊蒞臨永貞國小指導：徐秉鴻老師與閱讀評量團隊手持 PAIR 及閱讀標語熱情合影"
       },
@@ -544,6 +597,26 @@
       }
     ],
     "documents": [
+      {
+        "title": "2026 PAIR 第十六屆閱讀評量與教學研討會論文摘要（識字金銀島適性教學成效）",
+        "localFile": "downloads/attachments/4100000016_2026_PAIR研討會_論文摘要_識字金銀島適性教學.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "永貞國小 40 周年校慶主題書展與讀寫對接策展任務指南（17 頁完整規劃）",
+        "localFile": "downloads/attachments/4100000023_115_1_永貞40周年校慶閱讀書展策展指南.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "115-1 六年級 SDGs 氣候閱讀學習單：《失控的野火——大自然的清道夫還是毀滅者？》",
+        "localFile": "downloads/attachments/4100000019_115閱讀推動學習單_六年級_失控的野火.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "115-1 五年級 SDGs 生態閱讀學習單：《入侵的紅火蟻——一場停不下來的人蟻大戰！》",
+        "localFile": "downloads/attachments/4100000018_115閱讀推動學習單_五年級_入侵的紅火蟻.pdf",
+        "type": "pdf"
+      },
       {
         "title": "2026 夢的N次方（臺中場）國小國語A班：從讀到寫——課文為本的讀寫教學（2026臺中場-徐秉鴻-定稿.pdf）",
         "path": "downloads/attachments/2026臺中場-徐秉鴻-定稿.pdf",
@@ -861,7 +934,7 @@
       },
       {
         "url": "downloads/sustainability_award/portrait_teaching.jpg",
-        "caption": "候選人教學實況照：徐秉鴻導師於永貞六甲教室帶領學童進行班級說書與自主閱讀"
+        "caption": "獲獎教師教學實況照：徐秉鴻導師於永貞六甲教室帶領學童進行班級說書與自主閱讀"
       },
       {
         "url": "downloads/sustainability_award/evidence_imgs/image27.jpeg",
