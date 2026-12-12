@@ -32,7 +32,7 @@ function buildSustainabilityExtraSections(sa) {
   const pf = info.profileFeature || null;
   const pObj = info.portraits || {};
   const portraits = [
-    { path: pObj.suit || 'downloads/sustainability_award/portrait_suit.jpg', title: '徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場（個人封面形象照）', desc: '秉持「教學維持動能、輔導點燃希望、行政懷抱熱忱」之教育初心，於全國科學教育與 STEM 展覽現場實踐跨域探究教學' },
+    { path: pObj.suit || 'downloads/sustainability_award/portrait_awardee.jpg', title: '徐秉鴻老師｜2026 台灣傑出永續教育人物獎 人物專輯專屬形象照', desc: '榮獲「2026 台灣傑出永續教育人物獎」（國民小學組），秉持「永續教育成於生命覺察，優質教育始於不落一人」教育信念' },
     { path: pObj.teaching || 'downloads/sustainability_award/portrait_teaching.jpg', title: '獲獎教師教學實況照（帶領學童進行 STREAM 跨域實作）', desc: '於永貞國小教室帶領學童進行 STREAM 跨域實作與班級說書歷程' },
     { path: pObj.award || 'downloads/sustainability_award/portrait_award.jpg', title: '獲獎教師榮耀紀實照（全國科學探究競賽金獎頒獎典禮）', desc: '指導學生榮獲全國科學探究競賽第一名（金獎）完整頒獎典禮合照' },
     { path: pObj.id || 'downloads/sustainability_award/portrait_id.jpg', title: '獲獎教師科普走讀照（國科會臺灣科普環島列車師生合影）', desc: '帶領全班身穿 SDGs 班服參與國科會臺灣科普環島列車跨域走讀' }
@@ -47,19 +47,26 @@ function buildSustainabilityExtraSections(sa) {
     <!-- Official Award Profile Feature Article (人物專輯文字稿) -->
     <section class="article-section" style="border-top: 4px solid #059669;">
       <h2><span>🏅 2026 台灣傑出永續教育人物獎｜人物專輯文字稿</span></h2>
-      <article class="sa-profile-card">
-        <header class="sa-profile-header">
-          <div class="sa-profile-award-kicker">🏆 ${escapeHtml(pf.awardTitle || '2026 台灣傑出永續教育人物獎')}</div>
-          <div class="sa-profile-name-row">
-            <h3 class="sa-profile-name">${escapeHtml(pf.name || '徐秉鴻')}</h3>
-            <span class="sa-profile-affiliation">${escapeHtml(pf.affiliation || '苗栗縣頭份市永貞國民小學｜教師兼文書組長')}</span>
-          </div>
-        </header>
-        <p class="sa-profile-lead">${escapeHtml(pf.lead || '')}</p>
-        <div class="sa-profile-body">
-          ${(pf.paragraphs || []).map(para => `<p>${escapeHtml(para)}</p>`).join('')}
+      <div class="sa-executive-banner" style="margin-bottom: 0; padding: 1.25rem;">
+        <div class="sa-exec-portrait-col">
+          <img src="${portraits[0].path}" alt="${escapeHtml(portraits[0].title)}" class="sa-exec-main-photo" onclick="window.openSpecialLightbox('${escapeHtml(portraits[0].title)}', '${portraits[0].path}', 'image', '${escapeHtml(portraits[0].desc)}')" title="點擊放大檢視人物專輯形象照">
         </div>
-      </article>
+        <div class="sa-exec-info-col">
+          <article class="sa-profile-card">
+            <header class="sa-profile-header">
+              <div class="sa-profile-award-kicker">🏆 ${escapeHtml(pf.awardTitle || '2026 台灣傑出永續教育人物獎')}</div>
+              <div class="sa-profile-name-row">
+                <h3 class="sa-profile-name">${escapeHtml(pf.name || '徐秉鴻')}</h3>
+                <span class="sa-profile-affiliation">${escapeHtml(pf.affiliation || '苗栗縣頭份市永貞國民小學｜教師兼文書組長')}</span>
+              </div>
+            </header>
+            <p class="sa-profile-lead">${escapeHtml(pf.lead || '')}</p>
+            <div class="sa-profile-body">
+              ${(pf.paragraphs || []).map(para => `<p>${escapeHtml(para)}</p>`).join('')}
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
   ` : '';
 
@@ -657,7 +664,7 @@ function createPageHtml(feat) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261212b">
+  <link rel="stylesheet" href="css/styles.css?v=20261212c">
   <style>
     .article-container {
       max-width: 1180px;
