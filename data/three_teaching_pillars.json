@@ -330,6 +330,13 @@
     ],
     "documents": [
       {
+        "title": "2026畢業成果展.pdf（教育部跨領域美感教育卓越領航計畫・苗栗永貞國小六年甲班成果展完整簡報）",
+        "shortLabel": "📄2026畢業成果展.pdf",
+        "path": "downloads/attachments/【NoBGM成果】2026畢業成果展.pdf",
+        "previewImage": "downloads/attachments/【NoBGM成果】2026畢業成果展_cover.jpg",
+        "type": "pdf"
+      },
+      {
         "title": "2026 自主學習節暨 AI 賦能教與學研討會論文摘要：《以數位學習歷程檔案驅動國小高年級學生跨領域美感學習》",
         "shortLabel": "📄 2026 自主學習節研討會論文摘要 (PDF)",
         "path": "downloads/attachments/4100000014_2026自主學習節研討會_論文摘要_徐秉鴻蔡執仲.pdf",
@@ -341,13 +348,6 @@
         "shortLabel": "📄 2026 教師專業發展電子報錄取專文 (PDF)",
         "path": "downloads/attachments/4100000017_2026教師專業發展電子報錄取專文_美數數美跨領域美感.pdf",
         "previewImage": "downloads/attachments/4100000017_2026教師專業發展電子報錄取專文_美數數美跨領域美感_cover.jpg",
-        "type": "pdf"
-      },
-      {
-        "title": "【NoBGM成果】2026畢業成果展.pdf（教育部跨領域美感教育卓越領航計畫・苗栗永貞國小六年甲班成果展完整簡報）",
-        "shortLabel": "📄 【NoBGM成果】2026畢業成果展.pdf",
-        "path": "downloads/attachments/【NoBGM成果】2026畢業成果展.pdf",
-        "previewImage": "downloads/attachments/【NoBGM成果】2026畢業成果展_cover.jpg",
         "type": "pdf"
       },
       {
@@ -411,7 +411,7 @@
       },
       {
         "url": "downloads/attachments/【NoBGM成果】2026畢業成果展_cover.jpg",
-        "caption": "【NoBGM成果】2026畢業成果展：114學年度跨領域美感教育工作坊暨永貞六甲多元×跨域學習成果展簡報封面"
+        "caption": "2026畢業成果展：114學年度跨領域美感教育工作坊暨永貞六甲多元×跨域學習成果展簡報封面"
       },
       {
         "url": "downloads/attachments/114-1「美數‧數美」幾何與比例的跨領域探索_cover.jpg",
@@ -533,6 +533,13 @@
     ],
     "documents": [
       {
+        "title": "2026 夢的N次方（臺中場）國小國語A班：從讀到寫——課文為本的讀寫教學（2026臺中場-徐秉鴻-定稿.pdf）",
+        "shortLabel": "📄 2026臺中場-徐秉鴻-定稿.pdf",
+        "path": "downloads/attachments/2026臺中場-徐秉鴻-定稿.pdf",
+        "previewImage": "downloads/attachments/2026臺中場-徐秉鴻-定稿_cover.jpg",
+        "type": "pdf"
+      },
+      {
         "title": "永貞國小 40 周年校慶主題書展與讀寫對接策展任務指南（17 頁完整規劃）",
         "shortLabel": "📄 永貞 40 周年校慶主題書展策展指南 (PDF)",
         "path": "downloads/attachments/4100000023_115_1_永貞40周年校慶閱讀書展策展指南.pdf",
@@ -551,13 +558,6 @@
         "shortLabel": "📄 115-1 五年級閱讀學習單：入侵的紅火蟻 (PDF)",
         "path": "downloads/attachments/4100000018_115閱讀推動學習單_五年級_入侵的紅火蟻.pdf",
         "previewImage": "downloads/attachments/4100000018_115閱讀推動學習單_五年級_入侵的紅火蟻_cover.jpg",
-        "type": "pdf"
-      },
-      {
-        "title": "2026 夢的N次方（臺中場）國小國語A班：從讀到寫——課文為本的讀寫教學（2026臺中場-徐秉鴻-定稿.pdf）",
-        "shortLabel": "📄 2026臺中場-徐秉鴻-定稿.pdf（從讀到寫完整簡報）",
-        "path": "downloads/attachments/2026臺中場-徐秉鴻-定稿.pdf",
-        "previewImage": "downloads/attachments/2026臺中場-徐秉鴻-定稿_cover.jpg",
         "type": "pdf"
       },
       {
