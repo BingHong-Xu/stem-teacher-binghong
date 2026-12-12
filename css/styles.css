@@ -8355,15 +8355,7 @@ button.quick-jump-btn.is-active:focus {
   }
 }
 
-@media (min-width: 740px) and (max-width: 1024px) {
-  .sa-executive-banner {
-    grid-template-columns: 230px 1fr !important;
-    gap: 1.25rem;
-  }
-  .sa-exec-main-photo {
-    height: 320px;
-  }
-}
+/* (Superseded in v2.2 below: Tablet portrait <=960px stacks #saExecutiveBanner cleanly) */
 
 /* 8. Modal Chrome & Photo/PDF Toolbar Mobile Optimization */
 .lac-badge-group {
@@ -8575,5 +8567,371 @@ button.quick-jump-btn.is-active:focus {
   }
   .pdf-desktop-embed {
     display: none !important;
+  }
+}
+
+/* ==========================================================================
+   stem-teacher-binghong v2.2 手機 (360px/390px) 與平板 (768px/1024px)
+   全方位 RWD 結構精修（針對燈箱工具列、內距空間、孤兒卡片與觸控目標）
+   ========================================================================== */
+
+/* [M6] CJSE Gallery Badge: Clean Pill Inside Caption (Never Covers Journal Masthead) */
+.cjse-page-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.cjse-page-caption .cjse-page-tag {
+  position: static !important;
+  align-self: flex-start;
+  margin-bottom: 0.15rem;
+  font-size: 0.68rem;
+  padding: 0.14rem 0.52rem;
+}
+
+.cjse-page-caption strong {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1.35;
+}
+
+/* [M5] Spotlight Gallery Images: Clean Neutral Paper Frame & Generous Tablet/Mobile Height */
+.spotlight-gallery-img {
+  background: var(--bg-muted) !important;
+  padding: 0.4rem;
+  height: 220px !important;
+}
+
+[data-theme="dark"] .spotlight-gallery-img {
+  background: #1e293b !important;
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .spotlight-gallery-grid,
+  .spotlight-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .spotlight-gallery-grid > .spotlight-gallery-item:nth-child(odd):last-child,
+  .spotlight-gallery > .spotlight-gallery-item:nth-child(odd):last-child {
+    grid-column: 1 / -1;
+    max-width: 440px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+/* [M1] Hero Avatar Top-Aligned Beside Title on Tablet Landscape & Desktop */
+@media (min-width: 961px) {
+  .hero-container {
+    align-items: start !important;
+  }
+  .hero-avatar-wrapper {
+    margin-top: 0.25rem;
+  }
+}
+
+/* [M2] Zero-Orphan 5-Card Hero Pillar Grid Across Desktop (1440px) & Tablet (768px/1024px) */
+@media (min-width: 961px) {
+  .hero-pillars-five {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+    gap: 0.75rem;
+  }
+  .hero-pillars-five > .pillar-card {
+    grid-column: span 2 !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    text-align: left !important;
+    justify-content: flex-start !important;
+  }
+  .hero-pillars-five > .pillar-card:nth-child(4),
+  .hero-pillars-five > .pillar-card:nth-child(5) {
+    grid-column: span 3 !important;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 960px) {
+  .hero-pillars-five {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .hero-pillars-five > .pillar-card:last-child {
+    grid-column: 1 / -1 !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    text-align: left !important;
+    justify-content: flex-start !important;
+    padding: 0.85rem 1.25rem !important;
+  }
+}
+
+/* [M3] #saExecutiveBanner Balanced Layout on Tablet Portrait (768px) & Tablet Landscape (1024px+) */
+@media (min-width: 641px) and (max-width: 960px) {
+  .sa-executive-banner {
+    grid-template-columns: 1fr !important;
+    gap: 1.25rem !important;
+  }
+  .sa-exec-portrait-col {
+    display: grid !important;
+    grid-template-columns: 230px 1fr;
+    align-items: start;
+    gap: 1rem;
+  }
+  .sa-exec-main-photo {
+    height: 300px !important;
+  }
+  .sa-exec-thumbs {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.65rem !important;
+  }
+  .sa-exec-thumb {
+    height: 112px !important;
+  }
+  /* Single-photo banner on special-sustainability.html: center portrait cleanly */
+  .article-section .sa-exec-portrait-col:not(:has(.sa-exec-thumbs)) {
+    display: flex !important;
+    justify-content: center;
+  }
+  .article-section .sa-exec-portrait-col:not(:has(.sa-exec-thumbs)) .sa-exec-main-photo {
+    max-width: 280px;
+    height: 350px !important;
+  }
+}
+
+@media (min-width: 961px) {
+  .sa-executive-banner {
+    grid-template-columns: 270px 1fr;
+  }
+  .sa-exec-portrait-col {
+    position: sticky;
+    top: 84px;
+    align-self: start;
+  }
+}
+
+@media (min-width: 1180px) {
+  .sa-executive-banner {
+    grid-template-columns: 300px 1fr;
+  }
+}
+
+/* [H4] Secondary Subnav Pills: Clean Multi-Row Wrap on Tablet (>=641px), Fade Scroll on Phones (<=640px) */
+@media (min-width: 641px) {
+  .special-nav-pills {
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+    padding-right: 0 !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .special-nav-pills {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    padding-right: 2.25rem !important;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%) !important;
+    mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%) !important;
+  }
+}
+
+/* [M6] Literary Edition 5-Card Grid: Zero Trailing Hole & Equal Row Heights on Tablet */
+.literary-five-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 641px) and (max-width: 1023px) {
+  .literary-five-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+  }
+  .literary-five-grid > * {
+    grid-column: span 2;
+    height: 100%;
+  }
+  .literary-five-grid > :nth-child(4),
+  .literary-five-grid > :nth-child(5) {
+    grid-column: span 3;
+  }
+}
+
+@media (min-width: 1024px) {
+  .literary-five-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+  }
+  .literary-five-grid > * {
+    height: 100%;
+  }
+}
+
+/* [H1] Image Lightbox Modal Toolbar: Wrap Cleanly, Hide Duplicate Download, >=38px Touch Targets */
+@media (max-width: 640px) {
+  .pdf-toolbar-download-dup {
+    display: none !important;
+  }
+  .photo-viewer-wrapper .pdf-viewer-toolbar {
+    padding: 0.45rem 0.55rem !important;
+  }
+  .photo-viewer-wrapper .pdf-toolbar-actions {
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+    justify-content: flex-start;
+    gap: 0.35rem !important;
+    width: 100%;
+  }
+  .photo-viewer-wrapper .pdf-toolbar-btn {
+    min-width: 38px !important;
+    min-height: 38px !important;
+    padding: 0.38rem 0.62rem !important;
+    font-size: 0.78rem !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* [H2] Reclaim Horizontal Reading Width on Small Phones (360px / 390px) */
+@media (max-width: 640px) {
+  .sustainability-showcase-section {
+    padding: 1.5rem 0.65rem !important;
+  }
+  .sust-showcase-container {
+    padding: 1rem 0.7rem !important;
+    border-radius: 16px !important;
+  }
+  .sa-executive-banner {
+    padding: 0.75rem !important;
+    gap: 0.85rem !important;
+  }
+  .sa-profile-card {
+    padding: 0.85rem 0.9rem !important;
+  }
+  .main-container {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+  .cv-section {
+    padding: 1.15rem 0.8rem !important;
+  }
+  .cjse-feature-block {
+    padding: 0.9rem 0.8rem !important;
+  }
+  .article-section {
+    padding: 1.1rem 0.85rem !important;
+  }
+  .article-section > .sa-executive-banner {
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+}
+
+/* [H3] Catalog Card Footer: Clean Wrap at 360px (Never Clips Local Badge or Strands Arrow) */
+.card-footer {
+  flex-wrap: wrap;
+  gap: 0.4rem 0.55rem;
+}
+
+.card-footer-meta {
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-wrap: wrap;
+  overflow: visible !important;
+}
+
+.card-action-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* [M4] Universal Minimum Touch Targets (>=38px-40px) Across All Pages */
+.modal-close-btn {
+  min-width: 38px !important;
+  min-height: 38px !important;
+  width: 38px !important;
+  height: 38px !important;
+}
+
+.brand-wrapper,
+.section-collapse-btn,
+.sa-exec-actions a,
+.sa-exec-actions button,
+.cjse-actions-row a,
+.cjse-actions-row button,
+.spotlight-link-direct,
+.modal-nav-btns button,
+.sa-doc-card a,
+.sa-doc-card button,
+.article-section .btn-primary,
+.article-section .btn-outline,
+.results-meta button,
+.subsections-toggle-btn,
+#toggleSubsectionsBtn,
+#toggleAllSectionsBtn,
+.site-header .header-actions .btn-outline,
+.site-header .header-actions .btn-sust-nav,
+.site-header .header-actions .style-switcher-btn {
+  min-height: 40px !important;
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .sa-evidence-pill,
+  .ev-inline-pill,
+  .back-nav {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.3rem 0.65rem;
+  }
+  body.academic-page #publications a,
+  body.literary-page #mssr a,
+  body.literary-page #sustainability-nature > div:first-child a {
+    min-height: 38px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0;
+  }
+}
+
+/* [M7] Balanced Hero H1 Wrapping & [M9] Unclipped Style Dropdown on Small Phones */
+.hero-content h1 {
+  text-wrap: balance;
+}
+
+@media (max-width: 420px) {
+  .hero-content h1 {
+    font-size: 1.5rem !important;
+    line-height: 1.32 !important;
+  }
+  .style-dropdown-menu {
+    width: min(312px, calc(100vw - 16px)) !important;
+  }
+  .style-item-title,
+  .style-item-desc {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    line-height: 1.35;
+  }
+}
+
+/* [M8] Bottom Quick-Jump Dock Safe Clearance Over Footer & 360px Margins */
+footer,
+.site-footer {
+  padding-bottom: calc(5.4rem + env(safe-area-inset-bottom, 0px)) !important;
+}
+
+@media (max-width: 640px) {
+  .quick-jump-dock {
+    width: calc(100vw - 16px) !important;
+    max-width: 440px !important;
+    bottom: max(0.5rem, env(safe-area-inset-bottom, 0.5rem)) !important;
   }
 }

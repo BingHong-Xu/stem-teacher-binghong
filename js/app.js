@@ -2356,7 +2356,7 @@
               <button class="pdf-toolbar-btn" onclick="window.setModalImgZoom(2.0)" title="以 200% 超高清晰度檢視文字細節">🔍 200%</button>
               <button class="pdf-toolbar-btn" onclick="window.rotateModalImg()" title="旋轉">↻</button>
               <button class="pdf-toolbar-btn" onclick="window.resetModalImg()" title="還原">⟲</button>
-              <a href="${item.localFile || imgSrc}" download="${item.fileName || 'image.jpg'}" class="pdf-toolbar-btn btn-accent" title="下載原圖">💾 下載原圖</a>
+              <a href="${item.localFile || imgSrc}" download="${item.fileName || 'image.jpg'}" class="pdf-toolbar-btn btn-accent pdf-toolbar-download-dup" title="下載原圖">💾 下載原圖</a>
             </div>
           </div>
           <div class="photo-viewer-stage">
@@ -3109,7 +3109,7 @@
               <button class="pdf-toolbar-btn" onclick="window.zoomModalImg(-0.2)">-</button>
               <button class="pdf-toolbar-btn" onclick="window.rotateModalImg()">↻</button>
               <button class="pdf-toolbar-btn" onclick="window.resetModalImg()">⟲</button>
-              <a href="${imgSrc}" download="${escapeHtml(title)}.jpg" class="pdf-toolbar-btn btn-accent">💾 下載佐證原件</a>
+              <a href="${imgSrc}" download="${escapeHtml(title)}.jpg" class="pdf-toolbar-btn btn-accent pdf-toolbar-download-dup">💾 下載佐證原件</a>
             </div>
           </div>
           <div class="photo-viewer-stage">
