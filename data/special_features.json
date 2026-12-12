@@ -770,7 +770,7 @@
       "TSSCI期刊發表",
       "教育廣播電台專訪"
     ],
-    "overview": "徐秉鴻老師深耕科學探究與實作教學，引導學生從餐桌日常生活（吃火鍋溢鍋現象）到農產廢棄物（香蕉假莖結構）提出問題、建立假說並進行嚴謹實驗驗證。連續指導團隊在國教署全國科學探究競賽奪下 2 屆全國第一名金獎，並將教學歷程轉化發表為 TSSCI 核心期刊第一作者論文！",
+    "overview": "徐秉鴻老師深耕科學探究與實作教學，引導學生從餐桌日常生活（吃火鍋溢鍋現象）到農產廢棄物（香蕉假莖結構）提出問題、建立假說並進行嚴謹實驗驗證。連續指導團隊在國教署全國科學探究競賽奪下 2 屆全國第一名金獎、2026 年與團隊榮獲教師組銅獎，更將 STEM 探究教學歷程兩度轉化發表於國內科學教育最高等級 TSSCI 第一級期刊《科學教育學刊》（Vol. 33(1) ＆ Vol. 34(3)）！",
     "sdgs": [
       {
         "code": "探究精神 1",
@@ -805,12 +805,33 @@
         "content": "徐秉鴻老師親自率領永貞教學團隊參賽，將多肉植物抗旱逆境探究與校本心靈韌性課程化為完整探究作品，榮獲全國教師組第三名肯定。"
       },
       {
-        "name": "學術高峰：TSSCI 核心期刊論文第一作者發表",
+        "name": "學術高峰（一）：TSSCI 第一級期刊論文第一作者發表",
         "focus": "《科學教育學刊》第 33 卷第 1 期 (2025)",
         "content": "與指導教授蔡執仲博士共同發表《探討結合STEM議題的5E探究教學模式在設計國中探究與實作課程之研究》，為國中探究與實作課程奠定堅實的教學理論基礎。"
+      },
+      {
+        "name": "學術高峰（二）：2026 TSSCI 第一級期刊二度獲刊與官方英文研究簡報",
+        "focus": "《科學教育學刊》第 34 卷第 3 期 (2026) · CJSE Research Briefs",
+        "content": "與蔡執仲博士合作發表《STEM專題導向探究教學情境中教師專業成長轉化歷程之研究》（The Transformative Process of Teacher Professional Growth in STEM Project-Based Inquiry Teaching Contexts），運用 Clarke & Hollingsworth (2002) 互動模式剖析教師如何將課堂學生抗拒轉化為課程再設計契機，並同步刊出 3 頁官方英文研究簡報（CJSE Research Briefs Vol. 34, No. 3）。"
       }
     ],
     "photos": [
+      {
+        "url": "downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.jpg",
+        "caption": "【2026 TSSCI 第一級期刊獲刊】《科學教育學刊》Vol. 34(3) 官方中英文刊登證明（蔡執仲、徐秉鴻，2026.10.06）"
+      },
+      {
+        "url": "downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p1.jpg",
+        "caption": "【CJSE Research Briefs Vol. 34(3) · P.1】Overview, Key Points & Introduction（英文研究簡報第 1 頁）"
+      },
+      {
+        "url": "downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p2.jpg",
+        "caption": "【CJSE Research Briefs Vol. 34(3) · P.2】Findings & STEM 教師專業成長互動模式圖（英文研究簡報第 2 頁）"
+      },
+      {
+        "url": "downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p3.jpg",
+        "caption": "【CJSE Research Briefs Vol. 34(3) · P.3】Takeaways & 師培實務啟示（英文研究簡報第 3 頁）"
+      },
       {
         "url": "downloads/feature_photos/science_fair_01.jpg",
         "caption": "科學探究實驗操作與數據量測現場"
@@ -833,6 +854,16 @@
       }
     ],
     "documents": [
+      {
+        "title": "【2026 最新獲刊】TSSCI 第一級期刊《科學教育學刊》Vol. 34, No. 3 官方英文研究簡報（CJSE Research Briefs 完整 3 頁 PDF）",
+        "path": "downloads/attachments/4100000012_CJSE_Research_Brief_34_3_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "【2026 最新獲刊】TSSCI 第一級期刊《科學教育學刊》Vol. 34, No. 3 官方中英文刊登證明書（蔡執仲*、徐秉鴻）",
+        "path": "downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.pdf",
+        "type": "pdf"
+      },
       {
         "title": "【手繪】科學探究競賽-國小組.pdf（2026全國科學探究競賽國小組入選作品《竹節蟲「黃二」的生命奇蹟》完整手繪探究繪本）",
         "path": "downloads/attachments/【手繪】科學探究競賽-國小組.pdf",

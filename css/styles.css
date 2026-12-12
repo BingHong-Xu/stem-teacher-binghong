@@ -6830,6 +6830,228 @@ html, body {
 }
 
 /* 1080p+ High-DPI Crisp Image Rendering Optimization */
+/* CJSE Vol. 34(3) Official Publication & Research Briefs Visual Showcase */
+.cjse-feature-block {
+  grid-column: 1 / -1;
+  background: linear-gradient(155deg, rgba(6, 95, 70, 0.06) 0%, rgba(29, 78, 216, 0.04) 55%, var(--bg-card) 100%);
+  border: 1.5px solid rgba(5, 150, 105, 0.32);
+  border-top: 4px solid #047857;
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+[data-theme="dark"] .cjse-feature-block {
+  background: linear-gradient(155deg, rgba(6, 95, 70, 0.2) 0%, rgba(30, 41, 59, 0.72) 100%);
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+.cjse-feature-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem 1rem;
+}
+
+.cjse-kicker-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.cjse-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.22rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  background: rgba(5, 150, 105, 0.14);
+  color: #047857;
+  border: 1px solid rgba(5, 150, 105, 0.3);
+}
+
+[data-theme="dark"] .cjse-badge {
+  background: rgba(16, 185, 129, 0.18);
+  color: #6ee7b7;
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+.cjse-badge.gold {
+  background: rgba(217, 119, 6, 0.13);
+  color: #b45309;
+  border-color: rgba(217, 119, 6, 0.32);
+}
+
+[data-theme="dark"] .cjse-badge.gold {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fcd34d;
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.cjse-title-zh {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 900;
+  color: var(--text-main);
+  line-height: 1.4;
+  margin: 0 0 0.2rem 0;
+}
+
+.cjse-title-en {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.cjse-meta-line {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+  line-height: 1.6;
+}
+
+.cjse-highlights-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.cjse-highlight-pill {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid #059669;
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.cjse-highlight-pill strong {
+  display: block;
+  color: var(--text-main);
+  font-size: 0.84rem;
+  margin-bottom: 0.2rem;
+}
+
+.cjse-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.cjse-page-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  text-align: left;
+  padding: 0;
+}
+
+.cjse-page-card:hover {
+  transform: translateY(-3px);
+  border-color: #059669;
+  box-shadow: var(--shadow-md);
+}
+
+.cjse-page-thumb-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4.2;
+  background: #f8fafc;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.cjse-page-thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.cjse-page-card:hover .cjse-page-thumb-wrap img {
+  transform: scale(1.03);
+}
+
+.cjse-page-tag {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(6, 78, 59, 0.9);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+
+.cjse-page-caption {
+  padding: 0.65rem 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.4;
+}
+
+.cjse-page-caption span {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+.cjse-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  padding-top: 0.25rem;
+}
+
+@media (max-width: 960px) {
+  .cjse-highlights-row {
+    grid-template-columns: 1fr;
+  }
+  .cjse-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .cjse-feature-block {
+    padding: 1rem 1rem;
+  }
+  .cjse-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .cjse-actions-row a,
+  .cjse-actions-row button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
 .card-preview-img,
 .sa-ev-thumb,
 .sa-album-cover,
