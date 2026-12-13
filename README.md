@@ -24,10 +24,11 @@
   - [`special-aesthetic.html`](special-aesthetic.html)：🎨 **【跨領域美感卓越領航】幾何美學與生活探究**
   - [`special-reading.html`](special-reading.html)：📖 **【閱讀深耕 × 適性科技】圖推教師與「識字金銀島」實踐**
   - [`special-international.html`](special-international.html)：🏮 **【在地文化 × 國際接軌】「紅磚窗外有世界」蘆竹湳古厝國際教育**
-- **三大經典視覺風格自由切換（全版型完整支援深／淺色主題）**：
-  1. [`index.html`](index.html)：🔬 **永續教育 × STREAM 旗艦版**
+- **三大經典視覺風格自由切換＋18 頁 HTML 互動簡報（全版型完整支援深／淺色主題）**：
+  1. [`index.html`](index.html)：🔬 **永續教育 × STREAM 旗艦版**（內含首頁 `「簡報欄位」` 章節直達導覽）
   2. [`academic.html`](academic.html)：🏛️ **學院卓越智庫版**
   3. [`literary.html`](literary.html)：🌿 **自然走讀與書香人文版**
+  4. [`slides.html`](slides.html)：🎬 **18 頁 16:9 向量自適應 HTML 互動簡報**（支援總覽 `O`、講者備註 `N`、閱讀模式 `T`、深淺主題 `D`、全螢幕 `F`、觸控滑動與 `Ctrl+P` 列印 16:9 PDF）
 
 ---
 
@@ -65,7 +66,8 @@
 ```
 binghong-teaching-portfolio/
 │
-├── index.html                     # 主教學成果與永續教育旗艦網站（可直接雙擊離線開啟）
+├── index.html                     # 主教學成果與永續教育旗艦網站（含簡報欄位，可直接雙擊離線開啟）
+├── slides.html                    # 18 頁 16:9 向量自適應 HTML 互動簡報專頁
 ├── academic.html                  # 風格二：學院卓越智庫版
 ├── literary.html                  # 風格三：自然走讀與書香人文版
 ├── special-sustainability.html    # 專題零：2026 台灣傑出永續教育人物 獨立深度專頁

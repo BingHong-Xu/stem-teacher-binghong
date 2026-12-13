@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/styles.css?v=20261212d">
+  <link rel="stylesheet" href="css/styles.css?v=20261213b">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要內容</a>
@@ -48,6 +48,10 @@
       </a>
 
       <div class="header-actions">
+        <a href="#presentation-hub" class="btn-outline btn-slides-nav hide-on-mobile" title="檢視 HTML 互動簡報欄位與 18 頁 16:9 簡報專頁">
+          <span>🎬</span>
+          <span>簡報欄位</span>
+        </a>
         <a href="#sustainability-showcase" class="btn-sust-nav hide-on-mobile" title="2026 台灣傑出永續教育人物獎・五大構面與 93 場 SDGs 互動策展">
           <span>🌍</span>
           <span>傑出永續教育人物</span>
@@ -99,6 +103,14 @@
                 <span class="style-item-desc">環境教育、走讀古厝與晨讀推廣</span>
               </div>
             </a>
+            <a href="slides.html" class="style-menu-item" role="menuitem" style="border-top: 1px dashed var(--border); margin-top: 0.25rem; padding-top: 0.65rem;">
+              <span class="style-item-icon">🎬</span>
+              <div class="style-item-text">
+                <span class="style-item-title">HTML 互動簡報（18 頁 16:9）</span>
+                <span class="style-item-desc">全螢幕簡報、總覽網格、講者備註與閱讀模式</span>
+              </div>
+              <span class="style-item-badge" style="background: rgba(37, 111, 232, 0.14); color: var(--primary);">簡報 ↗</span>
+            </a>
           </div>
         </div>
 
@@ -124,6 +136,14 @@
   <nav id="mobileNavMenu" class="mobile-nav-menu" style="display: none;" aria-label="行動端選單">
     <div class="mobile-nav-inner">
       <div class="mobile-nav-section-title">網站專題與資料庫捷徑</div>
+      <a href="#presentation-hub" class="mobile-nav-link" onclick="window.closeMobileNav()" style="background: rgba(37,111,232,0.08); border-color: rgba(37,111,232,0.28);">
+        <span>🎬 簡報欄位（18 頁互動簡報導覽）</span>
+        <span>&rarr;</span>
+      </a>
+      <a href="slides.html" class="mobile-nav-link">
+        <span>🎞️ 直接開啟 18 頁 HTML 互動簡報</span>
+        <span>↗</span>
+      </a>
       <a href="#sustainability-showcase" class="mobile-nav-link" onclick="window.closeMobileNav()" style="background: rgba(5,150,105,0.08); border-color: rgba(5,150,105,0.28);">
         <span>🌍 2026 台灣傑出永續教育人物旗艦策展</span>
         <span>&rarr;</span>
@@ -340,6 +360,10 @@
 
         <!-- 快捷行動組 (繽紛色點配色) -->
         <div class="hero-cta-group">
+          <a href="#presentation-hub" class="btn-outline btn-cta-slides">
+            <span>🎬</span>
+            <span>HTML 互動簡報（18 頁）</span>
+          </a>
           <a href="#sustainability-showcase" class="btn-primary btn-sust-hero">
             <span>🌍</span>
             <span>2026 傑出永續教育人物策展</span>
@@ -359,6 +383,125 @@
           <a href="#portfolio-catalog" class="btn-outline btn-cta-orange">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             <span>檢索 <span data-count="items">1,179</span> 筆成果庫</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Presentation Hub Section (簡報欄位：18 頁 16:9 向量自適應 HTML 互動簡報入口) -->
+  <section id="presentation-hub" class="presentation-hub-section" aria-label="HTML 互動簡報欄位">
+    <div class="pres-hub-shell">
+      <div class="pres-hub-card">
+        <div class="pres-hub-main">
+          <div class="pres-hub-eyebrow">
+            <span>🎬</span>
+            <span>INTERACTIVE HTML PRESENTATION · 16:9 向量自適應簡報</span>
+          </div>
+          <h2 class="pres-hub-title">徐秉鴻老師 教學與永續成果 HTML 互動簡報</h2>
+          <p class="pres-hub-desc">
+            將本網站 <strong>1,179 筆數位典藏</strong>、<strong>2026 台灣傑出永續教育人物專輯</strong>、<strong>全國科學探究雙料金獎</strong>、<strong>TSSCI 第一級《科學教育學刊》33(1)／34(3)</strong> 與 <strong>9 大研究計畫</strong> 精煉為 <strong>18 頁全螢幕 HTML 簡報</strong>。支援鍵盤與手機滑動換頁、總覽網格、講者備註、深淺雙主題、手機流式閱讀與一鍵列印 PDF。
+          </p>
+          <div class="pres-hub-cta-row">
+            <a href="slides.html#slide-1" class="pres-hub-btn-primary">
+              <span>🎬 開啟完整 HTML 簡報（18 頁全覽）</span>
+              <span>↗</span>
+            </a>
+            <a href="slides.html#slide-3" class="pres-hub-btn-secondary">
+              <span>🌱 直達 2026 傑出永續人物章節</span>
+              <span>↗</span>
+            </a>
+          </div>
+          <div class="pres-hub-chips">
+            <span class="pres-hub-chip">📑 18 頁精選投影片</span>
+            <span class="pres-hub-chip">📐 16:9 向量自適應</span>
+            <span class="pres-hub-chip">⌨️ 鍵盤・觸控・全螢幕</span>
+            <span class="pres-hub-chip">🎤 講者備註＋📖 閱讀模式</span>
+          </div>
+        </div>
+
+        <div class="pres-hub-tracks">
+          <div class="pres-tracks-head">
+            <span>🧭 兩大導覽主軸（點擊即進簡報舞台）</span>
+            <span>SLIDES 01–18</span>
+          </div>
+          <a href="slides.html#slide-1" class="pres-track-card">
+            <div class="pres-track-top">
+              <span class="pres-track-badge">🌱 上篇・永續人物與教學現場</span>
+              <span class="pres-track-range">Slide 01 – 10</span>
+            </div>
+            <div class="pres-track-title">2026 傑出永續人物專輯、多肉 SEL、跨域美感與明日閱讀</div>
+            <p class="pres-track-desc">涵蓋人物專輯、五大構面 99 項佐證、多肉植療義賣、115 美感標竿學校、識字金銀島、圖書館策展與蘆竹湳／高美濕地走讀。</p>
+            <span class="pres-track-go">開啟上篇互動簡報 ↗</span>
+          </a>
+          <a href="slides.html#slide-11" class="pres-track-card">
+            <div class="pres-track-top">
+              <span class="pres-track-badge blue">📚 下篇・競賽奪冠、TSSCI 期刊與計畫</span>
+              <span class="pres-track-range">Slide 11 – 18</span>
+            </div>
+            <div class="pres-track-title">科探雙料金獎、115 教案雙喜、《科學教育學刊》34(3) 與 9 大計畫</div>
+            <p class="pres-track-desc">完整展示全國科探獎狀、反毒特優＆生命教育優等教案、CJSE 34(3) 官方刊登證明與 3 頁英文簡報、研討發表與擴散影響。</p>
+            <span class="pres-track-go">開啟下篇互動簡報 ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pres-hub-chapters-card">
+        <div class="pres-chapters-head">
+          <div class="pres-chapters-title">
+            <span>🗂️ 章節快速直達</span>
+            <span style="font-size: 0.82rem; font-weight: 600; color: var(--text-muted);">點選任一張卡片直接跳至該章節投影片</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap;">
+            <span class="pres-chapters-keys">快捷鍵：O 總覽 · N 備註 · T 閱讀 · D 深淺 · F 全螢幕</span>
+            <button type="button" class="section-collapse-btn" aria-expanded="true" aria-controls="presChapterGridBody" onclick="window.toggleSectionCollapse(this, 'presChapterGridBody')">
+              <span class="collapse-btn-label">收合章節目錄 ▴</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="presChapterGridBody" class="pres-chapter-grid section-collapsible-body">
+          <a href="slides.html#slide-1" class="pres-chapter-card">
+            <span class="pres-ch-num c1">01</span>
+            <div class="pres-ch-body">
+              <span class="pres-ch-name">開場信念與四大專業定位</span>
+              <span class="pres-ch-meta">Slide 01–02 · 核心信念、環教認證與教學研究定位</span>
+            </div>
+          </a>
+          <a href="slides.html#slide-3" class="pres-chapter-card">
+            <span class="pres-ch-num c2">02</span>
+            <div class="pres-ch-body">
+              <span class="pres-ch-name">2026 傑出永續教育人物專輯</span>
+              <span class="pres-ch-meta">Slide 03–04 · 人物專輯全文精要、五大構面 99 佐證</span>
+            </div>
+          </a>
+          <a href="slides.html#slide-6" class="pres-chapter-card">
+            <span class="pres-ch-num c3">03</span>
+            <div class="pres-ch-body">
+              <span class="pres-ch-name">多肉植療 SEL × 跨領域美感標竿</span>
+              <span class="pres-ch-meta">Slide 05–07 · 以植為鏡、美數數美與織竹嘗樂實踐</span>
+            </div>
+          </a>
+          <a href="slides.html#slide-8" class="pres-chapter-card">
+            <span class="pres-ch-num c4">04</span>
+            <div class="pres-ch-body">
+              <span class="pres-ch-name">明日閱讀 MSSR × 圖書館策展走讀</span>
+              <span class="pres-ch-meta">Slide 08–10 · 識字金銀島、書中自有祕密基地與高美濕地</span>
+            </div>
+          </a>
+          <a href="slides.html#slide-11" class="pres-chapter-card">
+            <span class="pres-ch-num c5">05</span>
+            <div class="pres-ch-body">
+              <span class="pres-ch-name">全國科探雙料金獎＆115 教案雙喜</span>
+              <span class="pres-ch-meta">Slide 11–12 · 2022／2025 金獎、2026 銅獎與反毒特優</span>
+            </div>
+          </a>
+          <a href="slides.html#slide-13" class="pres-chapter-card">
+            <span class="pres-ch-num c6">06</span>
+            <div class="pres-ch-body">
+              <span class="pres-ch-name">TSSCI《科學教育學刊》＆ 9 大計畫</span>
+              <span class="pres-ch-meta">Slide 13–18 · CJSE 34(3) 證明與英文簡報、9 大計畫與入口</span>
+            </div>
           </a>
         </div>
       </div>
@@ -1051,6 +1194,9 @@
       </div>
 
       <div class="footer-links">
+        <a href="slides.html">
+          🎬 18 頁 HTML 互動簡報
+        </a>
         <a href="special-sustainability.html">
           🌍 傑出永續教育人物專頁
         </a>
@@ -1088,7 +1234,7 @@
   </button>
 
   <!-- Scripts -->
-  <script src="js/data.js?v=20261212d" defer></script>
-  <script src="js/app.js?v=20261212d" defer></script>
+  <script src="js/data.js?v=20261213" defer></script>
+  <script src="js/app.js?v=20261213" defer></script>
 </body>
 </html>
