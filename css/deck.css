@@ -850,6 +850,139 @@ html, body {
   grid-template-columns: 1fr;
 }
 
+.sl-split-media.stacked {
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 14px;
+}
+
+/* Template 4B: Combo Layout — Left Text + Landscape Photo(s), Right Full-Height Portrait Poster */
+.sl-combo-poster {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 356px;
+  gap: 22px;
+  flex: 1;
+  min-height: 0;
+  align-items: stretch;
+}
+
+.sl-combo-left {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 0;
+}
+
+.sl-combo-right {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.sl-combo-right .sl-photo-frame {
+  flex: 1;
+}
+
+.sl-bullet-panel.compact {
+  padding: 18px 22px;
+  gap: 10px;
+  flex: 0 0 auto;
+  justify-content: flex-start;
+}
+
+.sl-bullet-panel.compact .sl-quote-callout {
+  font-size: 16.5px;
+  line-height: 1.5;
+  padding: 10px 14px;
+}
+
+.sl-bullet-panel.compact .sl-list {
+  gap: 8px;
+}
+
+.sl-bullet-panel.compact .sl-list li {
+  font-size: 14.5px;
+  line-height: 1.5;
+  padding-left: 18px;
+}
+
+.sl-bullet-panel.compact .sl-list li::before {
+  top: 7px;
+  width: 7px;
+  height: 7px;
+}
+
+.sl-landscape-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  flex: 1;
+  min-height: 0;
+}
+
+.sl-landscape-single {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.sl-landscape-single .sl-photo-frame {
+  flex: 1;
+}
+
+/* Template 4C: Top 4-Card Story Strip + Bottom 3-Column Wide Landscape Gallery */
+.sl-story-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+  min-height: 0;
+}
+
+.sl-story-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  flex: 0 0 auto;
+}
+
+.sl-story-card {
+  background: var(--slide-card);
+  border: 1px solid var(--rule);
+  border-top: 4px solid var(--emerald);
+  border-radius: 14px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sl-story-card.c2 { border-top-color: var(--purple); }
+.sl-story-card.c3 { border-top-color: var(--accent); }
+.sl-story-card.c4 { border-top-color: var(--gold); }
+
+.sl-story-card h4 {
+  font-size: 15.5px;
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.sl-story-card p {
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: var(--muted);
+}
+
+.sl-gallery-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  flex: 1;
+  min-height: 0;
+}
+
 .sl-photo-frame {
   background: var(--slide-card);
   border: 1px solid var(--rule);
@@ -1016,16 +1149,17 @@ html, body {
   background: #0f1f33;
   color: #f8fafc;
   border-radius: 18px;
-  padding: 30px 32px;
+  padding: 22px 26px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  justify-content: space-between;
+  gap: 14px;
   border: 1px solid #243b55;
   box-shadow: 0 12px 30px rgba(15, 23, 42, 0.22);
 }
 
 .sl-paper-item {
-  padding: 18px 20px;
+  padding: 15px 18px;
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.06);
   border-left: 4px solid #34d399;
@@ -1035,26 +1169,30 @@ html, body {
   border-left-color: #60a5fa;
 }
 
+.sl-paper-item.purple {
+  border-left-color: #a78bfa;
+}
+
 .sl-paper-item .tag {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 800;
   color: #fcd34d;
-  margin-bottom: 6px;
+  margin-bottom: 5px;
   display: block;
 }
 
 .sl-paper-item h4 {
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 800;
-  line-height: 1.4;
+  line-height: 1.36;
   color: #ffffff;
-  margin-bottom: 6px;
+  margin-bottom: 5px;
 }
 
 .sl-paper-item p {
-  font-size: 14px;
-  line-height: 1.55;
+  font-size: 13.5px;
+  line-height: 1.5;
   color: #cbd5e1;
 }
 
