@@ -692,6 +692,227 @@ html, body {
   font-weight: 600;
 }
 
+/* Template 1B: Landscape-Safe Editorial Cover (Zero Face/Group Cropping) */
+.sl-cover-wide {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 36px;
+  width: 100%;
+  height: 100%;
+  padding: 50px 56px 48px;
+  align-items: stretch;
+}
+
+.sl-cover-wide-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.sl-cover-wide-left .sl-cover-h1 {
+  font-size: 38px;
+  line-height: 1.28;
+  margin-top: 16px;
+}
+
+.sl-cover-wide-left .sl-cover-sub {
+  font-size: 18px;
+  line-height: 1.62;
+}
+
+.sl-cover-wide-right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+}
+
+.sl-cover-wide-photo {
+  flex: 1;
+  min-height: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--slide-card);
+  border: 1px solid var(--rule);
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
+  display: flex;
+  flex-direction: column;
+}
+
+.sl-cover-wide-photo img {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center 35%;
+  display: block;
+}
+
+.sl-cover-wide-photo img.contain {
+  object-fit: contain;
+  background: #f8fafc;
+  padding: 8px;
+}
+
+.sl-cover-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  flex: 0 0 auto;
+}
+
+.sl-cover-stat-box {
+  background: var(--slide-card);
+  border: 1px solid var(--rule);
+  border-top: 4px solid var(--emerald);
+  border-radius: 14px;
+  padding: 12px 12px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sl-cover-stat-box:nth-child(2) { border-top-color: var(--accent); }
+.sl-cover-stat-box:nth-child(3) { border-top-color: var(--purple); }
+.sl-cover-stat-box:nth-child(4) { border-top-color: var(--gold); }
+
+.sl-cover-stat-box strong {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.sl-cover-stat-box span {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+/* Additional Balanced Deck Grids for Pillar & Spotlight Presentations */
+.sl-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  flex: 1;
+  min-height: 0;
+}
+
+.sl-grid-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 18px;
+  flex: 1;
+  min-height: 0;
+}
+
+.sl-grid-2x3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 16px;
+  flex: 1;
+  min-height: 0;
+}
+
+.sl-gallery-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  flex: 1;
+  min-height: 0;
+}
+
+.sl-rich-card {
+  background: var(--slide-card);
+  border: 1px solid var(--rule);
+  border-left: 5px solid var(--emerald);
+  border-radius: 16px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  min-height: 0;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.sl-rich-card.c2 { border-left-color: var(--accent); }
+.sl-rich-card.c3 { border-left-color: var(--purple); }
+.sl-rich-card.c4 { border-left-color: var(--gold); }
+.sl-rich-card.c5 { border-left-color: var(--coral); }
+
+.sl-rich-card .kicker {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--emerald);
+  letter-spacing: 0.04em;
+}
+
+.sl-rich-card.c2 .kicker { color: var(--accent); }
+.sl-rich-card.c3 .kicker { color: var(--purple); }
+.sl-rich-card.c4 .kicker { color: var(--gold); }
+.sl-rich-card.c5 .kicker { color: var(--coral); }
+
+.sl-rich-card h3 {
+  font-size: 19px;
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 1.32;
+}
+
+.sl-rich-card p {
+  font-size: 14.5px;
+  line-height: 1.56;
+  color: var(--muted);
+}
+
+.sl-meta-strip-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  flex: 0 0 auto;
+}
+
+.sl-meta-box {
+  background: var(--slide-card);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 13px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sl-meta-box small {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--emerald);
+  letter-spacing: 0.04em;
+}
+
+.sl-meta-box strong {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.sl-feature-single-photo {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.sl-feature-single-photo .sl-photo-frame {
+  flex: 1;
+}
+
 /* Template 2: 4-Column Numbered Cards */
 .sl-grid-4 {
   display: grid;

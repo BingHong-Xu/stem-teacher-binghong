@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-deck-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>徐秉鴻老師｜四大核心專區「閱讀推動」HTML 互動簡報</title>
+  <meta name="description" content="以閱讀為翼・跨域逐夢 ‧ 永貞國小圖書館閱讀推動全方位計畫 — 全校身教式晨讀 MSSR · 明日閱讀聊書典範 · 識字金銀島數位適性研究發表。16:9 向量自適應 HTML 互動簡報，支援總覽、講者備註、閱讀模式、深淺主題與 PDF 列印。">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="downloads/site_assets/avatar.jpg" type="image/jpeg">
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage ? window.localStorage.getItem('deck-theme') : null;
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-deck-theme', saved);
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/deck.css?v=20261214">
+</head>
+<body>
+  <header class="deck-toolbar">
+    <div class="toolbar-left">
+      <a href="index.html#teaching-three-pillars" class="toolbar-back" title="返回四大核心專區">
+        <span>←</span>
+        <span class="back-label">返回四大核心專區</span>
+      </a>
+      <span class="toolbar-divider" aria-hidden="true"></span>
+      <span class="toolbar-kicker">📖 四大核心專區</span>
+      <span class="toolbar-title">閱讀推動｜以閱讀為翼・跨域逐夢 ‧ 永貞國小圖書館閱讀推動全方位計畫</span>
+    </div>
+
+    <div class="toolbar-actions" role="toolbar" aria-label="簡報控制列">
+      <button type="button" id="btnOverview" class="tool-btn" title="投影片總覽網格 (O)">🗂️ 總覽</button>
+      <button type="button" id="btnNotes" class="tool-btn" title="展開講者備註 (N)">🎤 備註</button>
+      <button type="button" id="btnReading" class="tool-btn" title="流式閱讀模式，適合手機長文細讀 (T)">📖 閱讀</button>
+      <button type="button" id="btnDeckTheme" class="tool-btn" title="切換暖白／深色劇院主題 (D)">🌙 深色</button>
+      <button type="button" id="btnFullscreen" class="tool-btn" title="全螢幕簡報模式 (F)">⛶ 全螢幕</button>
+    </div>
+  </header>
+
+  <button type="button" id="btnExitImmersive" class="exit-immersive-btn" title="離開全螢幕 (Esc)">✕ 離開全螢幕</button>
+
+  <main class="deck-main">
+    <div class="deck-stage-shell">
+      <div id="deckStageWrap" class="deck-stage-wrap" tabindex="0" aria-label="16:9 互動投影片舞台">
+        <button type="button" id="stageTapPrev" class="stage-tap-zone stage-tap-prev" aria-label="上一頁投影片"></button>
+        <button type="button" id="stageTapNext" class="stage-tap-zone stage-tap-next" aria-label="下一頁投影片"></button>
+        <div id="slideIndexBadge" class="slide-index-badge" aria-hidden="true">01</div>
+
+        <div id="deckStageScaler" class="deck-stage-scaler">
+
+          <section class="deck-slide is-active" data-section="核心專區總覽" data-title="以閱讀為翼・跨域逐夢 ‧ 永貞國小圖書館閱讀推動全方位計畫">
+            <div class="sl-cover-wide">
+              <div class="sl-cover-wide-left">
+                <div>
+                  <div class="sl-cover-kicker">📖 四大核心成果專區 · 閱讀推動</div>
+                  <div class="sl-cover-meta-badge">📖 永貞國小閱推專任 · 聊書典範教師</div>
+                  <h1 class="sl-cover-h1">以閱讀為翼・跨域逐夢 ‧ 永貞國小圖書館閱讀推動全方位計畫</h1>
+                  <div class="sl-cover-bar"></div>
+                  <p class="sl-cover-sub">全校身教式晨讀 MSSR · 明日閱讀聊書典範 · 識字金銀島數位適性研究發表</p>
+                </div>
+                <div class="sl-cover-author">
+                  <strong>苗栗縣頭份市永貞國民小學</strong><br>
+                  113 ～ 115學年度 (2024 ～ 2026) ｜ 圖書館閱讀推動專任教師 / 夢的N次方國小國語實踐家 / 國際教育中心專員
+                </div>
+              </div>
+              <div class="sl-cover-wide-right">
+                <div class="sl-cover-wide-photo">
+                  <img src="downloads/feature_photos/reading_nknu_pair_guidance_group.jpg" alt="以閱讀為翼・跨域逐夢 ‧ 永貞國小圖書館閱讀推動全方位計畫">
+                </div>
+                <div class="sl-cover-stats-strip">
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>3 篇國際發表</strong>
+                      <span>學術論文發表</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>聊書典範教師</strong>
+                      <span>專業教師認證</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>MSSR 普及化</strong>
+                      <span>全校晨讀推動</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>識字金銀島</strong>
+                      <span>適性平台研究</span>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="核心實踐亮點（上）" data-title="閱讀推動｜三大核心實踐亮點（一）">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">CORE HIGHLIGHTS · PART 1</div>
+                  <h2 class="sl-title">📖 閱讀推動：三大核心實踐亮點（上）</h2>
+                  <p class="sl-sub">學術指導：國立高雄師範大學 方金雅 教授、教育部閱讀推動輔導團</p>
+                </div>
+                <span class="sl-tag-pill">113 ～ 115學年度 (2024 ～ 2026)</span>
+              </div>
+              <div class="sl-grid-3">
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c1">01</span>
+                    <h3>🎯 2026 夢的N次方（臺中場）從讀到寫教學發表</h3>
+                    <p>完整收錄《2026臺中場-徐秉鴻-定稿.pdf》國小國語A班「從讀到寫——課文為本的讀寫教學」35頁完整實踐簡報，展現課文結構拆解、閱讀策略鷹架與讀寫結合實務。</p>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c2">02</span>
+                    <h3>🌅 全校身教式持續安靜晨讀 (MSSR)</h3>
+                    <p>建立永貞國小常態化晨讀文化，由校長、處室主任、各班導師與科任教師全員以身作則，與孩子在晨光中共同沉浸於自主閱讀的世界；並拓展至英語明日閱讀聽讀。</p>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c3">03</span>
+                    <h3>💬 明日閱讀認證與聊書典範</h3>
+                    <p>榮獲中華明日閱讀協會認證「聊書典範教師」與「明日英文聽讀教師認證」；發展班級聊書迴圈，引導學生從單向閱讀邁向雙向對話、深層提問與多元文本思辨。</p>
+                  </div>
+                
+              </div>
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜四大核心專區專屬簡報 · 閱讀推動</span>
+                <span>苗栗縣頭份市永貞國民小學</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="核心實踐亮點（下）" data-title="閱讀推動｜三大核心實踐亮點（二）">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow purple">CORE HIGHLIGHTS · PART 2</div>
+                  <h2 class="sl-title">📖 閱讀推動：深化創新與擴散影響（下）</h2>
+                  <p class="sl-sub">從課堂扎根邁向校本共創、學術研究發表與跨縣市社群影響力</p>
+                </div>
+                <span class="sl-tag-pill">知行合一 · 系統化典藏</span>
+              </div>
+              <div class="sl-grid-3">
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c4">04</span>
+                    <h3>🏝️ 國教署識字評估計畫與「識字金銀島」適性教學</h3>
+                    <p>結合教育部國教署「國民中小學學生識字能力評估第四、五、六、七期計畫」與高師大方金雅教授團隊之「識字金銀島」線上學習平台，針對高年級學生進行識字適性介入，連續於 2025/2026 PAIR 與 TALP 國際研討會正式發表 3 篇學術論文，並指導學生勇奪「識…</p>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c5">05</span>
+                    <h3>🛡️ 閱讀融入反毒與生命教育教案【連兩年全縣特優／優等】</h3>
+                    <p>114、115 連續兩年度榮獲苗栗縣毒品危害防制融入課程教案比賽【全縣特優】（《我不「毒」特！我的健康防衛隊》等），並榮獲 115 年度生命教育議題融入課程教案【優等】。</p>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c1">06</span>
+                    <h3>🏛️ 圖書館意象升級與跨域策展</h3>
+                    <p>規劃「圖書館改建意象4.0」，打造以學生為中心的智慧閱讀環境；策辦「客語新世界」、「Discover Miaoli」、「世界各國文化走讀」等多元主題書展。</p>
+                  </div>
+                
+              </div>
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜四大核心專區專屬簡報 · 閱讀推動</span>
+                <span>完整佐證與教案皆收錄於數位典藏庫</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="學術發表與讀寫實踐" data-title="夢 N 臺中場實踐家與 3 篇 PAIR／TALP 國際研討會論文">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow gold">CONFERENCES &amp; ADAPTIVE LITERACY RESEARCH</div>
+                  <h2 class="sl-title">從讀到寫實踐家 ×「識字金銀島」國際研討會發表</h2>
+                  <p class="sl-sub">以國教署第四～七期識字評估計畫為實證基礎，連結第一線晨讀聊書與學術實證發表</p>
+                </div>
+                <span class="sl-tag-pill">📖 2026 明日閱讀典範學校</span>
+              </div>
+              <div class="sl-dark-split">
+                <div class="sl-dark-panel">
+                  
+                    <div class="sl-paper-item" style="padding: 11px 16px;">
+                      <span class="tag">PUBLICATION 01</span>
+                      <h4 style="font-size: 15px; margin-bottom: 0;">2026 夢的N次方（臺中場）國小國語A班實踐家發表：「從讀到寫——課文為本的讀寫教學」（2026臺中場-徐秉鴻-定稿.pdf）</h4>
+                    </div>
+                  
+                    <div class="sl-paper-item blue" style="padding: 11px 16px;">
+                      <span class="tag">PUBLICATION 02</span>
+                      <h4 style="font-size: 15px; margin-bottom: 0;">2026 PAIR【第16屆閱讀評量與教學國際研討會】「應用『識字金銀島』平台於國小高年級識字適性教學之成效」</h4>
+                    </div>
+                  
+                    <div class="sl-paper-item purple" style="padding: 11px 16px;">
+                      <span class="tag">PUBLICATION 03</span>
+                      <h4 style="font-size: 15px; margin-bottom: 0;">2025 TALP【自主學習節暨數位學習行為與成效分析研討會＠教育部】「探究『識字金銀島』平台對國小五年級適性學習成效與行為分析之影響」</h4>
+                    </div>
+                  
+                    <div class="sl-paper-item" style="padding: 11px 16px;">
+                      <span class="tag">PUBLICATION 04</span>
+                      <h4 style="font-size: 15px; margin-bottom: 0;">2025 PAIR【第15屆閱讀評量與教學國際研討會】「『識字金銀島』線上學習平台應用於國小五年級國語文識字教學之初探」</h4>
+                    </div>
+                  
+                </div>
+                <div class="sl-takeaways-stack">
+                  <div class="sl-takeaway-card">
+                    <h4>🌅 MSSR 身教式持續安靜閱讀</h4>
+                    <p>由校長、主任至導師全員以身作則共同晨讀，結合班級聊書迴圈培養終身閱讀習慣。</p>
+                  </div>
+                  <div class="sl-takeaway-card teal">
+                    <h4>🏝️ 識字金銀島十二色點適性診斷</h4>
+                    <p>精準找出每位學童識字起點並建立個別化檔案，累計 30 人次登上全國識字英雄榜前 20 名。</p>
+                  </div>
+                  <div class="sl-takeaway-card coral">
+                    <h4>🎯 夢 N 臺中場「從讀到寫」實戰分享</h4>
+                    <p>將課文結構拆解與閱讀理解策略化為 35 頁實務簡報，協助全國現場教師串聯讀與寫。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="sl-footer">
+                <span>學術指導：國立高雄師範大學 方金雅 教授｜對應專頁：special-reading.html</span>
+                <span>2026 明日閱讀典範學校 · 聊書典範教師認證</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="115-1 圖書館主題策展" data-title="「書中自有祕密基地」主題書展、命名挑戰賽與三關卡學習單">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">115-1 LIBRARY CURATION TRIO</div>
+                  <h2 class="sl-title">「書中自有祕密基地」書展海報 × 命名挑戰賽 × 學習單</h2>
+                  <p class="sl-sub">配合永貞 40 周年校慶與新圖書館啟用，打造全校師生共創的閱讀祕密基地</p>
+                </div>
+                <span class="sl-tag-pill">🏛️ 115 增置閱推教師策展</span>
+              </div>
+              <div class="sl-grid-3">
+                
+    <figure class="sl-photo-frame">
+      <img class="contain" src="downloads/attachments/4100000020_115_1_書中自有祕密基地_主題書展海報.jpg" alt="📚 115-1「書中自有祕密基地」分齡主題書展海報">
+      <figcaption class="sl-photo-cap">📚 115-1「書中自有祕密基地」分齡主題書展海報</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img class="contain" src="downloads/attachments/4100000021_115_1_書中自有祕密基地_圖書館命名挑戰賽海報.jpg" alt="✨ 新圖書館命名挑戰賽全校參與企劃海報">
+      <figcaption class="sl-photo-cap">✨ 新圖書館命名挑戰賽全校參與企劃海報</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img class="contain" src="downloads/attachments/4100000025_115_1_書中自有祕密基地_命名挑戰賽學習單.jpg" alt="📝「永貞新空間・命名挑戰賽」三關卡學習單">
+      <figcaption class="sl-photo-cap">📝「永貞新空間・命名挑戰賽」三關卡學習單</figcaption>
+    </figure>
+  
+              </div>
+              <div class="sl-footer">
+                <span>同步開放下載：40 周年策展指南、五年級《紅火蟻》與六年級《野火》閱讀學習單</span>
+                <span>讓每個孩子都能為自己的圖書館發聲命名</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="晨讀現場與專業認證" data-title="高師大 PAIR 指導、MSSR 晨讀現場與聊書典範認證">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow">MSSR FIELD &amp; CERTIFICATION</div>
+                  <h2 class="sl-title">高師大 PAIR 蒞校指導 × MSSR 晨讀 × 聊書典範認證</h2>
+                  <p class="sl-sub">以身教晨讀營造校園書香文化，獲中華明日閱讀協會認證並於 PAIR 第 16 屆正式發表</p>
+                </div>
+                <span class="sl-tag-pill">🏆 聊書典範 · PAIR 發表</span>
+              </div>
+              <div class="sl-gallery-3">
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/reading_nknu_pair_guidance_group.jpg" alt="🎓 高師大方金雅教授團隊蒞臨永貞國小指導與 PAIR 合影" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🎓 高師大方金雅教授團隊蒞臨永貞國小指導與 PAIR 合影</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/reading_classroom_01.jpg" alt="🌅 永貞國小全校身教式持續安靜晨讀 (MSSR) 專注現場" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🌅 永貞國小全校身教式持續安靜晨讀 (MSSR) 專注現場</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img class="contain" src="downloads/attachments/3994245610_明日閱讀認證-聊書典範教師.png" alt="🏅 中華明日閱讀協會頒發「聊書典範教師」認證證書">
+      <figcaption class="sl-photo-cap">🏅 中華明日閱讀協會頒發「聊書典範教師」認證證書</figcaption>
+    </figure>
+  
+              </div>
+              <div class="sl-footer">
+                <span>同步典藏：2026 PAIR 發表證書與 114-1 全國識字英雄榜前 20 名紀錄</span>
+                <span>對應專題簡報：slides-special-reading.html</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="原件檔案與延伸探索" data-title="閱讀推動｜原件 PDF 下載與典藏直達入口">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">ARCHIVE RESOURCES &amp; DIRECT LINKS</div>
+                  <h2 class="sl-title">📖 閱讀推動專區｜原件檔案與延伸入口</h2>
+                  <p class="sl-sub">點擊任一卡片即可線上預覽原始 PDF 簡報、教案報告，或返回主站深入檢索</p>
+                </div>
+                <span class="sl-tag-pill">🌱 感謝聆聽與指教</span>
+              </div>
+              <div class="sl-bookmarks-grid">
+                
+                  <a href="downloads/attachments/2026臺中場-徐秉鴻-定稿.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 1. 📄 2026臺中場-徐秉鴻-定稿.pdf</h4>
+                      <p>2026 夢的N次方（臺中場）國小國語A班：從讀到寫——課文為本的讀寫教學（2026臺…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/4100000023_115_1_永貞40周年校慶閱讀書展策展指南.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 2. 📄 永貞 40 周年校慶主題書展策展指南 (PDF)</h4>
+                      <p>永貞國小 40 周年校慶主題書展與讀寫對接策展任務指南（17 頁完整規劃）</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/4100000019_115閱讀推動學習單_六年級_失控的野火.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 3. 📄 115-1 六年級閱讀學習單：失控的野火 (PDF)</h4>
+                      <p>115-1 六年級 SDGs 氣候閱讀學習單：《失控的野火——大自然的清道夫還是毀滅者…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/4100000018_115閱讀推動學習單_五年級_入侵的紅火蟻.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 4. 📄 115-1 五年級閱讀學習單：入侵的紅火蟻 (PDF)</h4>
+                      <p>115-1 五年級 SDGs 生態閱讀學習單：《入侵的紅火蟻——一場停不下來的人蟻大戰…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/4046257032_永貞國小_徐秉鴻_教育部閱讀推手甄選方案.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 5. 📄 教育部閱讀推手甄選方案申報書 (PDF)</h4>
+                      <p>教育部閱讀推手甄選方案申報書全文（《蘆映書香．碼上啟航》STREAM 探究與數位適性閱…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="index.html#teaching-three-pillars"  class="sl-bookmark-card">
+                    <div>
+                      <h4>🏠 返回「四大核心專區」主站區塊</h4>
+                      <p>回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,179 筆成果檢索庫</p>
+                    </div>
+                    <span class="sl-bookmark-go">返回專區 ↗</span>
+                  </a>
+                
+                  <a href="slides.html"  class="sl-bookmark-card">
+                    <div>
+                      <h4>🎬 切換至 18 頁全站總覽 HTML 簡報</h4>
+                      <p>一次飽覽 2026 傑出永續人物專輯、科探雙冠、TSSCI 期刊與 9 大計畫</p>
+                    </div>
+                    <span class="sl-bookmark-go">全站簡報 ↗</span>
+                  </a>
+                
+              </div>
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜四大核心專區專屬簡報 · 閱讀推動</span>
+                <span>按 O 總覽全簡報 · 按 T 手機閱讀模式 · Ctrl+P 輸出 16:9 PDF</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-controls" aria-label="頁碼與進度導覽">
+      <button type="button" id="deckPrevBtn" class="nav-circle-btn" title="上一頁 (← / PageUp)" aria-label="上一頁">←</button>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span id="progressSection" class="progress-section">核心專區總覽</span>
+          <span id="progressCount" class="progress-count">1 / 7</span>
+        </div>
+        <div id="progressTrack" class="progress-track" title="點擊進度條快速跳頁" role="progressbar" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+      <button type="button" id="deckNextBtn" class="nav-circle-btn" title="下一頁 (→ / Space)" aria-label="下一頁">→</button>
+    </div>
+
+    <div id="deckLinkStrip" class="link-strip" aria-label="本頁相關典藏原件連結"></div>
+
+    <div class="deck-hint">
+      <span><kbd>←</kbd><kbd>→</kbd> 換頁</span>
+      <span><kbd>O</kbd> 總覽</span>
+      <span><kbd>N</kbd> 講者備註</span>
+      <span><kbd>T</kbd> 閱讀模式</span>
+      <span><kbd>D</kbd> 深／淺主題</span>
+      <span><kbd>F</kbd> 全螢幕</span>
+      <span><kbd>Ctrl+P</kbd> 匯出 PDF</span>
+    </div>
+    <p class="mobile-deck-tip">👆 左右滑動換頁 · 點上方「📖 閱讀」可大字細讀全 7 頁</p>
+  </main>
+
+  <div class="site-credit">
+    <a href="slides.html">🎬 18 頁全站總簡報</a> · <a href="index.html">徐秉鴻老師 數位典藏網</a>
+  </div>
+
+  <div id="overviewOverlay" class="deck-overlay" role="dialog" aria-modal="true" aria-label="全部 7 頁投影片總覽">
+    <div class="overlay-head">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--emerald); letter-spacing: 0.08em;">SLIDE OVERVIEW · 7 SLIDES</div>
+        <h2 style="font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-top: 0.15rem;">🗂️ 投影片總覽（點擊任一頁快速跳轉）</h2>
+      </div>
+      <button type="button" id="overviewCloseBtn" class="overlay-close-btn" aria-label="關閉總覽">&times;</button>
+    </div>
+    <div id="overviewGrid" class="overview-grid"></div>
+  </div>
+
+  <aside id="notesPanel" class="notes-panel" aria-label="講者備註">
+    <div class="notes-head">
+      <span id="notesSlideNum" class="notes-badge">SLIDE 01 / 07</span>
+      <button type="button" id="notesCloseBtn" class="overlay-close-btn" style="width: 32px; height: 32px; font-size: 1rem;" aria-label="關閉備註">&times;</button>
+    </div>
+    <div id="notesTitle" class="notes-title">以閱讀為翼・跨域逐夢 ‧ 永貞國小圖書館閱讀推動全方位計畫</div>
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <div id="readingOverlay" class="deck-overlay" role="dialog" aria-modal="true" aria-label="流式閱讀模式">
+    <div class="overlay-head">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--accent); letter-spacing: 0.08em;">REFLOWED READING MODE · 手機與長文細讀模式</div>
+        <h2 style="font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-top: 0.15rem;">📖 閱讀推動｜以閱讀為翼・跨域逐夢 ‧ 永貞國小圖書館閱讀推動全方位計畫｜全 7 頁逐頁導讀</h2>
+      </div>
+      <button type="button" id="readingCloseBtn" class="overlay-close-btn" aria-label="關閉閱讀模式">&times;</button>
+    </div>
+    <div id="readingContainer" class="reading-container"></div>
+  </div>
+
+  <script id="deck-data" type="application/json">
+[
+  {
+    "section": "核心專區總覽",
+    "title": "以閱讀為翼・跨域逐夢 ‧ 永貞國小圖書館閱讀推動全方位計畫",
+    "summary": "閱讀推動核心專區總覽：全校身教式晨讀 MSSR · 明日閱讀聊書典範 · 識字金銀島數位適性研究發表",
+    "readingText": "以閱讀為翼・跨域逐夢 ‧ 永貞國小圖書館閱讀推動全方位計畫\n\n服務與實施單位：苗栗縣頭份市永貞國民小學\n實施期程：113 ～ 115學年度 (2024 ～ 2026)\n角色職責：圖書館閱讀推動專任教師 / 夢的N次方國小國語實踐家 / 國際教育中心專員\n指導與合作陣容：學術指導：國立高雄師範大學 方金雅 教授、教育部閱讀推動輔導團\n\n核心指標：學術論文發表 3 篇國際發表｜專業教師認證 聊書典範教師｜全校晨讀推動 MSSR 普及化｜適性平台研究 識字金銀島",
+    "notes": "本份簡報聚焦徐秉鴻老師「四大核心專區」中的【閱讀推動】完整實踐脈絡，從核心定位、六大亮點、現場實景影像到原件檔案一次呈現。",
+    "links": [
+      {
+        "label": "🏠 返回四大核心專區",
+        "url": "index.html#teaching-three-pillars"
+      },
+      {
+        "label": "🎬 18 頁全站總簡報 ↗",
+        "url": "slides.html"
+      },
+      {
+        "label": "📄 📄 2026臺中場-徐秉鴻-定稿.pdf",
+        "url": "downloads/attachments/2026臺中場-徐秉鴻-定稿.pdf"
+      }
+    ]
+  },
+  {
+    "section": "核心實踐亮點（上）",
+    "title": "閱讀推動：三大核心實踐亮點（上）",
+    "summary": "2026 夢的N次方（臺中場）從讀到寫教學發表、全校身教式持續安靜晨讀 (MSSR)、明日閱讀認證與聊書典範",
+    "readingText": "01 2026 夢的N次方（臺中場）從讀到寫教學發表\n完整收錄《2026臺中場-徐秉鴻-定稿.pdf》國小國語A班「從讀到寫——課文為本的讀寫教學」35頁完整實踐簡報，展現課文結構拆解、閱讀策略鷹架與讀寫結合實務。\n\n02 全校身教式持續安靜晨讀 (MSSR)\n建立永貞國小常態化晨讀文化，由校長、處室主任、各班導師與科任教師全員以身作則，與孩子在晨光中共同沉浸於自主閱讀的世界；並拓展至英語明日閱讀聽讀。\n\n03 明日閱讀認證與聊書典範\n榮獲中華明日閱讀協會認證「聊書典範教師」與「明日英文聽讀教師認證」；發展班級聊書迴圈，引導學生從單向閱讀邁向雙向對話、深層提問與多元文本思辨。",
+    "notes": "此頁整理【閱讀推動】專區前三項最關鍵的現場實踐亮點，清楚對應徐老師在班級經營、課程教學與專業推動上的核心角色。",
+    "links": [
+      {
+        "label": "🏠 返回四大核心專區",
+        "url": "index.html#teaching-three-pillars"
+      }
+    ]
+  },
+  {
+    "section": "核心實踐亮點（下）",
+    "title": "閱讀推動：深化創新與擴散影響（下）",
+    "summary": "國教署識字評估計畫與「識字金銀島」適性教學、閱讀融入反毒與生命教育教案【連兩年全縣特優／優等】、圖書館意象升級與跨域策展",
+    "readingText": "04 國教署識字評估計畫與「識字金銀島」適性教學\n結合教育部國教署「國民中小學學生識字能力評估第四、五、六、七期計畫」與高師大方金雅教授團隊之「識字金銀島」線上學習平台，針對高年級學生進行識字適性介入，連續於 2025/2026 PAIR 與 TALP 國際研討會正式發表 3 篇學術論文，並指導學生勇奪「識字英雄榜積分前20名」。\n\n05 閱讀融入反毒與生命教育教案【連兩年全縣特優／優等】\n114、115 連續兩年度榮獲苗栗縣毒品危害防制融入課程教案比賽【全縣特優】（《我不「毒」特！我的健康防衛隊》等），並榮獲 115 年度生命教育議題融入課程教案【優等】。\n\n06 圖書館意象升級與跨域策展\n規劃「圖書館改建意象4.0」，打造以學生為中心的智慧閱讀環境；策辦「客語新世界」、「Discover Miaoli」、「世界各國文化走讀」等多元主題書展。",
+    "notes": "此頁接續展現【閱讀推動】專區在跨界整合、公眾倡議、獲獎肯定與學術研究層面的延伸影響力。",
+    "links": [
+      {
+        "label": "🗂️ 檢索 1,179 筆成果典藏庫",
+        "url": "index.html#portfolio-catalog"
+      }
+    ]
+  },
+  {
+    "section": "學術發表與讀寫實踐",
+    "title": "從讀到寫實踐家 ×「識字金銀島」國際研討會發表",
+    "summary": "整理 2026 夢 N 臺中場從讀到寫發表，以及 2025/2026 PAIR 與 TALP 三篇識字金銀島國際研討論文。",
+    "readingText": "1. 2026 夢的N次方（臺中場）國小國語A班實踐家發表：「從讀到寫——課文為本的讀寫教學」（2026臺中場-徐秉鴻-定稿.pdf）\n\n2. 2026 PAIR【第16屆閱讀評量與教學國際研討會】「應用『識字金銀島』平台於國小高年級識字適性教學之成效」\n\n3. 2025 TALP【自主學習節暨數位學習行為與成效分析研討會＠教育部】「探究『識字金銀島』平台對國小五年級適性學習成效與行為分析之影響」\n\n4. 2025 PAIR【第15屆閱讀評量與教學國際研討會】「『識字金銀島』線上學習平台應用於國小五年級國語文識字教學之初探」",
+    "notes": "閱讀推動不只靠熱情，更透過高師大方金雅教授團隊「識字金銀島」適性診斷數據，連續於 PAIR 與 TALP 國際研討會發表實證成果。",
+    "links": [
+      {
+        "label": "📄 2026臺中場-徐秉鴻-定稿.pdf",
+        "url": "downloads/attachments/2026臺中場-徐秉鴻-定稿.pdf"
+      },
+      {
+        "label": "📖 開啟閱讀推動獨立專頁 ↗",
+        "url": "special-reading.html"
+      }
+    ]
+  },
+  {
+    "section": "115-1 圖書館主題策展",
+    "title": "「書中自有祕密基地」書展海報 × 命名挑戰賽 × 學習單",
+    "summary": "成套展示 115-1 主題書展海報、新圖書館命名挑戰賽海報與三關卡學生學習單。",
+    "readingText": "完整呈現 115-1 圖書館閱讀策展三件套：分齡書展海報、命名挑戰賽企劃海報，以及引導孩子探索空間彩蛋與書寫 30–50 字命名理念的三關卡學習單。",
+    "notes": "這三張成套視覺串起了「閱讀書展激發靈感 → 空間探索學習單 → 全校票選命名」的完整參與式策展流程。",
+    "links": [
+      {
+        "label": "📘 40 周年書展策展指南 PDF",
+        "url": "downloads/attachments/4100000023_115_1_永貞40周年校慶閱讀書展策展指南.pdf"
+      },
+      {
+        "label": "📄 五年級《紅火蟻》學習單",
+        "url": "downloads/attachments/4100000018_115閱讀推動學習單_五年級_入侵的紅火蟻.pdf"
+      },
+      {
+        "label": "📄 六年級《野火》學習單",
+        "url": "downloads/attachments/4100000019_115閱讀推動學習單_六年級_失控的野火.pdf"
+      }
+    ]
+  },
+  {
+    "section": "晨讀現場與專業認證",
+    "title": "高師大 PAIR 指導、MSSR 晨讀現場與聊書典範認證",
+    "summary": "呈現高師大方金雅教授團隊蒞校指導、MSSR 全班沉浸閱讀現場與聊書典範教師認證。",
+    "readingText": "透過高師大 PAIR 團隊長期專業指導、班級常態化 MSSR 身教式安靜閱讀，獲得「聊書典範教師」與「2026 明日閱讀典範學校」雙重肯定。",
+    "notes": "結合大學學術輔導、班級晨讀日常與全國認證三大環節，展現閱讀推動的扎實深度。",
+    "links": [
+      {
+        "label": "📖 開啟閱讀深耕專題簡報 ↗",
+        "url": "slides-special-reading.html"
+      },
+      {
+        "label": "🏝️ 識字金銀島官方平台 ↗",
+        "url": "https://pair-learn.nknu.edu.tw/"
+      }
+    ]
+  },
+  {
+    "section": "原件檔案與延伸探索",
+    "title": "閱讀推動專區｜原件檔案與延伸入口",
+    "summary": "彙整【閱讀推動】專區核心 PDF 原件與全站互動簡報直達書籤。",
+    "readingText": "📄 1. 📄 2026臺中場-徐秉鴻-定稿.pdf：2026 夢的N次方（臺中場）國小國語A班：從讀到寫——課文為本的讀寫教學（2026臺…\n📄 2. 📄 永貞 40 周年校慶主題書展策展指南 (PDF)：永貞國小 40 周年校慶主題書展與讀寫對接策展任務指南（17 頁完整規劃）\n📄 3. 📄 115-1 六年級閱讀學習單：失控的野火 (PDF)：115-1 六年級 SDGs 氣候閱讀學習單：《失控的野火——大自然的清道夫還是毀滅者…\n📄 4. 📄 115-1 五年級閱讀學習單：入侵的紅火蟻 (PDF)：115-1 五年級 SDGs 生態閱讀學習單：《入侵的紅火蟻——一場停不下來的人蟻大戰…\n📄 5. 📄 教育部閱讀推手甄選方案申報書 (PDF)：教育部閱讀推手甄選方案申報書全文（《蘆映書香．碼上啟航》STREAM 探究與數位適性閱…\n🏠 返回「四大核心專區」主站區塊：回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,179 筆成果檢索庫\n🎬 切換至 18 頁全站總覽 HTML 簡報：一次飽覽 2026 傑出永續人物專輯、科探雙冠、TSSCI 期刊與 9 大計畫",
+    "notes": "簡報尾聲可直接點選卡片開啟任一份原始 PDF 審查報告或教案簡報，亦可一鍵返回主站四大核心專區或 18 頁全站總簡報。",
+    "links": [
+      {
+        "label": "🏠 返回四大核心專區",
+        "url": "index.html#teaching-three-pillars"
+      },
+      {
+        "label": "🎬 18 頁全站總簡報 ↗",
+        "url": "slides.html"
+      },
+      {
+        "label": "🗂️ 檢索 1,179 筆成果庫",
+        "url": "index.html#portfolio-catalog"
+      }
+    ]
+  }
+]
+  </script>
+
+  <script src="js/deck.js?v=20261214"></script>
+</body>
+</html>

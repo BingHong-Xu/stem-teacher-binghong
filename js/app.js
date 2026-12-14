@@ -378,6 +378,14 @@
 
             ${featuredDocHtml}
 
+            <div class="pillar-slide-strip">
+              <div class="pillar-slide-strip-info">
+                <span class="pillar-slide-strip-title">🎬 ${escapeHtml(p.title)}專屬 HTML 簡報欄位</span>
+                <span class="pillar-slide-strip-sub">7 頁 16:9 互動簡報 · 備註／總覽／閱讀模式</span>
+              </div>
+              <a href="slides-pillar-${p.id}.html" class="pillar-slide-launch-btn" title="開啟「${escapeHtml(p.title)}」專屬 7 頁 HTML 互動簡報">開啟簡報 ↗</a>
+            </div>
+
             <div class="pillar-footer">
               <button class="pillar-btn pillar-btn-primary" onclick="window.openPillarModal('${p.id}')">深入專區實錄 🔍</button>
               <button class="pillar-btn pillar-btn-outline" onclick="window.filterByPillarKeyword('${p.id}')">定位佐證檔案 🗂️</button>
@@ -428,6 +436,13 @@
     // Populate Tab 1: Overview
     const tabOverview = document.getElementById('pillarTabOverview');
     tabOverview.innerHTML = `
+      <div class="pillar-slide-strip" style="margin: 0 0 1.15rem 0; padding: 0.85rem 1.05rem;">
+        <div class="pillar-slide-strip-info">
+          <span class="pillar-slide-strip-title" style="font-size: 0.92rem;">🎬 本專區專屬 HTML 互動簡報（7 頁 16:9 向量自適應）</span>
+          <span class="pillar-slide-strip-sub" style="font-size: 0.78rem;">完整濃縮【${escapeHtml(p.title)}】核心亮點、實景畫廊與佐證 PDF，支援總覽 (O)、講者備註 (N) 與閱讀模式 (T)</span>
+        </div>
+        <a href="slides-pillar-${p.id}.html" class="pillar-slide-launch-btn" style="padding: 0.5rem 1.1rem; font-size: 0.84rem;">🎬 開啟專區 HTML 簡報 ↗</a>
+      </div>
       <div style="margin-bottom: 1.25rem;">
         <h3 style="font-size: 1.15rem; color: var(--primary); margin-bottom: 0.5rem;">🌟 ${escapeHtml(p.subtitle)}</h3>
         <p style="font-size: 0.92rem; color: var(--text-main); line-height: 1.65;"><strong>職責：</strong>${escapeHtml(p.role)}<br><strong>指導／合作陣容：</strong>${escapeHtml(p.mentors)}</p>
@@ -1634,6 +1649,7 @@
               </div>
               <div class="spotlight-btn-group">
                 <span class="spotlight-btn">深入專題 🔍</span>
+                <a href="slides-special-${feat.id}.html" class="spotlight-link-direct spotlight-slide-btn no-modal" title="開啟本專題專屬 16:9 HTML 互動簡報">🎬 專題簡報 ↗</a>
                 ${feat.id === 'learning_map' ? `<button type="button" class="spotlight-link-direct no-modal" style="background: rgba(5,150,105,0.12); color: #059669; border-color: rgba(5,150,105,0.35); cursor: pointer;" onclick="window.previewSpotlightDoc('YES601-永貞六甲多元智能×SDGs永續學習地圖 (PDF)', 'downloads/attachments/YES601-永貞六甲多元智能×SDGs永續學習地圖.pdf', '', 'pdf')" title="線上預覽 YES601-永貞六甲多元智能×SDGs永續學習地圖 PDF 原檔">📄 學習地圖 PDF</button>` : ''}
                 ${feat.id === 'succulent' ? `<button type="button" class="spotlight-link-direct no-modal" style="background: rgba(16,185,129,0.12); color: #059669; border-color: rgba(16,185,129,0.35); cursor: pointer;" onclick="window.previewSpotlightDoc('【決賽】T0011_「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究 (PDF)', 'downloads/attachments/【決賽】T0011_「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究.pdf', '', 'pdf')" title="線上預覽 2026 科學探究競賽教師組決賽簡報 PDF">📄 決賽簡報 PDF</button>` : ''}
                 ${feat.id === 'science' ? `<button type="button" class="spotlight-link-direct no-modal" style="background: rgba(5,150,105,0.12); color: #059669; border-color: rgba(5,150,105,0.35); cursor: pointer;" onclick="window.previewSpotlightDoc('CJSE Research Briefs Vol. 34(3) (2026) 英文研究簡報 PDF', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_2026.pdf', '', 'pdf', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p1.jpg')" title="線上預覽 2026《科學教育學刊》Vol. 34(3) 官方英文研究簡報 PDF">📄 CJSE 34(3) 簡報</button><button type="button" class="spotlight-link-direct no-modal" style="background: rgba(37,99,235,0.12); color: #2563eb; border-color: rgba(37,99,235,0.35); cursor: pointer;" onclick="window.previewSpotlightDoc('【手繪】科學探究競賽-國小組（竹節蟲黃二的生命奇蹟 PDF）', 'downloads/attachments/【手繪】科學探究競賽-國小組.pdf', '', 'pdf')" title="線上預覽國小組《竹節蟲黃二的生命奇蹟》手繪探究繪本 PDF">📄 國小組手繪 PDF</button>` : ''}
@@ -1813,6 +1829,10 @@
     const spModalStandaloneLink = document.getElementById('spModalStandaloneLink');
     if (spModalStandaloneLink) {
       spModalStandaloneLink.href = `special-${feat.id}.html`;
+    }
+    const spModalSlidesLink = document.getElementById('spModalSlidesLink');
+    if (spModalSlidesLink) {
+      spModalSlidesLink.href = `slides-special-${feat.id}.html`;
     }
 
     el.spotlightModalBackdrop.classList.add('open');

@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-deck-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>徐秉鴻老師｜旗艦專題「跨領域美感教育卓越領航」HTML 互動簡報</title>
+  <meta name="description" content="跨領域美感 × 數學幾何 × 藝術實踐｜跨領域美感教育卓越領航 — 教育部跨領域美感教育卓越領航計畫：標竿學校推動與【美數．數美】創課方案。16:9 向量自適應 HTML 互動簡報。">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="downloads/site_assets/avatar.jpg" type="image/jpeg">
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage ? window.localStorage.getItem('deck-theme') : null;
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-deck-theme', saved);
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/deck.css?v=20261214">
+</head>
+<body>
+  <header class="deck-toolbar">
+    <div class="toolbar-left">
+      <a href="special-aesthetic.html" class="toolbar-back" title="返回專題專頁">
+        <span>←</span>
+        <span class="back-label">返回專題專頁</span>
+      </a>
+      <span class="toolbar-divider" aria-hidden="true"></span>
+      <span class="toolbar-kicker">📐 7 大旗艦專題</span>
+      <span class="toolbar-title">跨領域美感教育卓越領航</span>
+    </div>
+
+    <div class="toolbar-actions" role="toolbar" aria-label="簡報控制列">
+      <button type="button" id="btnOverview" class="tool-btn" title="投影片總覽網格 (O)">🗂️ 總覽</button>
+      <button type="button" id="btnNotes" class="tool-btn" title="展開講者備註 (N)">🎤 備註</button>
+      <button type="button" id="btnReading" class="tool-btn" title="流式閱讀模式，適合手機長文細讀 (T)">📖 閱讀</button>
+      <button type="button" id="btnDeckTheme" class="tool-btn" title="切換暖白／深色劇院主題 (D)">🌙 深色</button>
+      <button type="button" id="btnFullscreen" class="tool-btn" title="全螢幕簡報模式 (F)">⛶ 全螢幕</button>
+    </div>
+  </header>
+
+  <button type="button" id="btnExitImmersive" class="exit-immersive-btn" title="離開全螢幕 (Esc)">✕ 離開全螢幕</button>
+
+  <main class="deck-main">
+    <div class="deck-stage-shell">
+      <div id="deckStageWrap" class="deck-stage-wrap" tabindex="0" aria-label="16:9 互動投影片舞台">
+        <button type="button" id="stageTapPrev" class="stage-tap-zone stage-tap-prev" aria-label="上一頁投影片"></button>
+        <button type="button" id="stageTapNext" class="stage-tap-zone stage-tap-next" aria-label="下一頁投影片"></button>
+        <div id="slideIndexBadge" class="slide-index-badge" aria-hidden="true">01</div>
+
+        <div id="deckStageScaler" class="deck-stage-scaler">
+
+          <section class="deck-slide is-active" data-section="旗艦專題總覽" data-title="跨領域美感教育卓越領航">
+            <div class="sl-cover-wide">
+              <div class="sl-cover-wide-left">
+                <div>
+                  <div class="sl-cover-kicker">📐 7 大旗艦教學專題 · 跨領域美感 × 數學幾何 × 藝術實踐</div>
+                  <div class="sl-cover-meta-badge">🏅 教育部核定 115學年度【標竿學校】 · 114學年度【種子學校】</div>
+                  <h1 class="sl-cover-h1">跨領域美感教育卓越領航</h1>
+                  <div class="sl-cover-bar"></div>
+                  <p class="sl-cover-sub">教育部跨領域美感教育卓越領航計畫：標竿學校推動與【美數．數美】創課方案</p>
+                </div>
+                <div class="sl-cover-author">
+                  <strong>實施對象：</strong>國小六年級全體學生 (永貞國小六年甲班)<br>
+                  <strong>實施期程：</strong>全學年跨領域校本必修課程（六年級）
+                </div>
+              </div>
+              <div class="sl-cover-wide-right">
+                <div class="sl-cover-wide-photo">
+                  <img src="downloads/feature_photos/aesthetic_exhibition_showcase_group.jpg" alt="跨領域美感教育卓越領航">
+                </div>
+                <div class="sl-cover-stats-strip">
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>4 大模組</strong>
+                      <span>課程實踐架構</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>3 項 SDGs</strong>
+                      <span>永續指標對應</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>19 張實景</strong>
+                      <span>現場影像紀錄</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>13 份原件</strong>
+                      <span>教案獎狀佐證</span>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="設計緣起與核心精神" data-title="跨領域美感教育卓越領航｜課程設計緣起與核心精神">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">DESIGN ORIGIN &amp; PEDAGOGY</div>
+                  <h2 class="sl-title">📖 專題設計緣起與核心教育精神</h2>
+                  <p class="sl-sub">教育部跨領域美感教育卓越領航計畫：標竿學校推動與【美數．數美】創課方案</p>
+                </div>
+                <span class="sl-tag-pill">跨領域美感 × 數學幾何 × 藝術實踐</span>
+              </div>
+
+              <div class="sl-meta-strip-3">
+                <div class="sl-meta-box">
+                  <small>🏆 殊榮競賽與認證</small>
+                  <strong>🏅 教育部核定 115學年度【標竿學校】 · 114學年度【種子學校】</strong>
+                </div>
+                <div class="sl-meta-box">
+                  <small>👥 課程實施對象</small>
+                  <strong>國小六年級全體學生 (永貞國小六年甲班)</strong>
+                </div>
+                <div class="sl-meta-box">
+                  <small>⏱️ 實施節數與期程</small>
+                  <strong>全學年跨領域校本必修課程（六年級）</strong>
+                </div>
+              </div>
+
+              <div class="sl-bullet-panel" style="flex: 1; justify-content: space-between;">
+                <div class="sl-quote-callout" style="font-size: 18px; line-height: 1.72;">
+                  永貞國小榮獲教育部核定為『跨領域美感教育卓越領航計畫』標竿學校與種子學校。由徐秉鴻老師擔任核心規劃與說課代表，完整上架 114-1 及 114-2 兩份創課方案 4.2 完整教案，並全面以學生課堂探究實作、動手剪裁測繪、正多面體立體折疊、分形骨架綁紮、操場試飛、古厝走讀拓印、學生親自導覽說課及專家大師共學之【學生學習影像】作呈現！
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                  <span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 跨領域美感</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 教育部標竿學校</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 美數．數美</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 幾何小夜燈</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 蒙德里安</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 老屋顏壓花玻璃</span>
+                </div>
+              </div>
+
+              <div class="sl-footer">
+                <span>對應專頁：special-aesthetic.html</span>
+                <span>苗栗縣永貞國小校本實踐 · 高師大科環所博士班研究</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="核心素養與 SDGs 對應" data-title="跨領域美感教育卓越領航｜聯合國永續發展目標 (UN SDGs) 對應">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">UN SDGs ALIGNMENT · 永續指標對應</div>
+                  <h2 class="sl-title">🌍 核心素養與聯合國永續發展目標 (SDGs) 對應</h2>
+                  <p class="sl-sub">將 108 課綱核心素養與全球永續議題緊密扣合，培育具備行動力的世界公民</p>
+                </div>
+                <span class="sl-tag-pill">🎯 美感素養 1 · 美感素養 4 · 美感素養 7</span>
+              </div>
+
+              <div class="sl-grid-3">
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c1" style="width: auto; padding: 0 14px;">美感素養 1</span>
+                    <h3>美學思辨與覺察省思</h3>
+                    <p>觀察自然造物中的柱體、錐體與比例對稱，建立理性與感性兼備的美學眼光。</p>
+                    <div class="sl-card-metric">🌱 對應實踐：跨領域美感 × 數學幾何 × 藝術實踐</div>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c2" style="width: auto; padding: 0 14px;">美感素養 4</span>
+                    <h3>設計思考與創意發想</h3>
+                    <p>運用立體幾何與黃金分割率，設計兼具實用性與幾何張力的立體造形藝術與幾何小夜燈。</p>
+                    <div class="sl-card-metric">🌱 對應實踐：跨領域美感 × 數學幾何 × 藝術實踐</div>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c3" style="width: auto; padding: 0 14px;">美感素養 7</span>
+                    <h3>藝術探究與生活實踐</h3>
+                    <p>將幾何美學應用於畢業成果展覽佈置、在地老屋顏田調採集與校園公共藝術角落。</p>
+                    <div class="sl-card-metric">🌱 對應實踐：跨領域美感 × 數學幾何 × 藝術實踐</div>
+                  </div>
+                
+              </div>
+
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜7 大旗艦教學專題專屬簡報</span>
+                <span>實踐 UN SDGs 聯合國永續發展目標</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="核心模組與教學架構" data-title="跨領域美感教育卓越領航｜4 大核心模組與教學實踐架構">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow purple">CURRICULUM MODULES · 教學實踐架構</div>
+                  <h2 class="sl-title">🧩 核心模組與系統化教學活動規劃（共 4 模組）</h2>
+                  <p class="sl-sub">循序漸進搭建學習鷹架，串聯探索觀察、探究實作、美感轉譯與成果發表</p>
+                </div>
+                <span class="sl-tag-pill">4 階段完整架構</span>
+              </div>
+
+              
+                <div class="sl-grid-2x2">
+                  
+                    <div class="sl-rich-card">
+                      <span class="kicker">MODULE 01 · 立體形體與空間透視解析</span>
+                      <h3>單元一：自然與建築中的幾何密碼</h3>
+                      <p>帶領學童走出課室觀察校園建築窗櫺、紅磚拼貼與植物葉序中的幾何規則。透過量測與繪圖，理解圓柱、角錐、正多面體的結構力學與空間美感。</p>
+                    </div>
+                  
+                    <div class="sl-rich-card c2">
+                      <span class="kicker">MODULE 02 · 平面構成與色彩節奏</span>
+                      <h3>單元二：幾何分割與藝術拼貼 (Geometric Collage)</h3>
+                      <p>引導學生運用點、線、面的幾何分割原理，結合冷暖色調與對比色彩，創作富涵現代抽象表現主義風格的幾何視覺藝術作品。</p>
+                    </div>
+                  
+                    <div class="sl-rich-card c3">
+                      <span class="kicker">MODULE 03 · 立體結構實作與幾何小夜燈創客</span>
+                      <h3>單元三：立體造形與生活工藝 (3D Form Design)</h3>
+                      <p>結合卡紙、輕木、冰棒棍與環保媒材，學生動手構築多面體雕塑與幾何小夜燈等實用生活工藝，體驗從平面展開圖到三維立體成形的數藝奧妙。</p>
+                    </div>
+                  
+                    <div class="sl-rich-card c4">
+                      <span class="kicker">MODULE 04 · 美感策展與公眾說課表達</span>
+                      <h3>單元四：畢業成果策展與桃竹苗跨校發表</h3>
+                      <p>學生自主分組策劃畢業美感成果展；徐秉鴻老師代表永貞國小於桃竹苗區合作學校成果分享會進行專題說課，展現苗栗在地美感教育深耕量能。</p>
+                    </div>
+                  
+                </div>
+              
+
+              <div class="sl-footer">
+                <span>對應專頁：special-aesthetic.html</span>
+                <span>每項模組皆有實景照片與教案原件佐證</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="美感成果與海報特寫" data-title="幾何光影畢業展、草地謝爾賓斯基四面體與《織竹嘗樂》海報">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow purple">AESTHETIC BENCHMARK SHOWCASE</div>
+                  <h2 class="sl-title">🎨 《美數．數美》成果展 ×《織竹嘗樂》標竿海報</h2>
+                </div>
+                <span class="sl-tag-pill">🏅 教育部 115 標竿學校</span>
+              </div>
+              <div class="sl-combo-poster">
+                <div class="sl-combo-left">
+                  <div class="sl-bullet-panel compact">
+                    <ul class="sl-list">
+                      <li><strong>幾何結構遇見光影藝術：</strong>從斐波那契黃金比例、蒙德里安構圖到謝爾賓斯基正四面體夜燈，讓抽象數學成為可觸摸的美感作品。</li>
+                      <li><strong>數位學習歷程與專文發表：</strong>獲選 2026 自主學習節研討會海報發表，並錄取全國教師專業發展電子報專文。</li>
+                      <li><strong>115 深化《織竹嘗樂》：</strong>串聯頭份在地竹藝與「子竹嚐肉」校本課程，引領永貞國小獲選 115 學年度標竿學校。</li>
+                    </ul>
+                  </div>
+                  <div class="sl-landscape-pair">
+                    
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/aesthetic_exhibition_showcase_group.jpg" alt="🖼️ 跨領域美感成果展：師生與多面體光影作品全景" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🖼️ 跨領域美感成果展：師生與多面體光影作品全景</figcaption>
+    </figure>
+  
+                    
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/aesthetic_lawn_tetrahedron.jpg" alt="🔺 校園草地謝爾賓斯基四面體幾何夜燈大合影" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🔺 校園草地謝爾賓斯基四面體幾何夜燈大合影</figcaption>
+    </figure>
+  
+                  </div>
+                </div>
+                <div class="sl-combo-right">
+                  
+    <figure class="sl-photo-frame">
+      <img class="contain" src="downloads/attachments/4100000024_115跨領域美感_織竹嘗樂跨域實踐海報.jpg" alt="📜 115 跨領域美感《織竹嘗樂》海報">
+      <figcaption class="sl-photo-cap">📜 115 跨領域美感《織竹嘗樂》海報</figcaption>
+    </figure>
+  
+                </div>
+              </div>
+              <div class="sl-footer">
+                <span>對應專頁：special-aesthetic.html｜附件：📄2026畢業成果展.pdf</span>
+                <span>327 件原創作品 · 17 部紀實影音</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="課堂實作與大師共學" data-title="草地成果布條發表、清大羅仕龍教授共學與學生自畫像互評">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow">INQUIRY &amp; MENTORSHIP GALLERY</div>
+                  <h2 class="sl-title">📸 學生美感創作、口語說課與清華大學大師共學實況</h2>
+                  <p class="sl-sub">真實捕捉學生色彩覺察、立體構築、向羅仕龍教授自信導覽與草地成果展開的動人時刻</p>
+                </div>
+                <span class="sl-tag-pill">🧑‍🏫 大師入班 × 學生策展</span>
+              </div>
+              <div class="sl-gallery-3">
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/aesthetic_lawn_banner.jpg" alt="🌿 永貞六甲於校園草地展開跨領域美感學習歷程布條大合影" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🌿 永貞六甲於校園草地展開跨領域美感學習歷程布條大合影</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/aesthetic_learn_114_2_10_expert_interaction_feedback.jpg" alt="🧑‍🏫 清華大學羅仕龍教授聆聽學生美感導覽與專業回饋" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🧑‍🏫 清華大學羅仕龍教授聆聽學生美感導覽與專業回饋</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/aesthetic_process_10.png" alt="🎨 學生口語解說自畫像幾何創作理念與同儕互評對話" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🎨 學生口語解說自畫像幾何創作理念與同儕互評對話</figcaption>
+    </figure>
+  
+              </div>
+              <div class="sl-footer">
+                <span>另有 114-1 與 114-2 創課方案 4.2 完整官方 PDF 教案可供下載</span>
+                <span>對應專區簡報：slides-pillar-aesthetic.html</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="原件檔案與延伸探索" data-title="跨領域美感教育卓越領航｜原件下載與延伸探索入口">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">SPOTLIGHT RESOURCES &amp; NEXT STEPS</div>
+                  <h2 class="sl-title">📐 本專題原件典藏與延伸探索書籤</h2>
+                  <p class="sl-sub">點選任一張卡片即可開啟教案簡報原件、檢視完整獨立專頁或切換至全站總簡報</p>
+                </div>
+                <span class="sl-tag-pill">🌱 感謝聆聽與指教</span>
+              </div>
+              <div class="sl-bookmarks-grid">
+                
+                  <a href="downloads/attachments/4100000014_2026自主學習節研討會_論文摘要_徐秉鴻蔡執仲.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 1. 2026 自主學習節暨 AI 賦能教與學研討會論文摘要（數位學習歷…</h4>
+                      <p>2026 自主學習節暨 AI 賦能教與學研討會論文摘要（數位學習歷程與跨領域美感）</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/4100000017_2026教師專業發展電子報錄取專文_美數數美跨領域美感.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 2. 全國教師在職進修資訊網《教師專業發展電子報》錄取專文：《當理性幾何…</h4>
+                      <p>全國教師在職進修資訊網《教師專業發展電子報》錄取專文：《當理性幾何遇見感性藝術——探索…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/【NoBGM成果】2026畢業成果展.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 3. 2026畢業成果展.pdf（教育部跨領域美感教育卓越領航計畫・苗栗…</h4>
+                      <p>2026畢業成果展.pdf（教育部跨領域美感教育卓越領航計畫・苗栗永貞國小六年甲班成果…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/上傳114-1學年度-期末成果資料01─創課方案.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 4. 上傳114-1學年度-期末成果資料01─創課方案.pdf（114學…</h4>
+                      <p>上傳114-1學年度-期末成果資料01─創課方案.pdf（114學年度第1學期【美數．…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/上傳114-2學年度-期末成果資料01─創課方案.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 5. 上傳114-2學年度-期末成果資料01─創課方案.pdf（114學…</h4>
+                      <p>上傳114-2學年度-期末成果資料01─創課方案.pdf（114學年度第2學期【美數．…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="special-aesthetic.html"  class="sl-bookmark-card">
+                    <div>
+                      <h4>📐 開啟本專題獨立完整專頁</h4>
+                      <p>閱讀「跨領域美感教育卓越領航」完整圖文、全數相簿與佐證原件</p>
+                    </div>
+                    <span class="sl-bookmark-go">獨立專頁 ↗</span>
+                  </a>
+                
+                  <a href="index.html#teaching-spotlights"  class="sl-bookmark-card">
+                    <div>
+                      <h4>🌟 返回主站「7 大旗艦教學專題」總覽</h4>
+                      <p>切換探索其他 6 個旗艦教學專題與對應互動簡報</p>
+                    </div>
+                    <span class="sl-bookmark-go">專題總覽 ↗</span>
+                  </a>
+                
+                  <a href="slides.html"  class="sl-bookmark-card">
+                    <div>
+                      <h4>🎬 前往 18 頁全站總覽 HTML 簡報</h4>
+                      <p>一次瀏覽徐秉鴻老師 2026 傑出永續人物與全站教學研究成果精華</p>
+                    </div>
+                    <span class="sl-bookmark-go">全站簡報 ↗</span>
+                  </a>
+                
+              </div>
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜7 大旗艦教學專題專屬簡報 · 跨領域美感 × 數學幾何 × 藝術實踐</span>
+                <span>按 O 總覽全簡報 · 按 T 手機閱讀模式 · Ctrl+P 輸出 16:9 PDF</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-controls" aria-label="頁碼與進度導覽">
+      <button type="button" id="deckPrevBtn" class="nav-circle-btn" title="上一頁 (← / PageUp)" aria-label="上一頁">←</button>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span id="progressSection" class="progress-section">旗艦專題總覽</span>
+          <span id="progressCount" class="progress-count">1 / 7</span>
+        </div>
+        <div id="progressTrack" class="progress-track" title="點擊進度條快速跳頁" role="progressbar" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+      <button type="button" id="deckNextBtn" class="nav-circle-btn" title="下一頁 (→ / Space)" aria-label="下一頁">→</button>
+    </div>
+
+    <div id="deckLinkStrip" class="link-strip" aria-label="本頁相關典藏原件連結"></div>
+
+    <div class="deck-hint">
+      <span><kbd>←</kbd><kbd>→</kbd> 換頁</span>
+      <span><kbd>O</kbd> 總覽</span>
+      <span><kbd>N</kbd> 講者備註</span>
+      <span><kbd>T</kbd> 閱讀模式</span>
+      <span><kbd>D</kbd> 深／淺主題</span>
+      <span><kbd>F</kbd> 全螢幕</span>
+      <span><kbd>Ctrl+P</kbd> 匯出 PDF</span>
+    </div>
+    <p class="mobile-deck-tip">👆 左右滑動換頁 · 點上方「📖 閱讀」可大字細讀全 7 頁</p>
+  </main>
+
+  <div class="site-credit">
+    <a href="slides.html">🎬 18 頁全站總簡報</a> · <a href="index.html">徐秉鴻老師 數位典藏網</a>
+  </div>
+
+  <div id="overviewOverlay" class="deck-overlay" role="dialog" aria-modal="true" aria-label="全部 7 頁投影片總覽">
+    <div class="overlay-head">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--emerald); letter-spacing: 0.08em;">SLIDE OVERVIEW · 7 SLIDES</div>
+        <h2 style="font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-top: 0.15rem;">🗂️ 投影片總覽（點擊任一頁快速跳轉）</h2>
+      </div>
+      <button type="button" id="overviewCloseBtn" class="overlay-close-btn" aria-label="關閉總覽">&times;</button>
+    </div>
+    <div id="overviewGrid" class="overview-grid"></div>
+  </div>
+
+  <aside id="notesPanel" class="notes-panel" aria-label="講者備註">
+    <div class="notes-head">
+      <span id="notesSlideNum" class="notes-badge">SLIDE 01 / 07</span>
+      <button type="button" id="notesCloseBtn" class="overlay-close-btn" style="width: 32px; height: 32px; font-size: 1rem;" aria-label="關閉備註">&times;</button>
+    </div>
+    <div id="notesTitle" class="notes-title">跨領域美感教育卓越領航</div>
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <div id="readingOverlay" class="deck-overlay" role="dialog" aria-modal="true" aria-label="流式閱讀模式">
+    <div class="overlay-head">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--accent); letter-spacing: 0.08em;">REFLOWED READING MODE · 手機與長文細讀模式</div>
+        <h2 style="font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-top: 0.15rem;">📖 跨領域美感教育卓越領航｜全 7 頁逐頁導讀</h2>
+      </div>
+      <button type="button" id="readingCloseBtn" class="overlay-close-btn" aria-label="關閉閱讀模式">&times;</button>
+    </div>
+    <div id="readingContainer" class="reading-container"></div>
+  </div>
+
+  <script id="deck-data" type="application/json">
+[
+  {
+    "section": "旗艦專題總覽",
+    "title": "跨領域美感教育卓越領航",
+    "summary": "跨領域美感 × 數學幾何 × 藝術實踐｜教育部跨領域美感教育卓越領航計畫：標竿學校推動與【美數．數美】創課方案",
+    "readingText": "跨領域美感教育卓越領航\n教育部跨領域美感教育卓越領航計畫：標竿學校推動與【美數．數美】創課方案\n\n殊榮肯定：🏅 教育部核定 115學年度【標竿學校】 · 114學年度【種子學校】\n實施對象：國小六年級全體學生 (永貞國小六年甲班)\n實施期程：全學年跨領域校本必修課程（六年級）\n\n核心理念：永貞國小榮獲教育部核定為『跨領域美感教育卓越領航計畫』標竿學校與種子學校。由徐秉鴻老師擔任核心規劃與說課代表，完整上架 114-1 及 114-2 兩份創課方案 4.2 完整教案，並全面以學生課堂探究實作、動手剪裁測繪、正多面體立體折疊、分形骨架綁紮、操場試飛、古厝走讀拓印、學生親自導覽說課及專家大師共學之【學生學習影像】作呈現！",
+    "notes": "本份專屬簡報深入呈現 7 大旗艦教學專題之一【跨領域美感教育卓越領航】，完整收納設計緣起、SDGs 對應、核心教學模組、實景畫廊與佐證原件。",
+    "links": [
+      {
+        "label": "📄 返回本專題獨立專頁",
+        "url": "special-aesthetic.html"
+      },
+      {
+        "label": "🌟 返回 7 大旗艦專題總覽",
+        "url": "index.html#teaching-spotlights"
+      },
+      {
+        "label": "🎬 18 頁全站總簡報 ↗",
+        "url": "slides.html"
+      }
+    ]
+  },
+  {
+    "section": "設計緣起與核心精神",
+    "title": "專題設計緣起與核心教育精神",
+    "summary": "永貞國小榮獲教育部核定為『跨領域美感教育卓越領航計畫』標竿學校與種子學校。由徐秉鴻老師擔任核心規劃與說課代表，完整上架 114-1 及 114-2 兩份創課方案 4.2…",
+    "readingText": "【設計緣起與理念】\n永貞國小榮獲教育部核定為『跨領域美感教育卓越領航計畫』標竿學校與種子學校。由徐秉鴻老師擔任核心規劃與說課代表，完整上架 114-1 及 114-2 兩份創課方案 4.2 完整教案，並全面以學生課堂探究實作、動手剪裁測繪、正多面體立體折疊、分形骨架綁紮、操場試飛、古厝走讀拓印、學生親自導覽說課及專家大師共學之【學生學習影像】作呈現！\n\n關鍵標籤：#跨領域美感 #教育部標竿學校 #美數．數美 #幾何小夜燈 #蒙德里安 #老屋顏壓花玻璃 #327+件學生作品 #美感互動實驗室 #18步歷程 #2026美感網站",
+    "notes": "此頁交代本專題的獲獎背景、實施對象與期程，並點出最核心的課程設計問題意識與理念。",
+    "links": [
+      {
+        "label": "📄 開啟本專題完整全頁 ↗",
+        "url": "special-aesthetic.html"
+      }
+    ]
+  },
+  {
+    "section": "核心素養與 SDGs 對應",
+    "title": "核心素養與聯合國永續發展目標 (SDGs) 對應",
+    "summary": "美感素養 1 美學思辨與覺察省思、美感素養 4 設計思考與創意發想、美感素養 7 藝術探究與生活實踐",
+    "readingText": "美感素養 1｜美學思辨與覺察省思\n觀察自然造物中的柱體、錐體與比例對稱，建立理性與感性兼備的美學眼光。\n\n美感素養 4｜設計思考與創意發想\n運用立體幾何與黃金分割率，設計兼具實用性與幾何張力的立體造形藝術與幾何小夜燈。\n\n美感素養 7｜藝術探究與生活實踐\n將幾何美學應用於畢業成果展覽佈置、在地老屋顏田調採集與校園公共藝術角落。",
+    "notes": "本專題聚焦這三項 UN SDGs 核心指標，讓學童從身邊真實情境出發，回應全球永續挑戰。",
+    "links": [
+      {
+        "label": "🎯 主站 SDGs 17 指標篩選矩陣",
+        "url": "index.html#sustainability-showcase"
+      }
+    ]
+  },
+  {
+    "section": "核心模組與教學架構",
+    "title": "核心模組與系統化教學活動規劃（共 4 模組）",
+    "summary": "單元一：自然與建築中的幾何密碼 → 單元二：幾何分割與藝術拼貼 (Geometric Collage) → 單元三：立體造形與生活工藝 (3D Form Design) → 單元四：畢業成果策展與桃竹苗跨校發表",
+    "readingText": "1. 單元一：自然與建築中的幾何密碼（立體形體與空間透視解析）\n帶領學童走出課室觀察校園建築窗櫺、紅磚拼貼與植物葉序中的幾何規則。透過量測與繪圖，理解圓柱、角錐、正多面體的結構力學與空間美感。\n\n2. 單元二：幾何分割與藝術拼貼 (Geometric Collage)（平面構成與色彩節奏）\n引導學生運用點、線、面的幾何分割原理，結合冷暖色調與對比色彩，創作富涵現代抽象表現主義風格的幾何視覺藝術作品。\n\n3. 單元三：立體造形與生活工藝 (3D Form Design)（立體結構實作與幾何小夜燈創客）\n結合卡紙、輕木、冰棒棍與環保媒材，學生動手構築多面體雕塑與幾何小夜燈等實用生活工藝，體驗從平面展開圖到三維立體成形的數藝奧妙。\n\n4. 單元四：畢業成果策展與桃竹苗跨校發表（美感策展與公眾說課表達）\n學生自主分組策劃畢業美感成果展；徐秉鴻老師代表永貞國小於桃竹苗區合作學校成果分享會進行專題說課，展現苗栗在地美感教育深耕量能。",
+    "notes": "此頁完整勾勒本專題的 4 大核心教學模組，清楚呈現從理念導入到實作發表的課程節奏。",
+    "links": [
+      {
+        "label": "📄 檢視完整專頁說明",
+        "url": "special-aesthetic.html"
+      }
+    ]
+  },
+  {
+    "section": "美感成果與海報特寫",
+    "title": "《美數．數美》成果展 ×《織竹嘗樂》標竿海報",
+    "summary": "左方展現畢業展全景與草地四面體合照，右方全高呈現 115 織竹嘗樂海報。",
+    "readingText": "本頁結合《美數．數美》畢業成果展全體師生光影作品合影、草地謝爾賓斯基四面體發表，以及 115 跨領域美感標竿學校《織竹嘗樂》海報。",
+    "notes": "採用左橫照＋右直海報黃金比例配置，師生臉孔與海報字樣皆清晰無裁切。",
+    "links": [
+      {
+        "label": "📄2026畢業成果展.pdf",
+        "url": "downloads/attachments/【NoBGM成果】2026畢業成果展.pdf"
+      },
+      {
+        "label": "📰 電子報錄取專文 PDF",
+        "url": "downloads/attachments/4100000017_2026教師專業發展電子報錄取專文_美數數美跨領域美感.pdf"
+      }
+    ]
+  },
+  {
+    "section": "課堂實作與大師共學",
+    "title": "學生美感創作、口語說課與清華大學大師共學實況",
+    "summary": "展示草地布條大合影、清大羅仕龍教授共學對話與學生口語自畫像解說。",
+    "readingText": "透過草地成果布條展開、清大羅仕龍教授入班交流與班級口語互評，讓美感教育成為孩子展現自信的舞台。",
+    "notes": "這三張橫幅照片展現了跨領域美感課程從教室內延伸到校園草地與專家對話的立體層次。",
+    "links": [
+      {
+        "label": "🎨 開啟獨立專頁 ↗",
+        "url": "special-aesthetic.html"
+      }
+    ]
+  },
+  {
+    "section": "原件檔案與延伸探索",
+    "title": "本專題原件典藏與延伸探索書籤",
+    "summary": "彙整本專題全部代表性教案、獎狀原件與獨立專頁直達連結。",
+    "readingText": "📄 1. 2026 自主學習節暨 AI 賦能教與學研討會論文摘要（數位學習歷…：2026 自主學習節暨 AI 賦能教與學研討會論文摘要（數位學習歷程與跨領域美感）\n📄 2. 全國教師在職進修資訊網《教師專業發展電子報》錄取專文：《當理性幾何…：全國教師在職進修資訊網《教師專業發展電子報》錄取專文：《當理性幾何遇見感性藝術——探索…\n📄 3. 2026畢業成果展.pdf（教育部跨領域美感教育卓越領航計畫・苗栗…：2026畢業成果展.pdf（教育部跨領域美感教育卓越領航計畫・苗栗永貞國小六年甲班成果…\n📄 4. 上傳114-1學年度-期末成果資料01─創課方案.pdf（114學…：上傳114-1學年度-期末成果資料01─創課方案.pdf（114學年度第1學期【美數．…\n📄 5. 上傳114-2學年度-期末成果資料01─創課方案.pdf（114學…：上傳114-2學年度-期末成果資料01─創課方案.pdf（114學年度第2學期【美數．…\n📐 開啟本專題獨立完整專頁：閱讀「跨領域美感教育卓越領航」完整圖文、全數相簿與佐證原件\n🌟 返回主站「7 大旗艦教學專題」總覽：切換探索其他 6 個旗艦教學專題與對應互動簡報\n🎬 前往 18 頁全站總覽 HTML 簡報：一次瀏覽徐秉鴻老師 2026 傑出永續人物與全站教學研究成果精華",
+    "notes": "感謝聆聽！點擊書籤即可檢視每一份 PDF 原始檔案、進入獨立深度專頁或切換瀏覽其他旗艦專題簡報。",
+    "links": [
+      {
+        "label": "📐 開啟本專題獨立專頁",
+        "url": "special-aesthetic.html"
+      },
+      {
+        "label": "🌟 返回 7 大旗艦專題",
+        "url": "index.html#teaching-spotlights"
+      },
+      {
+        "label": "🎬 18 頁全站總簡報 ↗",
+        "url": "slides.html"
+      }
+    ]
+  }
+]
+  </script>
+
+  <script src="js/deck.js?v=20261214"></script>
+</body>
+</html>

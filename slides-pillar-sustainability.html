@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-deck-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>徐秉鴻老師｜四大核心專區「永續教育」HTML 互動簡報</title>
+  <meta name="description" content="2026 台灣傑出永續教育人物獎 ‧ STREAM × SEL × SDGs 跨域實踐典範 — 環境部環境教育認證 · 五大評選構面 99 項佐證 · 93 場永續走讀與實踐相簿。16:9 向量自適應 HTML 互動簡報，支援總覽、講者備註、閱讀模式、深淺主題與 PDF 列印。">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="downloads/site_assets/avatar.jpg" type="image/jpeg">
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage ? window.localStorage.getItem('deck-theme') : null;
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-deck-theme', saved);
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/deck.css?v=20261214">
+</head>
+<body>
+  <header class="deck-toolbar">
+    <div class="toolbar-left">
+      <a href="index.html#teaching-three-pillars" class="toolbar-back" title="返回四大核心專區">
+        <span>←</span>
+        <span class="back-label">返回四大核心專區</span>
+      </a>
+      <span class="toolbar-divider" aria-hidden="true"></span>
+      <span class="toolbar-kicker">🌍 四大核心專區</span>
+      <span class="toolbar-title">永續教育｜2026 台灣傑出永續教育人物獎 ‧ STREAM × SEL × SDGs 跨域實踐典範</span>
+    </div>
+
+    <div class="toolbar-actions" role="toolbar" aria-label="簡報控制列">
+      <button type="button" id="btnOverview" class="tool-btn" title="投影片總覽網格 (O)">🗂️ 總覽</button>
+      <button type="button" id="btnNotes" class="tool-btn" title="展開講者備註 (N)">🎤 備註</button>
+      <button type="button" id="btnReading" class="tool-btn" title="流式閱讀模式，適合手機長文細讀 (T)">📖 閱讀</button>
+      <button type="button" id="btnDeckTheme" class="tool-btn" title="切換暖白／深色劇院主題 (D)">🌙 深色</button>
+      <button type="button" id="btnFullscreen" class="tool-btn" title="全螢幕簡報模式 (F)">⛶ 全螢幕</button>
+    </div>
+  </header>
+
+  <button type="button" id="btnExitImmersive" class="exit-immersive-btn" title="離開全螢幕 (Esc)">✕ 離開全螢幕</button>
+
+  <main class="deck-main">
+    <div class="deck-stage-shell">
+      <div id="deckStageWrap" class="deck-stage-wrap" tabindex="0" aria-label="16:9 互動投影片舞台">
+        <button type="button" id="stageTapPrev" class="stage-tap-zone stage-tap-prev" aria-label="上一頁投影片"></button>
+        <button type="button" id="stageTapNext" class="stage-tap-zone stage-tap-next" aria-label="下一頁投影片"></button>
+        <div id="slideIndexBadge" class="slide-index-badge" aria-hidden="true">01</div>
+
+        <div id="deckStageScaler" class="deck-stage-scaler">
+
+          <section class="deck-slide is-active" data-section="核心專區總覽" data-title="2026 台灣傑出永續教育人物獎 ‧ STREAM × SEL × SDGs 跨域實踐典範">
+            <div class="sl-cover-wide">
+              <div class="sl-cover-wide-left">
+                <div>
+                  <div class="sl-cover-kicker">🌍 四大核心成果專區 · 永續教育</div>
+                  <div class="sl-cover-meta-badge">🏆 榮獲 2026 台灣傑出永續教育人物獎 · 環境教育認證</div>
+                  <h1 class="sl-cover-h1">2026 台灣傑出永續教育人物獎 ‧ STREAM × SEL × SDGs 跨域實踐典範</h1>
+                  <div class="sl-cover-bar"></div>
+                  <p class="sl-cover-sub">環境部環境教育認證 · 五大評選構面 99 項佐證 · 93 場永續走讀與實踐相簿</p>
+                </div>
+                <div class="sl-cover-author">
+                  <strong>苗栗縣頭份市永貞國民小學（榮獲 2026 台灣傑出永續教育人物獎）× 國立高雄師範大學科環所博士班</strong><br>
+                  106 ～ 115學年度 (2017 ～ 2026 跨階段深耕) ｜ 專任教師兼導師、圖書教師、文書組長 ／ 環境部認證環境教育人員 ／ 苗栗縣國際教育中心專員
+                </div>
+              </div>
+              <div class="sl-cover-wide-right">
+                <div class="sl-cover-wide-photo">
+                  <img src="downloads/sustainability_award/cover_sustainability.jpg" alt="2026 台灣傑出永續教育人物獎 ‧ STREAM × SEL × SDGs 跨域實踐典範">
+                </div>
+                <div class="sl-cover-stats-strip">
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>99 項</strong>
+                      <span>五大構面佐證</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>93 場</strong>
+                      <span>永續活動相簿</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>823 檔</strong>
+                      <span>紀實影像典藏</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>17 SDGs</strong>
+                      <span>對應聯合國指標</span>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="核心實踐亮點（上）" data-title="永續教育｜三大核心實踐亮點（一）">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">CORE HIGHLIGHTS · PART 1</div>
+                  <h2 class="sl-title">🌍 永續教育：三大核心實踐亮點（上）</h2>
+                  <p class="sl-sub">推薦人：永貞國小 鍾瑞蓉 校長｜學術指導：高師大科環所 蔡執仲 教授、師培中心 方金雅 教授</p>
+                </div>
+                <span class="sl-tag-pill">106 ～ 115學年度 (2017 ～ 2026 跨階段深耕)</span>
+              </div>
+              <div class="sl-grid-3">
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c1">01</span>
+                    <h3>🌱 構面一：永續理念與沉浸式班級經營</h3>
+                    <p>持有環境部環境教育人員認證與自然、數位雙精熟證書；設計全班 17 人對應 17 項指標之 SDGs 輪環班服，開創「以植為鏡」多肉心靈韌性支持系統，落實節能長與零剩食自律。</p>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c2">02</span>
+                    <h3>🔬 構面二：STREAM × SEL × SDGs 五軸跨域課程</h3>
+                    <p>開創以植為鏡、以水為源、以藝養韌、以行傳愛、仿生綠創五大實踐軸線，串聯高美濕地風電、阿朗壹古道、茄萣里山、四草牽罟、桑葉循環、旗山食農與蘆竹湳古厝走讀，奪全縣教案首獎。</p>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c3">03</span>
+                    <h3>🎓 構面三：學生科學探究、文學與體育全人展能</h3>
+                    <p>指導國小組《竹節蟲黃二的生命奇蹟》獲 2026 全國科探入選、國中組香蕉假莖環保滑板與大專組熱對流雙奪全國第一名；指導學童屢登《國語日報》、獲夢花文學獎與文狀元，樂樂棒穿 SDGs 戰袍奪全縣雙亞軍。</p>
+                  </div>
+                
+              </div>
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜四大核心專區專屬簡報 · 永續教育</span>
+                <span>苗栗縣頭份市永貞國民小學（榮獲 2026 台灣傑出永續教育人物獎）× 國立高雄師範大學科環所博士班</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="核心實踐亮點（下）" data-title="永續教育｜三大核心實踐亮點（二）">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow purple">CORE HIGHLIGHTS · PART 2</div>
+                  <h2 class="sl-title">🌍 永續教育：深化創新與擴散影響（下）</h2>
+                  <p class="sl-sub">從課堂扎根邁向校本共創、學術研究發表與跨縣市社群影響力</p>
+                </div>
+                <span class="sl-tag-pill">知行合一 · 系統化典藏</span>
+              </div>
+              <div class="sl-grid-3">
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c4">04</span>
+                    <h3>🤝 構面四：親師共善、愛心市集與科普列車公眾倡議</h3>
+                    <p>舉辦校慶多肉綠色公益市集捐助受飢兒（客家電視台專訪）；引領學校獲「2026明日閱讀典範學校」；率隊進駐國科會科普環島列車、臺灣教育科技展與國家圖書館臺灣閱讀節，兩度受邀教育廣播電臺全國專訪。</p>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c5">05</span>
+                    <h3>💡 構面五：教育創新、TSSCI 第一作者與夢N實踐家擴散</h3>
+                    <p>引領學校獲教育部跨領域美感 115 標竿學校與 114 種子學校；入選親子天下教育創新 100；考取高師大科環所博士班，發表 TSSCI 第一級《科學教育學刊》40頁論文與 10 篇研討會論文；獲夢的N次方實踐家講師認證。</p>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c1">06</span>
+                    <h3>📘 完整收錄官方送審四件套與 93 場活動相簿（823 檔）</h3>
+                    <p>全站完整內嵌附件一推薦表、附件二基本資料、附件三 5,000 字微調契合版報告、附件四百項佐證專冊 PDF，並匯入雲端硬碟 93 個活動子資料夾共 823 張高清活動相片與 FB 佐證截圖。</p>
+                  </div>
+                
+              </div>
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜四大核心專區專屬簡報 · 永續教育</span>
+                <span>完整佐證與教案皆收錄於數位典藏庫</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="五大評選構面" data-title="2026 台灣傑出永續教育人物獎：五大評選構面 99 項佐證">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">FIVE EVALUATION DIMENSIONS · 99 EVIDENCES</div>
+                  <h2 class="sl-title">五大評選構面 × 99 項官方佐證完整架構</h2>
+                  <p class="sl-sub">對應 2026 台灣傑出永續教育人物獎（國民小學組）五大評選指標與 93 場 SDGs 活動相簿</p>
+                </div>
+                <span class="sl-tag-pill">99 項佐證 · 823 檔紀實</span>
+              </div>
+              <div class="sl-steps-5">
+                
+                  <div class="sl-step-col">
+                    <div class="sl-step-bar" style="background: var(--coral);"></div>
+                    <div class="sl-step-dot" style="background: var(--coral);">1</div>
+                    <h3>永續教育理念與班級經營</h3>
+                    <p>環境部認證環教人員、雙合格教師證、高師大博士班，營造 SDGs 情境教室與多肉心靈支持系統。</p>
+                    <div class="sl-step-count">佐證 1-01 ~ 1-19 (19項)</div>
+                  </div>
+                
+                  <div class="sl-step-col">
+                    <div class="sl-step-bar" style="background: var(--accent);"></div>
+                    <div class="sl-step-dot" style="background: var(--accent);">2</div>
+                    <h3>課程教學與生活實踐</h3>
+                    <p>STREAM × SEL × SDGs 五軸跨域課程，串聯濕地風電、阿朗壹、四草牽罟、剩食與蘆竹湳走讀。</p>
+                    <div class="sl-step-count">佐證 2-01 ~ 2-27 (27項)</div>
+                  </div>
+                
+                  <div class="sl-step-col">
+                    <div class="sl-step-bar" style="background: var(--emerald);"></div>
+                    <div class="sl-step-dot" style="background: var(--emerald);">3</div>
+                    <h3>學生學習成果</h3>
+                    <p>全國科探雙料金獎、國小組竹節蟲入選、30 人次登識字英雄榜、國語日報與六甲學習地圖大展。</p>
+                    <div class="sl-step-count">佐證 3-01 ~ 3-16 (16項)</div>
+                  </div>
+                
+                  <div class="sl-step-col">
+                    <div class="sl-step-bar" style="background: var(--purple);"></div>
+                    <div class="sl-step-dot" style="background: var(--purple);">4</div>
+                    <h3>親師合作及社區參與</h3>
+                    <p>校慶多肉愛心義賣、2026 明日閱讀典範、科普環島列車、臺灣閱讀節與兩度教育廣播電臺專訪。</p>
+                    <div class="sl-step-count">佐證 4-01 ~ 4-12 (12項)</div>
+                  </div>
+                
+                  <div class="sl-step-col">
+                    <div class="sl-step-bar" style="background: var(--gold);"></div>
+                    <div class="sl-step-dot" style="background: var(--gold);">5</div>
+                    <h3>教育創新</h3>
+                    <p>115 跨領域美感標竿學校、親子天下創新 100、TSSCI 雙篇核心期刊論文與夢 N 實踐家擴散。</p>
+                    <div class="sl-step-count">佐證 5-01 ~ 5-25 (25項)</div>
+                  </div>
+                
+              </div>
+              <div class="sl-summary-pill">
+                🌱 「永續教育成於生命覺察，優質教育始於不落一人」— 五大構面 × 99 項官方佐證全數離線典藏
+              </div>
+              <div class="sl-footer">
+                <span>對應專頁：special-sustainability.html</span>
+                <span>台灣永續能源研究基金會 (TAISE) × 緯創資通</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="永續行動現場紀實" data-title="SDGs 班服、多肉溫室與搶救剩食實景紀實">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">FIELD GALLERY 01 · CAMPUS SUSTAINABILITY</div>
+                  <h2 class="sl-title">永續日常現場：SDGs 班服、多肉溫室與搶救剩食</h2>
+                  <p class="sl-sub">讓永續指標走出課本，落實在班級向心力、生命覺察溫室與惜食共創行動</p>
+                </div>
+                <span class="sl-tag-pill">📸 93 場活動相簿精選</span>
+              </div>
+              <div class="sl-gallery-3">
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/sustainability_award/evidence_imgs/image27.jpeg" alt="👕 【佐證 1-17】全班身穿 UN SDGs 彩色輪環專屬班服勇奪拔河冠軍" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">👕 【佐證 1-17】全班身穿 UN SDGs 彩色輪環專屬班服勇奪拔河冠軍</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/sustainability_award/evidence_imgs/image28.jpeg" alt="🌵 【佐證 1-18】客家電視台專訪「子竹嚐肉」多肉溫室與公益義賣" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🌵 【佐證 1-18】客家電視台專訪「子竹嚐肉」多肉溫室與公益義賣</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/sustainability_award/evidence_imgs/image30.jpeg" alt="🍱 【佐證 2-01】攜手統一超商好鄰居基金會推動「搶救剩食大作戰」" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🍱 【佐證 2-01】攜手統一超商好鄰居基金會推動「搶救剩食大作戰」</figcaption>
+    </figure>
+  
+              </div>
+              <div class="sl-footer">
+                <span>所有照片均依原圖橫幅比例完整呈現，零人物裁切</span>
+                <span>對應 UN SDGs：SDG 2 · SDG 3 · SDG 4 · SDG 12</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="永續行動現場紀實" data-title="高美濕地、六甲學習地圖與臺灣科普環島列車">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">FIELD GALLERY 02 · BEYOND THE CLASSROOM</div>
+                  <h2 class="sl-title">走出校園：高美濕地考察、學習地圖與科普環島列車</h2>
+                  <p class="sl-sub">將在地走讀、多元智能歷程策展與跨縣市科普關主實踐串聯為立體的永續學習網</p>
+                </div>
+                <span class="sl-tag-pill">🌊 濕地 × 學習地圖 × 科普列車</span>
+              </div>
+              <div class="sl-gallery-3">
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/sustainability_award/evidence_imgs/image31.jpeg" alt="🌊 【佐證 2-02】穿 SDGs 班服赴臺中高美濕地與離岸風電考察" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🌊 【佐證 2-02】穿 SDGs 班服赴臺中高美濕地與離岸風電考察</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img class="contain" src="downloads/feature_photos/sdgs_learning_map_inner.jpg" alt="🗺️ 永貞六甲「多元智能 × SDGs 永續學習地圖」全景展現">
+      <figcaption class="sl-photo-cap">🗺️ 永貞六甲「多元智能 × SDGs 永續學習地圖」全景展現</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/sustainability_award/evidence_imgs/image78.jpeg" alt="🚂 【佐證 4-02】與學校行政共同帶領學生參與國科會 2025 科普環島列車" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🚂 【佐證 4-02】與學校行政共同帶領學生參與國科會 2025 科普環島列車</figcaption>
+    </figure>
+  
+              </div>
+              <div class="sl-footer">
+                <span>對應專頁：special-learning_map.html &amp; special-sustainability.html</span>
+                <span>對應 UN SDGs：SDG 7 · SDG 13 · SDG 14 · SDG 15 · SDG 17</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="原件檔案與延伸探索" data-title="永續教育｜原件 PDF 下載與典藏直達入口">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">ARCHIVE RESOURCES &amp; DIRECT LINKS</div>
+                  <h2 class="sl-title">🌍 永續教育專區｜原件檔案與延伸入口</h2>
+                  <p class="sl-sub">點擊任一卡片即可線上預覽原始 PDF 簡報、教案報告，或返回主站深入檢索</p>
+                </div>
+                <span class="sl-tag-pill">🌱 感謝聆聽與指教</span>
+              </div>
+              <div class="sl-bookmarks-grid">
+                
+                  <a href="downloads/sustainability_award/04_推薦報名_佐證資料_徐秉鴻_百項佐證專冊.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 1. 📘 附件四：百項佐證資料專冊 (PDF)</h4>
+                      <p>04. 推薦報名－佐證資料－徐秉鴻（2026台灣傑出永續教育人物獎・五大構面99項佐證…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/sustainability_award/03_附件三_永續教育成果報告_徐秉鴻_微調契合版.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 2. 📄 附件三：永續教育成果報告 (PDF)</h4>
+                      <p>03. 附件三：永續教育成果報告－徐秉鴻（微調契合版・永續教育理念摘要、五大構面5,0…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/sustainability_award/01_附件一_推薦資料表_徐秉鴻.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 3. 📄 附件一：學校推薦資料表 (PDF)</h4>
+                      <p>01. 附件一：推薦資料表－徐秉鴻（苗栗縣頭份市永貞國民小學 鍾瑞蓉校長推薦參選表 P…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/sustainability_award/02_附件二_候選人基本資料_徐秉鴻.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 4. 📄 附件二：候選人基本資料 (PDF)</h4>
+                      <p>02. 附件二：候選人基本資料表－徐秉鴻（學經歷、環境教育認證與現任職務總表 PDF）</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/sustainability_award/00_2026台灣傑出永續教育人物獎活動簡章.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 5. 📋 活動簡章與評選規準 (PDF)</h4>
+                      <p>2026 台灣傑出永續教育人物獎 活動簡章與評選規準（TAISE 台灣永續能源研究基金…</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="index.html#teaching-three-pillars"  class="sl-bookmark-card">
+                    <div>
+                      <h4>🏠 返回「四大核心專區」主站區塊</h4>
+                      <p>回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,179 筆成果檢索庫</p>
+                    </div>
+                    <span class="sl-bookmark-go">返回專區 ↗</span>
+                  </a>
+                
+                  <a href="slides.html"  class="sl-bookmark-card">
+                    <div>
+                      <h4>🎬 切換至 18 頁全站總覽 HTML 簡報</h4>
+                      <p>一次飽覽 2026 傑出永續人物專輯、科探雙冠、TSSCI 期刊與 9 大計畫</p>
+                    </div>
+                    <span class="sl-bookmark-go">全站簡報 ↗</span>
+                  </a>
+                
+              </div>
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜四大核心專區專屬簡報 · 永續教育</span>
+                <span>按 O 總覽全簡報 · 按 T 手機閱讀模式 · Ctrl+P 輸出 16:9 PDF</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-controls" aria-label="頁碼與進度導覽">
+      <button type="button" id="deckPrevBtn" class="nav-circle-btn" title="上一頁 (← / PageUp)" aria-label="上一頁">←</button>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span id="progressSection" class="progress-section">核心專區總覽</span>
+          <span id="progressCount" class="progress-count">1 / 7</span>
+        </div>
+        <div id="progressTrack" class="progress-track" title="點擊進度條快速跳頁" role="progressbar" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+      <button type="button" id="deckNextBtn" class="nav-circle-btn" title="下一頁 (→ / Space)" aria-label="下一頁">→</button>
+    </div>
+
+    <div id="deckLinkStrip" class="link-strip" aria-label="本頁相關典藏原件連結"></div>
+
+    <div class="deck-hint">
+      <span><kbd>←</kbd><kbd>→</kbd> 換頁</span>
+      <span><kbd>O</kbd> 總覽</span>
+      <span><kbd>N</kbd> 講者備註</span>
+      <span><kbd>T</kbd> 閱讀模式</span>
+      <span><kbd>D</kbd> 深／淺主題</span>
+      <span><kbd>F</kbd> 全螢幕</span>
+      <span><kbd>Ctrl+P</kbd> 匯出 PDF</span>
+    </div>
+    <p class="mobile-deck-tip">👆 左右滑動換頁 · 點上方「📖 閱讀」可大字細讀全 7 頁</p>
+  </main>
+
+  <div class="site-credit">
+    <a href="slides.html">🎬 18 頁全站總簡報</a> · <a href="index.html">徐秉鴻老師 數位典藏網</a>
+  </div>
+
+  <div id="overviewOverlay" class="deck-overlay" role="dialog" aria-modal="true" aria-label="全部 7 頁投影片總覽">
+    <div class="overlay-head">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--emerald); letter-spacing: 0.08em;">SLIDE OVERVIEW · 7 SLIDES</div>
+        <h2 style="font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-top: 0.15rem;">🗂️ 投影片總覽（點擊任一頁快速跳轉）</h2>
+      </div>
+      <button type="button" id="overviewCloseBtn" class="overlay-close-btn" aria-label="關閉總覽">&times;</button>
+    </div>
+    <div id="overviewGrid" class="overview-grid"></div>
+  </div>
+
+  <aside id="notesPanel" class="notes-panel" aria-label="講者備註">
+    <div class="notes-head">
+      <span id="notesSlideNum" class="notes-badge">SLIDE 01 / 07</span>
+      <button type="button" id="notesCloseBtn" class="overlay-close-btn" style="width: 32px; height: 32px; font-size: 1rem;" aria-label="關閉備註">&times;</button>
+    </div>
+    <div id="notesTitle" class="notes-title">2026 台灣傑出永續教育人物獎 ‧ STREAM × SEL × SDGs 跨域實踐典範</div>
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <div id="readingOverlay" class="deck-overlay" role="dialog" aria-modal="true" aria-label="流式閱讀模式">
+    <div class="overlay-head">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--accent); letter-spacing: 0.08em;">REFLOWED READING MODE · 手機與長文細讀模式</div>
+        <h2 style="font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-top: 0.15rem;">📖 永續教育｜2026 台灣傑出永續教育人物獎 ‧ STREAM × SEL × SDGs 跨域實踐典範｜全 7 頁逐頁導讀</h2>
+      </div>
+      <button type="button" id="readingCloseBtn" class="overlay-close-btn" aria-label="關閉閱讀模式">&times;</button>
+    </div>
+    <div id="readingContainer" class="reading-container"></div>
+  </div>
+
+  <script id="deck-data" type="application/json">
+[
+  {
+    "section": "核心專區總覽",
+    "title": "2026 台灣傑出永續教育人物獎 ‧ STREAM × SEL × SDGs 跨域實踐典範",
+    "summary": "永續教育核心專區總覽：環境部環境教育認證 · 五大評選構面 99 項佐證 · 93 場永續走讀與實踐相簿",
+    "readingText": "2026 台灣傑出永續教育人物獎 ‧ STREAM × SEL × SDGs 跨域實踐典範\n\n服務與實施單位：苗栗縣頭份市永貞國民小學（榮獲 2026 台灣傑出永續教育人物獎）× 國立高雄師範大學科環所博士班\n實施期程：106 ～ 115學年度 (2017 ～ 2026 跨階段深耕)\n角色職責：專任教師兼導師、圖書教師、文書組長 ／ 環境部認證環境教育人員 ／ 苗栗縣國際教育中心專員\n指導與合作陣容：推薦人：永貞國小 鍾瑞蓉 校長｜學術指導：高師大科環所 蔡執仲 教授、師培中心 方金雅 教授\n\n核心指標：五大構面佐證 99 項｜永續活動相簿 93 場｜紀實影像典藏 823 檔｜對應聯合國指標 17 SDGs",
+    "notes": "本份簡報聚焦徐秉鴻老師「四大核心專區」中的【永續教育】完整實踐脈絡，從核心定位、六大亮點、現場實景影像到原件檔案一次呈現。",
+    "links": [
+      {
+        "label": "🏠 返回四大核心專區",
+        "url": "index.html#teaching-three-pillars"
+      },
+      {
+        "label": "🎬 18 頁全站總簡報 ↗",
+        "url": "slides.html"
+      },
+      {
+        "label": "📄 📘 附件四：百項佐證資料專冊 (PDF)",
+        "url": "downloads/sustainability_award/04_推薦報名_佐證資料_徐秉鴻_百項佐證專冊.pdf"
+      }
+    ]
+  },
+  {
+    "section": "核心實踐亮點（上）",
+    "title": "永續教育：三大核心實踐亮點（上）",
+    "summary": "構面一：永續理念與沉浸式班級經營、構面二：STREAM × SEL × SDGs 五軸跨域課程、構面三：學生科學探究、文學與體育全人展能",
+    "readingText": "01 構面一：永續理念與沉浸式班級經營\n持有環境部環境教育人員認證與自然、數位雙精熟證書；設計全班 17 人對應 17 項指標之 SDGs 輪環班服，開創「以植為鏡」多肉心靈韌性支持系統，落實節能長與零剩食自律。\n\n02 構面二：STREAM × SEL × SDGs 五軸跨域課程\n開創以植為鏡、以水為源、以藝養韌、以行傳愛、仿生綠創五大實踐軸線，串聯高美濕地風電、阿朗壹古道、茄萣里山、四草牽罟、桑葉循環、旗山食農與蘆竹湳古厝走讀，奪全縣教案首獎。\n\n03 構面三：學生科學探究、文學與體育全人展能\n指導國小組《竹節蟲黃二的生命奇蹟》獲 2026 全國科探入選、國中組香蕉假莖環保滑板與大專組熱對流雙奪全國第一名；指導學童屢登《國語日報》、獲夢花文學獎與文狀元，樂樂棒穿 SDGs 戰袍奪全縣雙亞軍。",
+    "notes": "此頁整理【永續教育】專區前三項最關鍵的現場實踐亮點，清楚對應徐老師在班級經營、課程教學與專業推動上的核心角色。",
+    "links": [
+      {
+        "label": "🏠 返回四大核心專區",
+        "url": "index.html#teaching-three-pillars"
+      }
+    ]
+  },
+  {
+    "section": "核心實踐亮點（下）",
+    "title": "永續教育：深化創新與擴散影響（下）",
+    "summary": "構面四：親師共善、愛心市集與科普列車公眾倡議、構面五：教育創新、TSSCI 第一作者與夢N實踐家擴散、完整收錄官方送審四件套與 93 場活動相簿（823 檔）",
+    "readingText": "04 構面四：親師共善、愛心市集與科普列車公眾倡議\n舉辦校慶多肉綠色公益市集捐助受飢兒（客家電視台專訪）；引領學校獲「2026明日閱讀典範學校」；率隊進駐國科會科普環島列車、臺灣教育科技展與國家圖書館臺灣閱讀節，兩度受邀教育廣播電臺全國專訪。\n\n05 構面五：教育創新、TSSCI 第一作者與夢N實踐家擴散\n引領學校獲教育部跨領域美感 115 標竿學校與 114 種子學校；入選親子天下教育創新 100；考取高師大科環所博士班，發表 TSSCI 第一級《科學教育學刊》40頁論文與 10 篇研討會論文；獲夢的N次方實踐家講師認證。\n\n06 完整收錄官方送審四件套與 93 場活動相簿（823 檔）\n全站完整內嵌附件一推薦表、附件二基本資料、附件三 5,000 字微調契合版報告、附件四百項佐證專冊 PDF，並匯入雲端硬碟 93 個活動子資料夾共 823 張高清活動相片與 FB 佐證截圖。",
+    "notes": "此頁接續展現【永續教育】專區在跨界整合、公眾倡議、獲獎肯定與學術研究層面的延伸影響力。",
+    "links": [
+      {
+        "label": "🗂️ 檢索 1,179 筆成果典藏庫",
+        "url": "index.html#portfolio-catalog"
+      }
+    ]
+  },
+  {
+    "section": "五大評選構面",
+    "title": "五大評選構面 × 99 項官方佐證完整架構",
+    "summary": "五大評選構面（19 / 27 / 16 / 12 / 25，共 99 項官方佐證）與 93 場活動相簿架構。",
+    "readingText": "第一構面【永續教育理念與班級經營】（收錄 19 項官方佐證）：具備高師大科環所博士生、環境部環境教育人員認證、國小與中等雙合格教師證、教育部自然領域與數位教學「雙精熟級」最高認證、明日閱讀聊書典範教師。於教室懸掛 UN SDGs 彩色錦旗、全班17位學童身著對應17項永續指標之 SDGs 輪環班服、推行節能長與零剩食、開創「以植為鏡」多肉植物心靈韌性支持系統，並深耕弱勢扶助落實「不遺漏任何一人」。\n\n第二構面【課程教學與生活實踐】（收錄 27 項官方佐證）：立足高師大科環所理論深造，破除學科壁壘，首創「STREAM × SEL × SDGs」跨領域校本特色課程體系，開創「以植為鏡、以水為源、以藝養韌、以行傳愛、仿生綠創」五大課程實踐軸線，串聯高美濕地離岸風電、科工館淨零能源、阿朗壹古道、茄萣濕地里山倡議、四草牽罟漁文化、大樹桑葉循環經濟、旗山糖廠低碳食農、美濃客家農事、出礦坑步道與蘆竹湳三百年紅磚聚落走讀。\n\n第三構面【學生學習成果】（收錄 16 項官方佐證）：指導永貞國小學童探究本土昆蟲《竹節蟲黃二的生命奇蹟》榮獲 2026 全國科探競賽國小組入選；指導普門中學以農業廢棄物香蕉假莖研發環保滑板奪 2022 全國第一名（首獎）；指導大專生奪 2025 全國第一名（金獎）。指導學童環境童詩連續刊登《國語日報》、獲夢花文學獎兒童詩優選、文狀元秀才獎、2025明日說書人全國博覽會指導獎，組訓樂樂棒球隊穿 SDGs 戰袍勇奪縣長盃與理事長盃全縣雙亞軍，並盛大策辦永貞六甲多元跨域永續學習成果大展。\n\n第四構面【親師合作及社區參與】（收錄 12 項官方佐證）：動員親師生舉辦校慶多肉植物綠色公益愛心義賣捐助弱勢；引領永貞國小榮獲中華明日閱讀協會「2026明日閱讀典範學校」全國最高肯定；兼任苗栗縣國際教育中心專員研發《紅磚窗外有世界》獲優良方案佳作並策劃全縣成果展；率師生代表苗栗進駐國科會「2025臺灣科普環島列車」、拍攝世界母語日跨國倡議短片、登上 2025 臺灣教育科技展與國家圖書館臺灣閱讀節推廣適性教育，並兩度受邀國立教育廣播電臺全國直播專訪。\n\n第五構面【教育創新】（收錄 25 項官方佐證）：堅持「教學實踐、科研論證、社群擴散」三位一體：引領永貞國小獲教育部跨領域美感教育「115學年度標竿學校」及「114學年度種子學校」；入選親子天下「教育創新100」；榮獲全國科學探究競賽教師組與社會組全國第三名及雙佳作；考取高師大科環所博士班，以第一作者發表 TSSCI 第一級頂尖期刊《科學教育學刊》40頁重磅論文及 10 篇國際/全國研討會論文；取得教育部「夢的N次方」115年度實踐家講師認證巡迴授課。",
+    "notes": "本頁完整呈現 2026 台灣傑出永續教育人物獎五大評選構面的官方分類與佐證數量分布。",
+    "links": [
+      {
+        "label": "🏅 開啟永續人物獨立專刊 ↗",
+        "url": "special-sustainability.html"
+      },
+      {
+        "label": "📗 附件四：99 項佐證專冊 PDF",
+        "url": "downloads/sustainability_award/04_推薦報名_佐證資料_徐秉鴻_百項佐證專冊.pdf"
+      }
+    ]
+  },
+  {
+    "section": "永續行動現場紀實",
+    "title": "永續日常現場：SDGs 班服、多肉溫室與搶救剩食",
+    "summary": "展示 SDGs 輪環班服拔河奪冠、客家電視台採訪多肉溫室與搶救剩食共創行動。",
+    "readingText": "精選三場校園永續行動實景：全班 17 人身穿 UN SDGs 班服團結拼戰、細心照護多肉溫室並發起愛心義賣（獲客家電視台報導）、以及攜手基金會推動「搶救剩食大作戰」。",
+    "notes": "三張橫幅實景照完整呈現班級如何把永續概念化為看得見、摸得到、全班一起投入的日常生活。",
+    "links": [
+      {
+        "label": "🌍 前往永續互動策展區",
+        "url": "index.html#sustainability-showcase"
+      }
+    ]
+  },
+  {
+    "section": "永續行動現場紀實",
+    "title": "走出校園：高美濕地考察、學習地圖與科普環島列車",
+    "summary": "呈現高美濕地風電走讀、永貞六甲多元智能永續學習地圖全景與國科會科普環島列車。",
+    "readingText": "從臺中高美濕地生態與綠能考察、畢業前夕全班 17 人共創「多元智能 × SDGs 永續學習地圖」，到與學校行政共同帶領學生參與國科會 2025 科普環島列車，讓永續行動真正走出教室。",
+    "notes": "此頁呈現永續教育從班級走向戶外場域、再延伸至跨縣市公共參與的三層次擴散。",
+    "links": [
+      {
+        "label": "🗺️ 開啟永續學習地圖簡報 ↗",
+        "url": "slides-special-learning_map.html"
+      }
+    ]
+  },
+  {
+    "section": "原件檔案與延伸探索",
+    "title": "永續教育專區｜原件檔案與延伸入口",
+    "summary": "彙整【永續教育】專區核心 PDF 原件與全站互動簡報直達書籤。",
+    "readingText": "📄 1. 📘 附件四：百項佐證資料專冊 (PDF)：04. 推薦報名－佐證資料－徐秉鴻（2026台灣傑出永續教育人物獎・五大構面99項佐證…\n📄 2. 📄 附件三：永續教育成果報告 (PDF)：03. 附件三：永續教育成果報告－徐秉鴻（微調契合版・永續教育理念摘要、五大構面5,0…\n📄 3. 📄 附件一：學校推薦資料表 (PDF)：01. 附件一：推薦資料表－徐秉鴻（苗栗縣頭份市永貞國民小學 鍾瑞蓉校長推薦參選表 P…\n📄 4. 📄 附件二：候選人基本資料 (PDF)：02. 附件二：候選人基本資料表－徐秉鴻（學經歷、環境教育認證與現任職務總表 PDF）\n📄 5. 📋 活動簡章與評選規準 (PDF)：2026 台灣傑出永續教育人物獎 活動簡章與評選規準（TAISE 台灣永續能源研究基金…\n🏠 返回「四大核心專區」主站區塊：回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,179 筆成果檢索庫\n🎬 切換至 18 頁全站總覽 HTML 簡報：一次飽覽 2026 傑出永續人物專輯、科探雙冠、TSSCI 期刊與 9 大計畫",
+    "notes": "簡報尾聲可直接點選卡片開啟任一份原始 PDF 審查報告或教案簡報，亦可一鍵返回主站四大核心專區或 18 頁全站總簡報。",
+    "links": [
+      {
+        "label": "🏠 返回四大核心專區",
+        "url": "index.html#teaching-three-pillars"
+      },
+      {
+        "label": "🎬 18 頁全站總簡報 ↗",
+        "url": "slides.html"
+      },
+      {
+        "label": "🗂️ 檢索 1,179 筆成果庫",
+        "url": "index.html#portfolio-catalog"
+      }
+    ]
+  }
+]
+  </script>
+
+  <script src="js/deck.js?v=20261214"></script>
+</body>
+</html>

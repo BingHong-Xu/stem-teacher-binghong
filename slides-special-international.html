@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-deck-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>徐秉鴻老師｜旗艦專題「紅磚窗外有世界：從蘆竹湳古厝看全球文化永續」HTML 互動簡報</title>
+  <meta name="description" content="國際教育 × 在地創生 × 雙語導覽｜紅磚窗外有世界：從蘆竹湳古厝看全球文化永續 — 苗栗縣國際教育中心在地走讀與跨國雙語文化導覽課程方案。16:9 向量自適應 HTML 互動簡報。">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="downloads/site_assets/avatar.jpg" type="image/jpeg">
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage ? window.localStorage.getItem('deck-theme') : null;
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-deck-theme', saved);
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/deck.css?v=20261214">
+</head>
+<body>
+  <header class="deck-toolbar">
+    <div class="toolbar-left">
+      <a href="special-international.html" class="toolbar-back" title="返回專題專頁">
+        <span>←</span>
+        <span class="back-label">返回專題專頁</span>
+      </a>
+      <span class="toolbar-divider" aria-hidden="true"></span>
+      <span class="toolbar-kicker">🏮 7 大旗艦專題</span>
+      <span class="toolbar-title">紅磚窗外有世界：從蘆竹湳古厝看全球文化永續</span>
+    </div>
+
+    <div class="toolbar-actions" role="toolbar" aria-label="簡報控制列">
+      <button type="button" id="btnOverview" class="tool-btn" title="投影片總覽網格 (O)">🗂️ 總覽</button>
+      <button type="button" id="btnNotes" class="tool-btn" title="展開講者備註 (N)">🎤 備註</button>
+      <button type="button" id="btnReading" class="tool-btn" title="流式閱讀模式，適合手機長文細讀 (T)">📖 閱讀</button>
+      <button type="button" id="btnDeckTheme" class="tool-btn" title="切換暖白／深色劇院主題 (D)">🌙 深色</button>
+      <button type="button" id="btnFullscreen" class="tool-btn" title="全螢幕簡報模式 (F)">⛶ 全螢幕</button>
+    </div>
+  </header>
+
+  <button type="button" id="btnExitImmersive" class="exit-immersive-btn" title="離開全螢幕 (Esc)">✕ 離開全螢幕</button>
+
+  <main class="deck-main">
+    <div class="deck-stage-shell">
+      <div id="deckStageWrap" class="deck-stage-wrap" tabindex="0" aria-label="16:9 互動投影片舞台">
+        <button type="button" id="stageTapPrev" class="stage-tap-zone stage-tap-prev" aria-label="上一頁投影片"></button>
+        <button type="button" id="stageTapNext" class="stage-tap-zone stage-tap-next" aria-label="下一頁投影片"></button>
+        <div id="slideIndexBadge" class="slide-index-badge" aria-hidden="true">01</div>
+
+        <div id="deckStageScaler" class="deck-stage-scaler">
+
+          <section class="deck-slide is-active" data-section="旗艦專題總覽" data-title="紅磚窗外有世界：從蘆竹湳古厝看全球文化永續">
+            <div class="sl-cover-wide">
+              <div class="sl-cover-wide-left">
+                <div>
+                  <div class="sl-cover-kicker">🏮 7 大旗艦教學專題 · 國際教育 × 在地創生 × 雙語導覽</div>
+                  <div class="sl-cover-meta-badge">🌟 苗栗縣 114學年度【國際教育優良課程方案徵選活動】佳作</div>
+                  <h1 class="sl-cover-h1">紅磚窗外有世界：從蘆竹湳古厝看全球文化永續</h1>
+                  <div class="sl-cover-bar"></div>
+                  <p class="sl-cover-sub">苗栗縣國際教育中心在地走讀與跨國雙語文化導覽課程方案</p>
+                </div>
+                <div class="sl-cover-author">
+                  <strong>實施對象：</strong>國小高年級學生<br>
+                  <strong>實施期程：</strong>一學期專題課程（國小五年級、六年級）
+                </div>
+              </div>
+              <div class="sl-cover-wide-right">
+                <div class="sl-cover-wide-photo">
+                  <img src="downloads/feature_photos/luzhunan_tour_01.jpg" alt="紅磚窗外有世界：從蘆竹湳古厝看全球文化永續">
+                </div>
+                <div class="sl-cover-stats-strip">
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>4 大模組</strong>
+                      <span>課程實踐架構</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>3 項 SDGs</strong>
+                      <span>永續指標對應</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>5 張實景</strong>
+                      <span>現場影像紀錄</span>
+                    </div>
+                  
+                    <div class="sl-cover-stat-box">
+                      <strong>4 份原件</strong>
+                      <span>教案獎狀佐證</span>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="設計緣起與核心精神" data-title="紅磚窗外有世界：從蘆竹湳古厝看全球文化永續｜課程設計緣起與核心精神">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">DESIGN ORIGIN &amp; PEDAGOGY</div>
+                  <h2 class="sl-title">📖 專題設計緣起與核心教育精神</h2>
+                  <p class="sl-sub">苗栗縣國際教育中心在地走讀與跨國雙語文化導覽課程方案</p>
+                </div>
+                <span class="sl-tag-pill">國際教育 × 在地創生 × 雙語導覽</span>
+              </div>
+
+              <div class="sl-meta-strip-3">
+                <div class="sl-meta-box">
+                  <small>🏆 殊榮競賽與認證</small>
+                  <strong>🌟 苗栗縣 114學年度【國際教育優良課程方案徵選活動】佳作</strong>
+                </div>
+                <div class="sl-meta-box">
+                  <small>👥 課程實施對象</small>
+                  <strong>國小高年級學生</strong>
+                </div>
+                <div class="sl-meta-box">
+                  <small>⏱️ 實施節數與期程</small>
+                  <strong>一學期專題課程（國小五年級、六年級）</strong>
+                </div>
+              </div>
+
+              <div class="sl-bullet-panel" style="flex: 1; justify-content: space-between;">
+                <div class="sl-quote-callout" style="font-size: 18px; line-height: 1.72;">
+                  徐秉鴻老師身為苗栗縣國際教育中心專業工作人員，結合頭份在地擁有 300 年歷史的『蘆竹湳古厝』紅磚聚落文化，研發『紅磚窗外有世界』課程方案。引導孩子從家鄉的紅磚三合院出發，透過雙語導覽實踐，與東南亞傳統聚落及全球文化資產對話！
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                  <span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 國際教育中心</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 蘆竹湳古厝</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 紅磚聚落</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 雙語導覽</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># 在地走讀</span><span class="sl-tag-pill" style="font-size: 13px; padding: 6px 14px;"># SDG11永續城鄉</span>
+                </div>
+              </div>
+
+              <div class="sl-footer">
+                <span>對應專頁：special-international.html</span>
+                <span>苗栗縣永貞國小校本實踐 · 高師大科環所博士班研究</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="核心素養與 SDGs 對應" data-title="紅磚窗外有世界：從蘆竹湳古厝看全球文化永續｜聯合國永續發展目標 (UN SDGs) 對應">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">UN SDGs ALIGNMENT · 永續指標對應</div>
+                  <h2 class="sl-title">🌍 核心素養與聯合國永續發展目標 (SDGs) 對應</h2>
+                  <p class="sl-sub">將 108 課綱核心素養與全球永續議題緊密扣合，培育具備行動力的世界公民</p>
+                </div>
+                <span class="sl-tag-pill">🎯 全球公民 1 · 全球公民 2 · 全球公民 3</span>
+              </div>
+
+              <div class="sl-grid-3">
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c1" style="width: auto; padding: 0 14px;">全球公民 1</span>
+                    <h3>彰顯在地文化價值</h3>
+                    <p>踏查蘆竹湳紅磚三合院建築工藝，理解客家常民智慧與在地文史脈絡。</p>
+                    <div class="sl-card-metric">🌱 對應實踐：國際教育 × 在地創生 × 雙語導覽</div>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c2" style="width: auto; padding: 0 14px;">全球公民 2</span>
+                    <h3>雙語導覽實踐溝通</h3>
+                    <p>學生化身在地小小文化導覽員，以中英文介紹古厝磚雕、風水古井與剪黏藝術。</p>
+                    <div class="sl-card-metric">🌱 對應實踐：國際教育 × 在地創生 × 雙語導覽</div>
+                  </div>
+                
+                  <div class="sl-num-card">
+                    <span class="sl-num-badge c3" style="width: auto; padding: 0 14px;">全球公民 3</span>
+                    <h3>連結全球永續城鄉</h3>
+                    <p>對應聯合國 SDG 11 永續城鄉，探討全球氣候變遷下傳統建築的調適智慧。</p>
+                    <div class="sl-card-metric">🌱 對應實踐：國際教育 × 在地創生 × 雙語導覽</div>
+                  </div>
+                
+              </div>
+
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜7 大旗艦教學專題專屬簡報</span>
+                <span>實踐 UN SDGs 聯合國永續發展目標</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="核心模組與教學架構" data-title="紅磚窗外有世界：從蘆竹湳古厝看全球文化永續｜4 大核心模組與教學實踐架構">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow purple">CURRICULUM MODULES · 教學實踐架構</div>
+                  <h2 class="sl-title">🧩 核心模組與系統化教學活動規劃（共 4 模組）</h2>
+                  <p class="sl-sub">循序漸進搭建學習鷹架，串聯探索觀察、探究實作、美感轉譯與成果發表</p>
+                </div>
+                <span class="sl-tag-pill">4 階段完整架構</span>
+              </div>
+
+              
+                <div class="sl-grid-2x2">
+                  
+                    <div class="sl-rich-card">
+                      <span class="kicker">MODULE 01 · 蘆竹湳實地田野走讀與文史探尋</span>
+                      <h3>單元一：尋訪紅磚裡的歲月記憶</h3>
+                      <p>實地踏訪頭份蘆竹湳聚落，穿梭在紅磚巷弄中觀察燕尾脊、馬背牆與斗砌磚工法，採訪在地耆老，繪製古聚落地圖，感受家鄉深厚文化底蘊。</p>
+                    </div>
+                  
+                    <div class="sl-rich-card c2">
+                      <span class="kicker">MODULE 02 · 非物質文化遺產之美動手做</span>
+                      <h3>單元二：傳統常民工藝與手作剪黏體驗</h3>
+                      <p>走訪傳統柴燒窯與古厝工坊，親身體驗紅磚拓印與陶瓷剪黏技藝，探索傳統建材如何達到冬暖夏涼的被動式節能效果。</p>
+                    </div>
+                  
+                    <div class="sl-rich-card c3">
+                      <span class="kicker">MODULE 03 · 中英雙語導覽腳本編撰與演練</span>
+                      <h3>單元三：小小在地文化大使——雙語導覽實踐</h3>
+                      <p>編寫三合院空間格局與文史典故之雙語介紹詞，學生在古厝前進行實地導覽演練，落實溝通表達與文化自信心建立。</p>
+                    </div>
+                  
+                    <div class="sl-rich-card c4">
+                      <span class="kicker">MODULE 04 · 多元文化對比與永續城鄉倡議</span>
+                      <h3>單元四：跨越國界——東南亞傳統建築與全球對話</h3>
+                      <p>比較台灣閩客三合院與東南亞高腳屋、紅磚遺跡的異同，探討全球氣候變遷下文化遺產的保育難題，培養具在地情懷的國際公民。</p>
+                    </div>
+                  
+                </div>
+              
+
+              <div class="sl-footer">
+                <span>對應專頁：special-international.html</span>
+                <span>每項模組皆有實景照片與教案原件佐證</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="蘆竹湳實地走讀" data-title="頭份蘆竹湳紅磚三合院踏查、風水古井與紅磚陶藝手作">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">LUZHUNAN HERITAGE WALK · FIELDWORK</div>
+                  <h2 class="sl-title">🏮 走進頭份三百年紅磚聚落：建築工藝 × 水資源 × 手作</h2>
+                  <p class="sl-sub">帶領孩子親身踏查蘆竹湳三合院冬暖夏涼的永續智慧，從家鄉土地長出文化自信</p>
+                </div>
+                <span class="sl-tag-pill">🧱 越在地，越國際</span>
+              </div>
+              <div class="sl-gallery-3">
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/luzhunan_tour_01.jpg" alt="🧱 蘆竹湳古厝實地走讀：紅磚三合院建築工藝踏查" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🧱 蘆竹湳古厝實地走讀：紅磚三合院建築工藝踏查</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/luzhunan_tour_03.jpg" alt="💧 走讀聚落風水古井與常民永續水資源智慧" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">💧 走讀聚落風水古井與常民永續水資源智慧</figcaption>
+    </figure>
+  
+                
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/luzhunan_tour_04.jpg" alt="🏺 學生動手體驗傳統紅磚陶藝與剪黏工藝技法" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🏺 學生動手體驗傳統紅磚陶藝與剪黏工藝技法</figcaption>
+    </figure>
+  
+              </div>
+              <div class="sl-footer">
+                <span>對應專頁：special-international.html &amp; literary.html</span>
+                <span>實踐 UN SDG 11 永續城鄉與文化遺產保存</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="雙語導覽與國際接軌" data-title="古厝大埕雙語導覽演練、全體師生合影與國際教育優良方案">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow">BILINGUAL GUIDING &amp; GLOBAL CONNECTION</div>
+                  <h2 class="sl-title">🌐 古厝雙語導覽 × 苗栗縣國際教育中心優良方案</h2>
+                </div>
+                <span class="sl-tag-pill">🏅 114 國際教育優良方案佳作</span>
+              </div>
+              <div class="sl-combo-poster">
+                <div class="sl-combo-left">
+                  <div class="sl-bullet-panel compact">
+                    <ul class="sl-list">
+                      <li><strong>紅磚窗外有世界：</strong>研發《紅磚窗外有世界》在地文資雙語課程，榮獲苗栗縣 114 學年度國際教育優良課程方案佳作。</li>
+                      <li><strong>中英文雙語小尖兵：</strong>引導學生在古厝大埕實地演練雙語導覽，學會用國際語言向世界介紹自己的家鄉。</li>
+                      <li><strong>苗栗縣國際教育中心專員：</strong>2025 迄今兼任苗栗縣國際教育中心專業工作人員，推動跨國共學與《一聲你好，連結世界》倡議。</li>
+                    </ul>
+                  </div>
+                  <div class="sl-landscape-single">
+                    
+    <figure class="sl-photo-frame">
+      <img src="downloads/feature_photos/luzhunan_tour_05.jpg" alt="🧱 走讀導覽實景：頭份蘆竹湳紅磚牆建築工藝與歷史故事" style="object-position: center 35%;">
+      <figcaption class="sl-photo-cap">🧱 走讀導覽實景：頭份蘆竹湳紅磚牆建築工藝與歷史故事</figcaption>
+    </figure>
+  
+                  </div>
+                </div>
+                <div class="sl-combo-right">
+                  
+    <figure class="sl-photo-frame">
+      <img class="contain" src="downloads/feature_photos/luzhunan_tour_02.jpg" alt="🌿 紅磚窗外探索：學生近距離觀察聚落生態與古厝細節">
+      <figcaption class="sl-photo-cap">🌿 紅磚窗外探索：學生近距離觀察聚落生態與古厝細節</figcaption>
+    </figure>
+  
+                </div>
+              </div>
+              <div class="sl-footer">
+                <span>苗栗縣國際教育中心專業工作人員（2025 迄今）</span>
+                <span>讓頭份三百年紅磚古厝的故事走向國際</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="deck-slide" data-section="原件檔案與延伸探索" data-title="紅磚窗外有世界：從蘆竹湳古厝看全球文化永續｜原件下載與延伸探索入口">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">SPOTLIGHT RESOURCES &amp; NEXT STEPS</div>
+                  <h2 class="sl-title">🏮 本專題原件典藏與延伸探索書籤</h2>
+                  <p class="sl-sub">點選任一張卡片即可開啟教案簡報原件、檢視完整獨立專頁或切換至全站總簡報</p>
+                </div>
+                <span class="sl-tag-pill">🌱 感謝聆聽與指教</span>
+              </div>
+              <div class="sl-bookmarks-grid">
+                
+                  <a href="downloads/attachments/3967445401_苗栗縣國際教育優良課程方案教案全文_紅磚牆外的世界窗.pdf" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 1. 苗栗縣國際教育優良課程方案教案全文（紅磚牆外的世界窗：跨文化製版×…</h4>
+                      <p>苗栗縣國際教育優良課程方案教案全文（紅磚牆外的世界窗：跨文化製版×詩畫共創×數位布展）</p>
+                    </div>
+                    <span class="sl-bookmark-go">開啟 PDF ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/3967445400_苗栗縣114學年度【國際教育優良課程方案徵選活動】佳作.png" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 2. 苗栗縣 114 學年度【國際教育優良課程方案徵選活動】佳作 獲獎獎狀</h4>
+                      <p>苗栗縣 114 學年度【國際教育優良課程方案徵選活動】佳作 獲獎獎狀</p>
+                    </div>
+                    <span class="sl-bookmark-go">檢視原件 ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/3677016492_苗栗縣國際教育中心－專業工作人員.png" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 3. 苗栗縣國際教育中心－專業工作人員聘任在職證明公函</h4>
+                      <p>苗栗縣國際教育中心－專業工作人員聘任在職證明公函</p>
+                    </div>
+                    <span class="sl-bookmark-go">檢視原件 ↗</span>
+                  </a>
+                
+                  <a href="downloads/attachments/3904787862_《一聲你好，連結世界》【苗栗縣國際教育中心20260221】.jpg" target="_blank" rel="noopener noreferrer" class="sl-bookmark-card">
+                    <div>
+                      <h4>📄 4. 《一聲你好，連結世界》苗栗縣國際教育中心專業成果紀實</h4>
+                      <p>《一聲你好，連結世界》苗栗縣國際教育中心專業成果紀實</p>
+                    </div>
+                    <span class="sl-bookmark-go">檢視原件 ↗</span>
+                  </a>
+                
+                  <a href="special-international.html"  class="sl-bookmark-card">
+                    <div>
+                      <h4>🏮 開啟本專題獨立完整專頁</h4>
+                      <p>閱讀「紅磚窗外有世界：從蘆竹湳古厝看全球文化永續」完整圖文、全數相簿與佐證原件</p>
+                    </div>
+                    <span class="sl-bookmark-go">獨立專頁 ↗</span>
+                  </a>
+                
+                  <a href="index.html#teaching-spotlights"  class="sl-bookmark-card">
+                    <div>
+                      <h4>🌟 返回主站「7 大旗艦教學專題」總覽</h4>
+                      <p>切換探索其他 6 個旗艦教學專題與對應互動簡報</p>
+                    </div>
+                    <span class="sl-bookmark-go">專題總覽 ↗</span>
+                  </a>
+                
+                  <a href="slides.html"  class="sl-bookmark-card">
+                    <div>
+                      <h4>🎬 前往 18 頁全站總覽 HTML 簡報</h4>
+                      <p>一次瀏覽徐秉鴻老師 2026 傑出永續人物與全站教學研究成果精華</p>
+                    </div>
+                    <span class="sl-bookmark-go">全站簡報 ↗</span>
+                  </a>
+                
+              </div>
+              <div class="sl-footer">
+                <span>徐秉鴻老師｜7 大旗艦教學專題專屬簡報 · 國際教育 × 在地創生 × 雙語導覽</span>
+                <span>按 O 總覽全簡報 · 按 T 手機閱讀模式 · Ctrl+P 輸出 16:9 PDF</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-controls" aria-label="頁碼與進度導覽">
+      <button type="button" id="deckPrevBtn" class="nav-circle-btn" title="上一頁 (← / PageUp)" aria-label="上一頁">←</button>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span id="progressSection" class="progress-section">旗艦專題總覽</span>
+          <span id="progressCount" class="progress-count">1 / 7</span>
+        </div>
+        <div id="progressTrack" class="progress-track" title="點擊進度條快速跳頁" role="progressbar" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+      <button type="button" id="deckNextBtn" class="nav-circle-btn" title="下一頁 (→ / Space)" aria-label="下一頁">→</button>
+    </div>
+
+    <div id="deckLinkStrip" class="link-strip" aria-label="本頁相關典藏原件連結"></div>
+
+    <div class="deck-hint">
+      <span><kbd>←</kbd><kbd>→</kbd> 換頁</span>
+      <span><kbd>O</kbd> 總覽</span>
+      <span><kbd>N</kbd> 講者備註</span>
+      <span><kbd>T</kbd> 閱讀模式</span>
+      <span><kbd>D</kbd> 深／淺主題</span>
+      <span><kbd>F</kbd> 全螢幕</span>
+      <span><kbd>Ctrl+P</kbd> 匯出 PDF</span>
+    </div>
+    <p class="mobile-deck-tip">👆 左右滑動換頁 · 點上方「📖 閱讀」可大字細讀全 7 頁</p>
+  </main>
+
+  <div class="site-credit">
+    <a href="slides.html">🎬 18 頁全站總簡報</a> · <a href="index.html">徐秉鴻老師 數位典藏網</a>
+  </div>
+
+  <div id="overviewOverlay" class="deck-overlay" role="dialog" aria-modal="true" aria-label="全部 7 頁投影片總覽">
+    <div class="overlay-head">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--emerald); letter-spacing: 0.08em;">SLIDE OVERVIEW · 7 SLIDES</div>
+        <h2 style="font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-top: 0.15rem;">🗂️ 投影片總覽（點擊任一頁快速跳轉）</h2>
+      </div>
+      <button type="button" id="overviewCloseBtn" class="overlay-close-btn" aria-label="關閉總覽">&times;</button>
+    </div>
+    <div id="overviewGrid" class="overview-grid"></div>
+  </div>
+
+  <aside id="notesPanel" class="notes-panel" aria-label="講者備註">
+    <div class="notes-head">
+      <span id="notesSlideNum" class="notes-badge">SLIDE 01 / 07</span>
+      <button type="button" id="notesCloseBtn" class="overlay-close-btn" style="width: 32px; height: 32px; font-size: 1rem;" aria-label="關閉備註">&times;</button>
+    </div>
+    <div id="notesTitle" class="notes-title">紅磚窗外有世界：從蘆竹湳古厝看全球文化永續</div>
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <div id="readingOverlay" class="deck-overlay" role="dialog" aria-modal="true" aria-label="流式閱讀模式">
+    <div class="overlay-head">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--accent); letter-spacing: 0.08em;">REFLOWED READING MODE · 手機與長文細讀模式</div>
+        <h2 style="font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-top: 0.15rem;">📖 紅磚窗外有世界：從蘆竹湳古厝看全球文化永續｜全 7 頁逐頁導讀</h2>
+      </div>
+      <button type="button" id="readingCloseBtn" class="overlay-close-btn" aria-label="關閉閱讀模式">&times;</button>
+    </div>
+    <div id="readingContainer" class="reading-container"></div>
+  </div>
+
+  <script id="deck-data" type="application/json">
+[
+  {
+    "section": "旗艦專題總覽",
+    "title": "紅磚窗外有世界：從蘆竹湳古厝看全球文化永續",
+    "summary": "國際教育 × 在地創生 × 雙語導覽｜苗栗縣國際教育中心在地走讀與跨國雙語文化導覽課程方案",
+    "readingText": "紅磚窗外有世界：從蘆竹湳古厝看全球文化永續\n苗栗縣國際教育中心在地走讀與跨國雙語文化導覽課程方案\n\n殊榮肯定：🌟 苗栗縣 114學年度【國際教育優良課程方案徵選活動】佳作\n實施對象：國小高年級學生\n實施期程：一學期專題課程（國小五年級、六年級）\n\n核心理念：徐秉鴻老師身為苗栗縣國際教育中心專業工作人員，結合頭份在地擁有 300 年歷史的『蘆竹湳古厝』紅磚聚落文化，研發『紅磚窗外有世界』課程方案。引導孩子從家鄉的紅磚三合院出發，透過雙語導覽實踐，與東南亞傳統聚落及全球文化資產對話！",
+    "notes": "本份專屬簡報深入呈現 7 大旗艦教學專題之一【紅磚窗外有世界：從蘆竹湳古厝看全球文化永續】，完整收納設計緣起、SDGs 對應、核心教學模組、實景畫廊與佐證原件。",
+    "links": [
+      {
+        "label": "📄 返回本專題獨立專頁",
+        "url": "special-international.html"
+      },
+      {
+        "label": "🌟 返回 7 大旗艦專題總覽",
+        "url": "index.html#teaching-spotlights"
+      },
+      {
+        "label": "🎬 18 頁全站總簡報 ↗",
+        "url": "slides.html"
+      }
+    ]
+  },
+  {
+    "section": "設計緣起與核心精神",
+    "title": "專題設計緣起與核心教育精神",
+    "summary": "徐秉鴻老師身為苗栗縣國際教育中心專業工作人員，結合頭份在地擁有 300 年歷史的『蘆竹湳古厝』紅磚聚落文化，研發『紅磚窗外有世界』課程方案。引導孩子從家鄉的紅磚三合院出…",
+    "readingText": "【設計緣起與理念】\n徐秉鴻老師身為苗栗縣國際教育中心專業工作人員，結合頭份在地擁有 300 年歷史的『蘆竹湳古厝』紅磚聚落文化，研發『紅磚窗外有世界』課程方案。引導孩子從家鄉的紅磚三合院出發，透過雙語導覽實踐，與東南亞傳統聚落及全球文化資產對話！\n\n關鍵標籤：#國際教育中心 #蘆竹湳古厝 #紅磚聚落 #雙語導覽 #在地走讀 #SDG11永續城鄉 #優良方案佳作",
+    "notes": "此頁交代本專題的獲獎背景、實施對象與期程，並點出最核心的課程設計問題意識與理念。",
+    "links": [
+      {
+        "label": "📄 開啟本專題完整全頁 ↗",
+        "url": "special-international.html"
+      }
+    ]
+  },
+  {
+    "section": "核心素養與 SDGs 對應",
+    "title": "核心素養與聯合國永續發展目標 (SDGs) 對應",
+    "summary": "全球公民 1 彰顯在地文化價值、全球公民 2 雙語導覽實踐溝通、全球公民 3 連結全球永續城鄉",
+    "readingText": "全球公民 1｜彰顯在地文化價值\n踏查蘆竹湳紅磚三合院建築工藝，理解客家常民智慧與在地文史脈絡。\n\n全球公民 2｜雙語導覽實踐溝通\n學生化身在地小小文化導覽員，以中英文介紹古厝磚雕、風水古井與剪黏藝術。\n\n全球公民 3｜連結全球永續城鄉\n對應聯合國 SDG 11 永續城鄉，探討全球氣候變遷下傳統建築的調適智慧。",
+    "notes": "本專題聚焦這三項 UN SDGs 核心指標，讓學童從身邊真實情境出發，回應全球永續挑戰。",
+    "links": [
+      {
+        "label": "🎯 主站 SDGs 17 指標篩選矩陣",
+        "url": "index.html#sustainability-showcase"
+      }
+    ]
+  },
+  {
+    "section": "核心模組與教學架構",
+    "title": "核心模組與系統化教學活動規劃（共 4 模組）",
+    "summary": "單元一：尋訪紅磚裡的歲月記憶 → 單元二：傳統常民工藝與手作剪黏體驗 → 單元三：小小在地文化大使——雙語導覽實踐 → 單元四：跨越國界——東南亞傳統建築與全球對話",
+    "readingText": "1. 單元一：尋訪紅磚裡的歲月記憶（蘆竹湳實地田野走讀與文史探尋）\n實地踏訪頭份蘆竹湳聚落，穿梭在紅磚巷弄中觀察燕尾脊、馬背牆與斗砌磚工法，採訪在地耆老，繪製古聚落地圖，感受家鄉深厚文化底蘊。\n\n2. 單元二：傳統常民工藝與手作剪黏體驗（非物質文化遺產之美動手做）\n走訪傳統柴燒窯與古厝工坊，親身體驗紅磚拓印與陶瓷剪黏技藝，探索傳統建材如何達到冬暖夏涼的被動式節能效果。\n\n3. 單元三：小小在地文化大使——雙語導覽實踐（中英雙語導覽腳本編撰與演練）\n編寫三合院空間格局與文史典故之雙語介紹詞，學生在古厝前進行實地導覽演練，落實溝通表達與文化自信心建立。\n\n4. 單元四：跨越國界——東南亞傳統建築與全球對話（多元文化對比與永續城鄉倡議）\n比較台灣閩客三合院與東南亞高腳屋、紅磚遺跡的異同，探討全球氣候變遷下文化遺產的保育難題，培養具在地情懷的國際公民。",
+    "notes": "此頁完整勾勒本專題的 4 大核心教學模組，清楚呈現從理念導入到實作發表的課程節奏。",
+    "links": [
+      {
+        "label": "📄 檢視完整專頁說明",
+        "url": "special-international.html"
+      }
+    ]
+  },
+  {
+    "section": "蘆竹湳實地走讀",
+    "title": "走進頭份三百年紅磚聚落：建築工藝 × 水資源 × 手作",
+    "summary": "展示蘆竹湳紅磚建築踏查、風水古井水資源智慧與紅磚陶藝剪黏手作三幅橫幅實景。",
+    "readingText": "帶領學生實地走進頭份蘆竹湳古厝，認識紅磚三合院通風採光、古井常民水資源智慧，並親手體驗傳統陶藝與剪黏手作。",
+    "notes": "三張橫幅實景照完整呈現孩子專注聽導覽與動手實作的沉浸式在地學習。",
+    "links": [
+      {
+        "label": "🌿 切換自然走讀與書香人文版 ↗",
+        "url": "literary.html"
+      }
+    ]
+  },
+  {
+    "section": "雙語導覽與國際接軌",
+    "title": "古厝雙語導覽 × 苗栗縣國際教育中心優良方案",
+    "summary": "結合全體師生大合影與直式古厝大埕雙語導覽演練照，呈現《紅磚窗外有世界》成果。",
+    "readingText": "本頁呈現學生於蘆竹湳大埕進行中英文雙語導覽演練、全體師生走讀合影，以及榮獲苗栗縣 114 學年度國際教育優良課程方案佳作之殊榮。",
+    "notes": "直式雙語導覽照配置於右側全高框、橫幅全班大合影置於左下方，兩張照片皆以原比例完美呈現。",
+    "links": [
+      {
+        "label": "🏅 114 國際教育方案佳作獎狀",
+        "url": "downloads/attachments/3967445400_苗栗縣114學年度【國際教育優良課程方案徵選活動】佳作.png"
+      },
+      {
+        "label": "🏮 開啟獨立專頁 ↗",
+        "url": "special-international.html"
+      }
+    ]
+  },
+  {
+    "section": "原件檔案與延伸探索",
+    "title": "本專題原件典藏與延伸探索書籤",
+    "summary": "彙整本專題全部代表性教案、獎狀原件與獨立專頁直達連結。",
+    "readingText": "📄 1. 苗栗縣國際教育優良課程方案教案全文（紅磚牆外的世界窗：跨文化製版×…：苗栗縣國際教育優良課程方案教案全文（紅磚牆外的世界窗：跨文化製版×詩畫共創×數位布展）\n📄 2. 苗栗縣 114 學年度【國際教育優良課程方案徵選活動】佳作 獲獎獎狀：苗栗縣 114 學年度【國際教育優良課程方案徵選活動】佳作 獲獎獎狀\n📄 3. 苗栗縣國際教育中心－專業工作人員聘任在職證明公函：苗栗縣國際教育中心－專業工作人員聘任在職證明公函\n📄 4. 《一聲你好，連結世界》苗栗縣國際教育中心專業成果紀實：《一聲你好，連結世界》苗栗縣國際教育中心專業成果紀實\n🏮 開啟本專題獨立完整專頁：閱讀「紅磚窗外有世界：從蘆竹湳古厝看全球文化永續」完整圖文、全數相簿與佐證原件\n🌟 返回主站「7 大旗艦教學專題」總覽：切換探索其他 6 個旗艦教學專題與對應互動簡報\n🎬 前往 18 頁全站總覽 HTML 簡報：一次瀏覽徐秉鴻老師 2026 傑出永續人物與全站教學研究成果精華",
+    "notes": "感謝聆聽！點擊書籤即可檢視每一份 PDF 原始檔案、進入獨立深度專頁或切換瀏覽其他旗艦專題簡報。",
+    "links": [
+      {
+        "label": "🏮 開啟本專題獨立專頁",
+        "url": "special-international.html"
+      },
+      {
+        "label": "🌟 返回 7 大旗艦專題",
+        "url": "index.html#teaching-spotlights"
+      },
+      {
+        "label": "🎬 18 頁全站總簡報 ↗",
+        "url": "slides.html"
+      }
+    ]
+  }
+]
+  </script>
+
+  <script src="js/deck.js?v=20261214"></script>
+</body>
+</html>

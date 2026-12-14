@@ -28,7 +28,7 @@
   1. [`index.html`](index.html)：🔬 **永續教育 × STREAM 旗艦版**（內含首頁 `「簡報欄位」` 章節直達導覽）
   2. [`academic.html`](academic.html)：🏛️ **學院卓越智庫版**
   3. [`literary.html`](literary.html)：🌿 **自然走讀與書香人文版**
-  4. [`slides.html`](slides.html)：🎬 **18 頁 16:9 向量自適應 HTML 互動簡報**（支援總覽 `O`、講者備註 `N`、閱讀模式 `T`、深淺主題 `D`、全螢幕 `F`、觸控滑動與 `Ctrl+P` 列印 16:9 PDF）
+  4. [`slides.html`](slides.html)：🎬 **18 頁全站總覽 HTML 互動簡報**（另附 **4 份四大核心專區獨立簡報** `slides-pillar-*.html` 與 **7 份旗艦專題獨立簡報** `slides-special-*.html`，共 12 份互動簡報，支援總覽 `O`、講者備註 `N`、閱讀模式 `T`、深淺主題 `D`、全螢幕 `F`、觸控滑動與 `Ctrl+P` 列印 16:9 PDF）
 
 ---
 
