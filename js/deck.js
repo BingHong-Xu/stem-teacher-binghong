@@ -159,7 +159,7 @@
         <article class="reading-slide-card" data-reading-idx="${idx}">
           <div class="reading-meta">
             <span>SLIDE ${num} / ${String(total).padStart(2, '0')} · ${escapeHtml(sec)}</span>
-            <button type="button" class="tool-btn" style="min-height: 32px; padding: 0.2rem 0.65rem; font-size: 0.76rem;" data-reading-jump="${idx}">切至此頁投影片 ↗</button>
+            <button type="button" class="tool-btn" style="min-height: 38px; padding: 0.32rem 0.78rem; font-size: 0.78rem;" data-reading-jump="${idx}">切至此頁投影片 ↗</button>
           </div>
           <h2 class="reading-h2">${escapeHtml(title)}</h2>
           <div class="reading-text">${escapeHtml(text)}</div>
@@ -271,9 +271,13 @@
     if (open) setReading(false);
     overviewOverlay?.classList.toggle('is-open', open);
     btnOverview?.classList.toggle('is-active', open);
-    if (open) {
-      const activeCard = overviewGrid?.querySelector('.overview-card.is-current');
-      activeCard?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    if (open && overviewOverlay) {
+      if (currentIndex === 0) {
+        overviewOverlay.scrollTop = 0;
+      } else {
+        const activeCard = overviewGrid?.querySelector('.overview-card.is-current');
+        activeCard?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      }
     }
   }
 
@@ -288,9 +292,13 @@
     if (open) setOverview(false);
     readingOverlay?.classList.toggle('is-open', open);
     btnReading?.classList.toggle('is-active', open);
-    if (open) {
-      const curCard = readingContainer?.querySelector('.reading-slide-card.is-current');
-      curCard?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    if (open && readingOverlay) {
+      if (currentIndex === 0) {
+        readingOverlay.scrollTop = 0;
+      } else {
+        const curCard = readingContainer?.querySelector('.reading-slide-card.is-current');
+        curCard?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      }
     }
   }
 

@@ -6,7 +6,7 @@ const pillars = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/three_teaching_
 const features = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/special_features.json'), 'utf8'));
 const sustainability = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sustainability_award.json'), 'utf8'));
 
-const DECK_VERSION = '20261214';
+const DECK_VERSION = '20261214b';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -218,7 +218,7 @@ ${slidesHtml}
   <aside id="notesPanel" class="notes-panel" aria-label="講者備註">
     <div class="notes-head">
       <span id="notesSlideNum" class="notes-badge">SLIDE 01 / ${String(total).padStart(2, '0')}</span>
-      <button type="button" id="notesCloseBtn" class="overlay-close-btn" style="width: 32px; height: 32px; font-size: 1rem;" aria-label="關閉備註">&times;</button>
+      <button type="button" id="notesCloseBtn" class="overlay-close-btn notes-close-btn" aria-label="關閉備註">&times;</button>
     </div>
     <div id="notesTitle" class="notes-title">${escapeHtml(deckMeta[0]?.title || pageTitle)}</div>
     <div id="notesBody" class="notes-body"></div>

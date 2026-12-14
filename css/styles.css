@@ -7460,7 +7460,8 @@ html, body {
   max-width: 100%;
 }
 
-.header-back-btn .btn-back-text-short {
+.header-back-btn .btn-back-text-short,
+.header-slides-btn .btn-back-text-short {
   display: none;
 }
 
@@ -7517,10 +7518,12 @@ html, body {
 }
 
 @media (max-width: 480px) {
-  .header-back-btn .btn-back-text-full {
+  .header-back-btn .btn-back-text-full,
+  .header-slides-btn .btn-back-text-full {
     display: none;
   }
-  .header-back-btn .btn-back-text-short {
+  .header-back-btn .btn-back-text-short,
+  .header-slides-btn .btn-back-text-short {
     display: inline;
   }
 }
@@ -8056,30 +8059,48 @@ body.modal-open .quick-jump-dock {
   min-height: 38px !important;
 }
 
-/* Restore inline desktop navigation on iPad Landscape (961px - 1024px) */
-@media (min-width: 961px) and (max-width: 1024px) {
+/* Balanced progressive header on Tablet Landscape (961px - 1180px): zero brand truncation */
+@media (max-width: 1240px) {
+  .brand-sust-pill {
+    display: none !important;
+  }
+}
+
+@media (min-width: 961px) and (max-width: 1180px) {
   .site-header .hide-on-mobile {
+    display: none !important;
+  }
+  .site-header .hide-on-mobile.btn-slides-nav,
+  .site-header .hide-on-mobile.btn-sust-nav {
     display: inline-flex !important;
   }
   .site-header .show-on-mobile {
-    display: none !important;
+    display: inline-flex !important;
   }
   .site-header #printBtn {
     display: none !important;
   }
+  .site-header .style-switcher-count {
+    display: none !important;
+  }
   .site-header .header-container {
-    padding: 0.55rem 0.85rem;
-    gap: 0.4rem;
+    padding: 0.55rem 1rem;
+    gap: 0.75rem;
+  }
+  .site-header .brand-wrapper {
+    min-width: 220px;
+    flex: 1 1 auto;
   }
   .site-header .header-actions {
-    gap: 0.3rem;
+    gap: 0.4rem;
+    flex-shrink: 0;
   }
   .site-header .header-actions .btn-outline,
   .site-header .header-actions .btn-sust-nav,
   .site-header .header-actions .style-switcher-btn {
-    padding: 0.38rem 0.58rem;
-    font-size: 0.76rem;
-    gap: 0.25rem;
+    padding: 0.42rem 0.72rem;
+    font-size: 0.82rem;
+    gap: 0.3rem;
   }
 }
 
@@ -8095,15 +8116,36 @@ body.modal-open .quick-jump-dock {
   .has-short-brand .brand-short-mobile {
     display: inline;
   }
-  .header-back-btn {
-    padding: 0.32rem 0.52rem !important;
-    font-size: 0.75rem !important;
+  .header-back-btn,
+  .header-slides-btn {
+    padding: 0.32rem 0.48rem !important;
+    font-size: 0.74rem !important;
+    min-height: 38px !important;
+    white-space: nowrap;
   }
   .style-switcher-btn svg:first-child {
     display: none;
   }
   .style-switcher-btn {
-    padding: 0.34rem 0.48rem !important;
+    padding: 0.34rem 0.44rem !important;
+    font-size: 0.75rem !important;
+  }
+  .site-header:has(.header-slides-btn) .header-container {
+    padding: 0.5rem 0.6rem;
+    gap: 0.35rem;
+  }
+  .site-header:has(.header-slides-btn) .brand-avatar {
+    width: 32px;
+    height: 32px;
+  }
+  .site-header:has(.header-slides-btn) .brand-name {
+    font-size: 0.86rem;
+  }
+  .site-header:has(.header-slides-btn) .brand-role {
+    display: none;
+  }
+  .site-header:has(.header-slides-btn) .header-actions {
+    gap: 0.25rem;
   }
 }
 
@@ -8575,19 +8617,32 @@ button.quick-jump-btn.is-active:focus {
    全方位 RWD 結構精修（針對燈箱工具列、內距空間、孤兒卡片與觸控目標）
    ========================================================================== */
 
-/* [M6] CJSE Gallery Badge: Clean Pill Inside Caption (Never Covers Journal Masthead) */
+/* [M6] CJSE Gallery Badge: Clean High-Contrast Pill Inside Caption (Never Covers Journal Masthead) */
 .cjse-page-caption {
   display: flex;
   flex-direction: column;
-  gap: 0.18rem;
+  gap: 0.2rem;
 }
 
 .cjse-page-caption .cjse-page-tag {
   position: static !important;
+  display: inline-flex !important;
+  align-items: center;
+  width: fit-content;
   align-self: flex-start;
-  margin-bottom: 0.15rem;
-  font-size: 0.68rem;
-  padding: 0.14rem 0.52rem;
+  background: #047857 !important;
+  color: #ffffff !important;
+  margin-top: 0 !important;
+  margin-bottom: 0.16rem;
+  font-size: 0.7rem;
+  font-weight: 800 !important;
+  padding: 0.16rem 0.56rem;
+  line-height: 1.25;
+}
+
+[data-theme="dark"] .cjse-page-caption .cjse-page-tag {
+  background: #059669 !important;
+  color: #ffffff !important;
 }
 
 .cjse-page-caption strong {
@@ -8715,24 +8770,26 @@ button.quick-jump-btn.is-active:focus {
   }
 }
 
-/* [H4] Secondary Subnav Pills: Clean Multi-Row Wrap on Tablet (>=641px), Fade Scroll on Phones (<=640px) */
-@media (min-width: 641px) {
-  .special-nav-pills {
-    flex-wrap: wrap !important;
-    overflow-x: visible !important;
-    padding-right: 0 !important;
-    -webkit-mask-image: none !important;
-    mask-image: none !important;
-  }
+/* [H4] Secondary Subnav Pills: Clean Multi-Row Wrap Across Desktop, Tablet & Mobile (Zero Clipping) */
+.special-nav-pills {
+  flex-wrap: wrap !important;
+  overflow-x: visible !important;
+  padding-right: 0 !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  gap: 0.45rem !important;
 }
 
 @media (max-width: 640px) {
   .special-nav-pills {
-    flex-wrap: nowrap !important;
-    overflow-x: auto !important;
-    padding-right: 2.25rem !important;
-    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%) !important;
-    mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%) !important;
+    gap: 0.4rem !important;
+  }
+  .special-nav-pills a {
+    min-height: 38px !important;
+    padding: 0.34rem 0.68rem !important;
+    font-size: 0.78rem !important;
+    display: inline-flex !important;
+    align-items: center;
   }
 }
 
@@ -8922,10 +8979,34 @@ button.quick-jump-btn.is-active:focus {
   }
 }
 
-/* [M8] Bottom Quick-Jump Dock Safe Clearance Over Footer & 360px Margins */
+/* [M8] Bottom Quick-Jump Dock Safe Clearance Over Footer & Universal >=40px Secondary Targets */
+.view-btn,
+.modal-footer button,
+.modal-footer a,
+.pillar-modal-dialog .modal-footer button,
+.pillar-modal-dialog .modal-footer a {
+  min-height: 40px !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-links {
+  gap: 0.35rem 0.95rem;
+}
+
+.footer-links a,
+footer a,
+.site-footer a {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.35rem;
+}
+
 footer,
 .site-footer {
-  padding-bottom: calc(5.4rem + env(safe-area-inset-bottom, 0px)) !important;
+  padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px)) !important;
 }
 
 @media (max-width: 640px) {
@@ -9622,6 +9703,18 @@ footer,
 }
 
 @media (max-width: 640px) {
+  .pres-chapters-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+  .pres-chapters-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.22rem;
+    font-size: 0.96rem;
+    line-height: 1.4;
+  }
   .pres-sub-grid-4,
   .sp-pres-chapters {
     grid-template-columns: 1fr;
