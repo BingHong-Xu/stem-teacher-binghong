@@ -6,7 +6,7 @@ const pillars = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/three_teaching_
 const features = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/special_features.json'), 'utf8'));
 const sustainability = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sustainability_award.json'), 'utf8'));
 
-const DECK_VERSION = '20261214b';
+const DECK_VERSION = '20261214c';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -602,32 +602,48 @@ function buildPillarDeck(p) {
     });
 
     addSlide(`
-          <section class="deck-slide" data-section="永續行動現場紀實" data-title="高美濕地、六甲學習地圖與臺灣科普環島列車">
+          <section class="deck-slide" data-section="永續行動現場紀實" data-title="走出校園與班級共好：高美濕地、溫馨共學與科普列車">
             <div class="sl-pad">
               <div class="sl-head">
                 <div>
                   <div class="sl-eyebrow emerald">FIELD GALLERY 02 · BEYOND THE CLASSROOM</div>
-                  <h2 class="sl-title">走出校園：高美濕地考察、學習地圖與科普環島列車</h2>
-                  <p class="sl-sub">將在地走讀、多元智能歷程策展與跨縣市科普關主實踐串聯為立體的永續學習網</p>
+                  <h2 class="sl-title">走出校園與班級共好：高美濕地、溫馨共學與科普列車</h2>
+                  <p class="sl-sub">將濕地生態踏查、不落一人的溫暖班級經營與跨縣市科普體驗串聯為立體的永續學習網</p>
                 </div>
-                <span class="sl-tag-pill">🌊 濕地 × 學習地圖 × 科普列車</span>
+                <span class="sl-tag-pill">🌊 濕地 × 班級共好 × 科普列車</span>
               </div>
-              <div class="sl-gallery-3">
-                ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image31.jpeg', caption: '🌊 【佐證 2-02】穿 SDGs 班服赴臺中高美濕地與離岸風電考察' })}
-                ${renderPhotoCard({ url: 'downloads/feature_photos/sdgs_learning_map_inner.jpg', caption: '🗺️ 永貞六甲「多元智能 × SDGs 永續學習地圖」全景展現' }, { forceContain: true })}
-                ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image78.jpeg', caption: '🚂 【佐證 4-02】與學校行政共同帶領學生參與國科會 2025 科普環島列車' })}
+              <div class="sl-story-gallery">
+                <div class="sl-story-row cols-3">
+                  <div class="sl-story-card">
+                    <h4>🌊 高美濕地生態踏查</h4>
+                    <p>走上臺中高美濕地木棧道近距離觀察潮間帶底棲生物，讓孩子從親身體驗建立海洋與氣候保護意識。</p>
+                  </div>
+                  <div class="sl-story-card c2">
+                    <h4>🧡 溫馨共好的班級共同體</h4>
+                    <p>重視師生情感連結與同儕歸屬感，營造溫暖互助的教室日常，落實「不落一人」的優質教育信念。</p>
+                  </div>
+                  <div class="sl-story-card c3">
+                    <h4>🚂 2025 臺灣科普環島列車</h4>
+                    <p>與學校行政共同帶領學生參與國科會 2025 科普環島列車（大甲站），在動手實作中將科學玩進生活。</p>
+                  </div>
+                </div>
+                <div class="sl-gallery-3">
+                  ${renderPhotoCard({ url: 'downloads/feature_photos/20250225_132246.jpg', caption: '🌊 高美濕地木棧道踏查：近距離觀察潮間帶生態' }, { objectPosition: 'center 35%' })}
+                  ${renderPhotoCard({ url: 'downloads/feature_photos/20240927_151113.jpg', caption: '🧡 班級教師節溫馨合影：不落一人的正向共學氛圍' }, { objectPosition: 'center 30%' })}
+                  ${renderPhotoCard({ url: 'downloads/feature_photos/IMG_3306_Original.jpg', caption: '🚂 2025 臺灣科普環島列車（大甲站）全班合影' }, { objectPosition: 'center 30%' })}
+                </div>
               </div>
               <div class="sl-footer">
                 <span>對應專頁：special-learning_map.html &amp; special-sustainability.html</span>
-                <span>對應 UN SDGs：SDG 7 · SDG 13 · SDG 14 · SDG 15 · SDG 17</span>
+                <span>對應 UN SDGs：SDG 4 · SDG 13 · SDG 14 · SDG 15 · SDG 17</span>
               </div>
             </div>
           </section>`, {
       section: '永續行動現場紀實',
-      title: '走出校園：高美濕地考察、學習地圖與科普環島列車',
-      summary: '呈現高美濕地風電走讀、永貞六甲多元智能永續學習地圖全景與國科會科普環島列車。',
-      readingText: '從臺中高美濕地生態與綠能考察、畢業前夕全班 17 人共創「多元智能 × SDGs 永續學習地圖」，到與學校行政共同帶領學生參與國科會 2025 科普環島列車，讓永續行動真正走出教室。',
-      notes: '此頁呈現永續教育從班級走向戶外場域、再延伸至跨縣市公共參與的三層次擴散。',
+      title: '走出校園與班級共好：高美濕地、溫馨共學與科普列車',
+      summary: '呈現高美濕地木棧道生態踏查、班級溫馨教師節共學合影與國科會 2025 臺灣科普環島列車（大甲站）。',
+      readingText: '從臺中高美濕地木棧道潮間帶生態考察、凝聚班級歸屬感與不落一人信念的溫馨師生共學，到與學校行政共同帶領學生參與國科會 2025 臺灣科普環島列車（大甲站），讓永續行動深植生活並走出教室。',
+      notes: '此頁三幅橫幅實景完整呈現永續教育「走進自然場域、厚植班級凝聚力、連結國家級科普盛會」的三維度實踐。',
       links: [{ label: '🗺️ 開啟永續學習地圖簡報 ↗', url: 'slides-special-learning_map.html' }]
     });
   } else if (p.id === 'practicum') {
@@ -708,32 +724,48 @@ function buildPillarDeck(p) {
     });
   } else if (p.id === 'aesthetic') {
     addSlide(`
-          <section class="deck-slide" data-section="教學現場與大師共學" data-title="跨領域美感成果展、小組實作與清大羅仕龍教授大師共學">
+          <section class="deck-slide" data-section="教學現場與跨域分享" data-title="跨域成果分享、課堂幾何實作與校園草地作品發表">
             <div class="sl-pad">
               <div class="sl-head">
                 <div>
                   <div class="sl-eyebrow purple">CLASSROOM &amp; EXHIBITION GALLERY</div>
-                  <h2 class="sl-title">課堂實作、光影展覽與清華大學羅仕龍教授大師共學</h2>
-                  <p class="sl-sub">真實紀錄學生操作多面體光影、小組合作探究與向專家自信導覽說課的精彩瞬間</p>
+                  <h2 class="sl-title">跨域成果分享、課堂幾何實作與校園草地作品發表</h2>
+                  <p class="sl-sub">從桃竹苗跨區成果分享會專業交流、教室分組拼接透光四面體，到校園草地完整展現《美數・數美》學習成果</p>
                 </div>
-                <span class="sl-tag-pill">📸 現場實作全紀錄</span>
+                <span class="sl-tag-pill">📸 分享 × 實作 × 發表</span>
               </div>
-              <div class="sl-gallery-3">
-                ${renderPhotoCard({ url: 'downloads/feature_photos/aesthetic_exhibition_showcase_group.jpg', caption: '🖼️ 永貞六甲【美數．數美】畢業成果展：全班師生與光影作品合影' })}
-                ${renderPhotoCard({ url: 'downloads/feature_photos/aesthetic_learn_114_2_10_expert_interaction_feedback.jpg', caption: '🧑‍🏫 清華大學羅仕龍教授走進課堂聆聽學生美感導覽與專業對話' })}
-                ${renderPhotoCard({ url: 'downloads/feature_photos/aesthetic_lawn_tetrahedron.jpg', caption: '🔺 校園草地操作謝爾賓斯基四面體碎形幾何夜燈作品發表合影' })}
+              <div class="sl-story-gallery">
+                <div class="sl-story-row cols-3">
+                  <div class="sl-story-card c2">
+                    <h4>🎤 桃竹苗跨區成果分享</h4>
+                    <p>於桃竹苗成果分享會公開發表「從抽象到具體・三階段美感歷程」，與現場教師交流色彩、幾何與光影課程設計。</p>
+                  </div>
+                  <div class="sl-story-card c3">
+                    <h4>🛠️ 課堂幾何立體實作</h4>
+                    <p>學生分組剪裁與組裝透光幾何片，在動手探究與同儕協作中具象化理解對稱、比例與碎形空間結構。</p>
+                  </div>
+                  <div class="sl-story-card">
+                    <h4>🔺 校園草地作品發表</h4>
+                    <p>全班身穿 SDGs 班服於校園草地展示謝爾賓斯基四面體碎形幾何夜燈與卷軸，自信發表跨域共創成果。</p>
+                  </div>
+                </div>
+                <div class="sl-gallery-3">
+                  ${renderPhotoCard({ url: 'downloads/feature_photos/tzm_aesthetic_sharing_0627_23.jpg', caption: '🎤 0627 桃竹苗成果分享會：三階段美感歷程發表' }, { objectPosition: 'center 25%' })}
+                  ${renderPhotoCard({ url: 'downloads/feature_photos/aesthetic_tetrahedron_making_02.jpg', caption: '🛠️ 課堂幾何實作：分組協作組裝謝爾賓斯基四面體' }, { objectPosition: 'center 35%' })}
+                  ${renderPhotoCard({ url: 'downloads/feature_photos/aesthetic_lawn_tetrahedron.jpg', caption: '🔺 校園草地發表：謝爾賓斯基四面體幾何夜燈合影' }, { objectPosition: 'center 30%' })}
+                </div>
               </div>
               <div class="sl-footer">
                 <span>對應專題：special-aesthetic.html &amp; slides-special-aesthetic.html</span>
-                <span>所有照片依原圖橫幅比例呈現，完整保留師生互動細節</span>
+                <span>三幅橫幅實景依 4:3 黃金比例呈現，完整保留課堂與分享現場細節</span>
               </div>
             </div>
           </section>`, {
-      section: '教學現場與大師共學',
-      title: '課堂實作、光影展覽與清大羅仕龍教授大師共學',
-      summary: '呈現畢業成果展大合影、清大羅仕龍教授入班對話與草地四面體作品發表。',
-      readingText: '精選三張跨領域美感核心實景：畢業成果展師生手持「永貞之光」於多面體光影作品前合影、清華大學羅仕龍教授聆聽學生美感導覽給予回饋、以及校園草地謝爾賓斯基四面體團體發表。',
-      notes: '除了作品本身，更珍貴的是孩子向大學教授與親師落落大方說課的自信神情。',
+      section: '教學現場與跨域分享',
+      title: '跨域成果分享、課堂幾何實作與校園草地作品發表',
+      summary: '呈現 0627 桃竹苗成果分享會公開發表、課堂幾何四面體實作協作與校園草地作品發表合影。',
+      readingText: '精選三張跨領域美感核心實景：於 0627 桃竹苗成果分享會公開分享「從抽象到具體：三階段美感歷程」、課堂中學生分組動手拼接透光四面體結構，以及全班於校園草地發表謝爾賓斯基四面體作品合影。',
+      notes: '從教師跨區專業分享、教室小組動手探究到校園戶外發表，完整展現跨領域美感由內而外的實踐脈絡。',
       links: [
         { label: '📐 開啟跨域美感專題簡報 ↗', url: 'slides-special-aesthetic.html' },
         { label: '📄2026畢業成果展.pdf', url: 'downloads/attachments/【NoBGM成果】2026畢業成果展.pdf' }
@@ -951,8 +983,11 @@ function buildSpotlightDeck(feat) {
   };
 
   // --- SLIDE 1: Landscape-Safe Spotlight Cover ---
-  const heroDims = getImageDimensions(feat.heroImage);
-  const heroContain = shouldContainImage(feat.heroImage, heroDims);
+  const coverImg = feat.id === 'learning_map'
+    ? 'downloads/feature_photos/sdgs_learning_map_outer.jpg'
+    : feat.heroImage;
+  const heroDims = getImageDimensions(coverImg);
+  const heroContain = shouldContainImage(coverImg, heroDims);
   const coverStats = [
     { value: `${(feat.modules || []).length} 大模組`, label: '課程實踐架構' },
     { value: `${(feat.sdgs || []).length} 項 SDGs`, label: '永續指標對應' },
@@ -978,7 +1013,7 @@ function buildSpotlightDeck(feat) {
               </div>
               <div class="sl-cover-wide-right">
                 <div class="sl-cover-wide-photo">
-                  <img${heroContain ? ' class="contain"' : ''} src="${feat.heroImage}" alt="${escapeHtml(feat.title)}">
+                  <img${heroContain ? ' class="contain"' : ''} src="${coverImg}" alt="${escapeHtml(feat.title)}">
                 </div>
                 <div class="sl-cover-stats-strip">
                   ${coverStats.map(s => `
@@ -1712,30 +1747,33 @@ function buildSpotlightDeck(feat) {
     });
 
     addSlide(`
-          <section class="deck-slide" data-section="雙語導覽與國際接軌" data-title="古厝大埕雙語導覽演練、全體師生合影與國際教育優良方案">
+          <section class="deck-slide" data-section="雙語導覽與國際接軌" data-title="國際教育中心推廣實景 × 課堂跨國交流與優良方案">
             <div class="sl-pad">
               <div class="sl-head">
                 <div>
-                  <div class="sl-eyebrow">BILINGUAL GUIDING &amp; GLOBAL CONNECTION</div>
-                  <h2 class="sl-title">🌐 古厝雙語導覽 × 苗栗縣國際教育中心優良方案</h2>
+                  <div class="sl-eyebrow">GLOBAL EDUCATION &amp; INTERNATIONAL EXCHANGE</div>
+                  <h2 class="sl-title">🌐 國際教育推廣 × 苗栗縣國際教育中心與跨國課堂交流</h2>
                 </div>
                 <span class="sl-tag-pill">🏅 114 國際教育優良方案佳作</span>
               </div>
-              <div class="sl-combo-poster">
-                <div class="sl-combo-left">
-                  <div class="sl-bullet-panel compact">
-                    <ul class="sl-list">
-                      <li><strong>紅磚窗外有世界：</strong>研發《紅磚窗外有世界》在地文資雙語課程，榮獲苗栗縣 114 學年度國際教育優良課程方案佳作。</li>
-                      <li><strong>中英文雙語小尖兵：</strong>引導學生在古厝大埕實地演練雙語導覽，學會用國際語言向世界介紹自己的家鄉。</li>
-                      <li><strong>苗栗縣國際教育中心專員：</strong>2025 迄今兼任苗栗縣國際教育中心專業工作人員，推動跨國共學與《一聲你好，連結世界》倡議。</li>
-                    </ul>
+              <div class="sl-story-gallery">
+                <div class="sl-story-row cols-3">
+                  <div class="sl-story-card">
+                    <h4>🏅 紅磚窗外有世界</h4>
+                    <p>研發《紅磚窗外有世界》在地文資雙語課程，榮獲苗栗縣 114 學年度國際教育優良課程方案佳作。</p>
                   </div>
-                  <div class="sl-landscape-single">
-                    ${renderPhotoCard({ url: 'downloads/feature_photos/luzhunan_tour_05.jpg', caption: '🧱 走讀導覽實景：頭份蘆竹湳紅磚牆建築工藝與歷史故事' })}
+                  <div class="sl-story-card c3">
+                    <h4>🌐 苗栗縣國際教育中心專員</h4>
+                    <p>2025 迄今兼任苗栗縣國際教育中心專業工作人員，攜手團隊投入縣級與全國國際教育交流推廣。</p>
+                  </div>
+                  <div class="sl-story-card c2">
+                    <h4>👋 一聲你好・連結世界</h4>
+                    <p>推動課堂跨國視訊互動與雙語問候交流，引導學生身穿 SDGs 班服自信開口，把家鄉故事帶向世界。</p>
                   </div>
                 </div>
-                <div class="sl-combo-right">
-                  ${renderPhotoCard({ url: 'downloads/feature_photos/luzhunan_tour_02.jpg', caption: '🌿 紅磚窗外探索：學生近距離觀察聚落生態與古厝細節' }, { forceContain: true })}
+                <div class="sl-landscape-pair-wide">
+                  ${renderPhotoCard({ url: 'downloads/feature_photos/IMG_5499.jpg', caption: '🌐 苗栗縣國際教育中心團隊交流實景（臺北 101 地標前合影）' }, { objectPosition: 'center 40%' })}
+                  ${renderPhotoCard({ url: 'downloads/feature_photos/IMG_9133.jpg', caption: '👋 國際教育課堂交流實景：學生身穿 SDGs 班服熱情揮手向世界問候' }, { objectPosition: 'center 25%' })}
                 </div>
               </div>
               <div class="sl-footer">
@@ -1745,10 +1783,10 @@ function buildSpotlightDeck(feat) {
             </div>
           </section>`, {
       section: '雙語導覽與國際接軌',
-      title: '古厝雙語導覽 × 苗栗縣國際教育中心優良方案',
-      summary: '結合全體師生大合影與直式古厝大埕雙語導覽演練照，呈現《紅磚窗外有世界》成果。',
-      readingText: '本頁呈現學生於蘆竹湳大埕進行中英文雙語導覽演練、全體師生走讀合影，以及榮獲苗栗縣 114 學年度國際教育優良課程方案佳作之殊榮。',
-      notes: '直式雙語導覽照配置於右側全高框、橫幅全班大合影置於左下方，兩張照片皆以原比例完美呈現。',
+      title: '國際教育推廣 × 苗栗縣國際教育中心與跨國課堂交流',
+      summary: '呈現苗栗縣國際教育中心團隊交流實景、課堂跨國互動問候與 114 國際教育優良方案佳作殊榮。',
+      readingText: '本頁呈現徐老師兼任苗栗縣國際教育中心專業工作人員之團隊推廣交流實景，以及帶領永貞學童身穿 SDGs 班服參與國際教育課堂交流互動的熱情風采，呼應榮獲苗栗縣 114 學年度國際教育優良課程方案佳作之《紅磚窗外有世界》課程。',
+      notes: '左側 4:3 呈現苗栗縣國際教育中心團隊於臺北 101 前的推廣合影，右側 16:9 完整呈現學生於教室面向國際夥伴揮手互動的生動畫面。',
       links: [
         { label: '🏅 114 國際教育方案佳作獎狀', url: 'downloads/attachments/3967445400_苗栗縣114學年度【國際教育優良課程方案徵選活動】佳作.png' },
         { label: '🏮 開啟獨立專頁 ↗', url: 'special-international.html' }

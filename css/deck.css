@@ -1169,6 +1169,19 @@ html, body {
   flex: 0 0 auto;
 }
 
+.sl-story-row.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.sl-landscape-pair-wide {
+  display: grid;
+  grid-template-columns: 1fr 1.32fr;
+  gap: 18px;
+  flex: 1;
+  min-height: 0;
+}
+
 .sl-story-card {
   background: var(--slide-card);
   border: 1px solid var(--rule);
