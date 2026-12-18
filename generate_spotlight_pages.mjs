@@ -912,7 +912,7 @@ function createPageHtml(feat) {
     <section class="spotlight-pres-hub" id="spotlight-presentation-hub" aria-label="本專題專屬 HTML 互動簡報欄位">
       <div class="sp-pres-left">
         <div class="sp-pres-eyebrow">🎬 INTERACTIVE HTML PRESENTATION · 本專題專屬 16:9 簡報</div>
-        <h2 class="sp-pres-title">本專題 HTML 互動簡報（${feat.id === 'science' || feat.id === 'learning_map' ? '8' : '7'} 頁全覽）</h2>
+        <h2 class="sp-pres-title">本專題 HTML 互動簡報（${feat.id === 'sustainability' ? '9' : (feat.id === 'science' || feat.id === 'learning_map' ? '8' : '7')} 頁全覽）</h2>
         <p class="sp-pres-desc">將「${escapeHtml(feat.title)}」精煉為 16:9 向量自適應 HTML 簡報，支援鍵盤／手機滑動換頁、總覽網格 (O)、講者備註 (N)、手機大字閱讀模式 (T)、深淺主題 (D) 與一鍵列印 PDF。</p>
         <div class="sp-pres-actions">
           <a href="slides-special-${feat.id}.html#slide-1" class="pres-hub-btn-primary">
@@ -950,8 +950,8 @@ function createPageHtml(feat) {
         <a href="slides-special-${feat.id}.html#slide-5" class="sp-pres-ch">
           <span class="pres-ch-num c4">04</span>
           <div>
-            <strong>實景畫廊與原件</strong>
-            <span>Slide 05–${feat.id === 'science' || feat.id === 'learning_map' ? '08' : '07'} · 高清影像與 PDF</span>
+            <strong>${feat.id === 'sustainability' ? '人物專輯、高雄共學與濕地' : '實景畫廊與原件'}</strong>
+            <span>Slide 05–${feat.id === 'sustainability' ? '09 · 含大樹旗山與茄萣濕地' : (feat.id === 'science' || feat.id === 'learning_map' ? '08 · 高清影像與 PDF' : '07 · 高清影像與 PDF')}</span>
           </div>
         </a>
       </div>

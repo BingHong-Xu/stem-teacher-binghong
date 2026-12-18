@@ -6,7 +6,7 @@ const pillars = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/three_teaching_
 const features = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/special_features.json'), 'utf8'));
 const sustainability = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sustainability_award.json'), 'utf8'));
 
-const DECK_VERSION = '20261214c';
+const DECK_VERSION = '20261218';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -1266,6 +1266,104 @@ function buildSpotlightDeck(feat) {
       readingText: '三張代表性現場紀實照片展現多肉生命教育、高美濕地生態綠能走讀與科普環島列車公眾推廣。',
       notes: '在獨立專頁 special-sustainability.html 中可進一步依 UN SDGs 17 項指標篩選全部 93 本相簿。',
       links: [{ label: '📸 瀏覽全部 93 場 SDGs 相簿', url: 'index.html#sustainability-showcase' }]
+    });
+
+    addSlide(`
+          <section class="deck-slide" data-section="高雄社區共學服務" data-title="高雄大樹 × 旗山：農村再生、社區共學與文化共融">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">KAOHSIUNG COMMUNITY SERVICE · DASHU &amp; QISHAN</div>
+                  <h2 class="sl-title">🌾 高雄大樹 × 旗山：農村再生、社區共學與文化共融</h2>
+                  <p class="sl-sub">攜手高師大科環所、大樹三和瓦窯與旗山糖廠社區協會，推動農業循環創生、低碳食農與新原共融</p>
+                </div>
+                <span class="sl-tag-pill">🤝 佐證 2-06 · 2-07 · 2-08 · 2-11</span>
+              </div>
+              <div class="sl-story-gallery">
+                <div class="sl-story-row cols-3">
+                  <div class="sl-story-card">
+                    <h4>🍃 大樹九曲堂・桑葉奇蹟創生</h4>
+                    <p>與高師大團隊及三和瓦窯合作（110.08），推動「桑樹一身都是寶」全株利用，轉化修剪桑葉為桑葉茶、純露與植物染（SDG 9・12）。</p>
+                  </div>
+                  <div class="sl-story-card c2">
+                    <h4>🍚 旗山糖廠・低碳食農共學</h4>
+                    <p>走入旗山糖廠社區與思原生態農場（106–110年），結合香蕉與桑樹全株利用、友善農作與蚯蚓堆肥，帶領民眾從產地餐桌減碳（SDG 2・12）。</p>
+                  </div>
+                  <div class="sl-story-card c3">
+                    <h4>🌿 旗山長照站・新原環境共融</h4>
+                    <p>於旗山糖廠社區發展協會 C 級巷弄長照站辦理新住民環境教育（110.05），以民族植物與飲食文化融合「新」「原」視野（SDG 10・11）。</p>
+                  </div>
+                </div>
+                <div class="sl-gallery-3">
+                  ${renderPhotoCard({ url: 'downloads/sdgs_gallery/01_環境生態與永續校園/2021年8月27日-桑葉奇蹟再現風華活動/2021年8月27日-4-桑葉奇蹟再現風華活動.jpg', caption: '🍃 高雄大樹三和瓦窯：桑葉奇蹟社區共學合影' }, { objectPosition: 'center 30%' })}
+                  ${renderPhotoCard({ url: 'downloads/sdgs_gallery/01_環境生態與永續校園/2021年10月4日-在地農食ㄟ滋味-旗山糖廠社區共學/2021年10月4日-1-在地農食ㄟ滋味-旗山糖廠社區共學.jpg', caption: '🤝 旗山糖廠社區共學：現場服務報到與食農導覽' }, { objectPosition: 'center 25%' })}
+                  ${renderPhotoCard({ url: 'downloads/sdgs_gallery/01_環境生態與永續校園/2021年5月2日-新住民環境教育課程-新原視野融合/2021年5月2日-1-新住民環境教育課程-新原視野融合.jpg', caption: '🌿 旗山長照站新住民環教：陪伴體驗民族植物' }, { objectPosition: 'center 25%' })}
+                </div>
+              </div>
+              <div class="sl-footer">
+                <span>合作單位：國立高雄師範大學科環所 × 大樹三和瓦窯 × 旗山糖廠社區發展協會</span>
+                <span>對應 UN SDGs：SDG 2 · SDG 4 · SDG 9 · SDG 10 · SDG 11 · SDG 12</span>
+              </div>
+            </div>
+          </section>`, {
+      section: '高雄社區共學服務',
+      title: '高雄大樹 × 旗山：農村再生、社區共學與文化共融',
+      summary: '深入高雄大樹九曲堂三和瓦窯與旗山糖廠社區、長照站及思原生態農場，推動桑葉高值循環、低碳食農與新原共融環境教育。',
+      readingText: '於高師大科環所深造期間，長期投入高雄在地社區共學與農村再生服務：\n\n1. 高雄大樹區九曲堂（110年8月・佐證 2-06）：攜手三和瓦窯與高師大團隊推動「桑葉奇蹟再現風華」，以「桑樹一身都是寶」全株利用概念，將傳統蠶桑修剪廢棄桑葉轉化為桑葉茶烘焙、純露萃取與天然植物染，帶動親子與社區認識循環經濟與在地風土。\n\n2. 高雄旗山區糖廠社區與思原農場（106–110年・佐證 2-07、2-08）：與旗山糖廠社區發展協會及蔡執仲老師團隊合辦「在地農食ㄟ滋味」共學遊程，推動香蕉與桑樹全株利用、低碳節氣料理與食材碳足跡覺察；並走入旗山思原友善生態農場考察魚菜共生、自然農法與蚯蚓生物堆肥。\n\n3. 旗山長照站新原多元共融（110年5月・佐證 2-11）：深入旗山糖廠社區發展協會 C 級巷弄長照站辦理「新住民環境教育課程—新原視野融合」，透過民族植物採集、香草研磨與餐桌文化對話，促進文化平權與世代共好。',
+      notes: '這段深耕高雄大樹與旗山社區的共學服務經驗，讓我真正理解永續教育不只存在於校園教室，更能走入農村、瓦窯與社區長照站，與在地居民共同創造土地價值。',
+      links: [
+        { label: '🌍 專頁檢視【佐證 2-06～2-11】', url: 'special-sustainability.html#ev-card-2-06' },
+        { label: '📸 瀏覽 93 場 SDGs 活動相簿', url: 'special-sustainability.html#sdgs-93-albums' }
+      ]
+    });
+
+    addSlide(`
+          <section class="deck-slide" data-section="高雄茄萣濕地環教" data-title="高雄茄萣濕地踏查：里山與里海的生態對話與推廣">
+            <div class="sl-pad">
+              <div class="sl-head">
+                <div>
+                  <div class="sl-eyebrow emerald">KAOHSIUNG WETLAND EDUCATION · QIEDING SATOYAMA &amp; SATOUMI</div>
+                  <h2 class="sl-title">🦅 高雄茄萣濕地踏查：里山與里海的生態對話與推廣</h2>
+                  <p class="sl-sub">攜手高師大科環所與高雄市茄萣觀光發展協會（濕地鳥會），融合 STSE 跨領域導覽、望遠鏡賞鳥與濕地保育推廣</p>
+                </div>
+                <span class="sl-tag-pill">🌊 佐證 2-04 · 110.05 茄萣濕地</span>
+              </div>
+              <div class="sl-story-gallery">
+                <div class="sl-story-row cols-3">
+                  <div class="sl-story-card">
+                    <h4>🔭 候鳥棲地踏查與流域共學</h4>
+                    <p>帶領學童實地走入高雄茄萣濕地堤岸，以望遠鏡觀察成群候鳥與水陸生態，體認「從山林到海洋」的流域生命共同體（SDG 14・15）。</p>
+                  </div>
+                  <div class="sl-story-card c3">
+                    <h4>🔬 STSE 跨域濕地環教課程</h4>
+                    <p>於濕地展示區融合社會、科學、科技與環境（STSE）四領域，透過濕地淨水圖解、導覽解說與環境資源創作，深化保育素養（SDG 4）。</p>
+                  </div>
+                  <div class="sl-story-card c2">
+                    <h4>🌱 守護濕地與人境共生行動</h4>
+                    <p>結合在地濕地鳥會與觀光發展協會推動公眾環教，讓學童看見濕地涵養水源、防洪減碳的實質成果，理解人與自然息息相關（SDG 13・17）。</p>
+                  </div>
+                </div>
+                <div class="sl-gallery-3">
+                  ${renderPhotoCard({ url: 'downloads/sdgs_gallery/01_環境生態與永續校園/2021年5月7日-里山與里海的生態對話/2021年5月7日-2-里山與里海的生態對話.jpg', caption: '📚 茄萣濕地環教課堂：解析濕地生態與淨水功能' }, { objectPosition: 'center 35%' })}
+                  ${renderPhotoCard({ url: 'downloads/sdgs_gallery/01_環境生態與永續校園/2021年5月7日-里山與里海的生態對話/2021年5月7日-3-里山與里海的生態對話.jpg', caption: '🔭 濕地堤岸實地踏查：舉起望遠鏡觀察候鳥棲地' }, { objectPosition: 'center 42%' })}
+                  ${renderPhotoCard({ url: 'downloads/sdgs_gallery/01_環境生態與永續校園/2021年5月7日-里山與里海的生態對話/2021年5月7日-5-里山與里海的生態對話.jpg', caption: '🌊 茄萣濕地展示區合影：高師大 × 在地鳥會共推環教' }, { objectPosition: 'center 45%' })}
+                </div>
+              </div>
+              <div class="sl-footer">
+                <span>辦理單位：國立高雄師範大學科環所 × 高雄市茄萣觀光發展協會／濕地鳥會（110年5月）</span>
+                <span>對應 UN SDGs：SDG 4 · SDG 13 · SDG 14 · SDG 15 · SDG 17</span>
+              </div>
+            </div>
+          </section>`, {
+      section: '高雄茄萣濕地環教',
+      title: '高雄茄萣濕地踏查：里山與里海的生態對話與推廣',
+      summary: '以聯合國里山倡議為核心，攜手高師大科環所與茄萣濕地鳥會帶領學童進行濕地踏查、望遠鏡賞鳥、水質與 STSE 環境教育推廣。',
+      readingText: '以聯合國「里山倡議（Satoyama Initiative）」與「里海共生」為核心理念，於 110 年 5 月攜手國立高雄師範大學科學教育暨環境教育研究所與高雄市茄萣觀光發展協會（茄萣濕地鳥會），帶領學童實地踏查高雄茄萣濕地：\n\n• 室內濕地環教推廣：透過濕地生態結構圖解與互動講解，認識濕地如何涵養水源、過濾淨水、減緩氣候變遷並孕育豐富魚類與底棲生物。\n• 戶外堤岸候鳥踏查：協助學童分組報到與安全引導，實際拿起望遠鏡觀察飛越千山萬水前來度冬與棲息的候鳥群，開拓孩子的自然視野。\n• STSE 跨域素養落地：融合社會（Society）、科學（Science）、科技（Technology）與環境（Environment）四大領域，結合導覽與環境資源創作，讓孩子深刻體認「從山林到海洋」的流域生命共同體，進而化為日後在苗栗高美濕地走讀與校園永續教育的深厚養分。',
+      notes: '茄萣濕地「里山與里海的生態對話」是我取得環境教育人員認證前後極具代表性的公眾環教實踐，也將這份流域生態關懷延續至今日的國小永續課程中。',
+      links: [
+        { label: '🌍 專頁檢視【佐證 2-04】', url: 'special-sustainability.html#ev-card-2-04' },
+        { label: '📗 99 項官方佐證專冊 PDF', url: 'downloads/sustainability_award/04_推薦報名_佐證資料_徐秉鴻_百項佐證專冊.pdf' }
+      ]
     });
   } else if (feat.id === 'science') {
     addSlide(`
