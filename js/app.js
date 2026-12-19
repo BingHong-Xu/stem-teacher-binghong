@@ -291,16 +291,28 @@
     }
   }
 
-  window.toggleSectionCollapse = function(btn, bodyId) {
+  window.toggleSectionCollapse = function(btn, bodyId, forceState) {
     const bodyEl = document.getElementById(bodyId);
     if (!bodyEl || !btn) return;
-    const collapsed = bodyEl.classList.toggle('is-collapsed');
+    const collapsed = typeof forceState === 'boolean'
+      ? bodyEl.classList.toggle('is-collapsed', !forceState)
+      : bodyEl.classList.toggle('is-collapsed');
     btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
     const labelSpan = btn.querySelector('.collapse-btn-label');
     if (labelSpan) {
-      labelSpan.textContent = collapsed ? '展開區段內容 ▾' : '收合區段內容 ▴';
+      const expandLbl = btn.dataset.expandLabel || '展開區段內容 ▾';
+      const collapseLbl = btn.dataset.collapseLabel || '收合區段內容 ▴';
+      labelSpan.textContent = collapsed ? expandLbl : collapseLbl;
     }
   };
+
+  function expandCollapsibleInside(sectionEl) {
+    if (!sectionEl) return;
+    const bodyEl = sectionEl.querySelector(':scope > .section-collapsible-body.is-collapsed, :scope > div > .section-collapsible-body.is-collapsed');
+    if (!bodyEl || !bodyEl.id) return;
+    const btn = sectionEl.querySelector(`.section-collapse-btn[aria-controls="${bodyEl.id}"]`);
+    if (btn) window.toggleSectionCollapse(btn, bodyEl.id, true);
+  }
 
   window.focusCatalogSearch = function() {
     const cat = document.getElementById('portfolio-catalog');
@@ -991,9 +1003,22 @@
   window.jumpToSection = function(sectionId) {
     const sec = document.getElementById(sectionId);
     if (sec) {
+      expandCollapsibleInside(sec);
       sec.scrollIntoView({ behavior: 'smooth' });
     }
   };
+
+  // Auto-expand target section only when the user explicitly clicks an in-page jump link
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    const href = link.getAttribute('href');
+    if (!href || href.length < 2) return;
+    const targetId = href.slice(1);
+    if (['teaching-three-pillars', 'sustainability-showcase', 'teaching-spotlights'].includes(targetId)) {
+      expandCollapsibleInside(document.getElementById(targetId));
+    }
+  });
 
   window.filterByAlbumTag = function() {
     state.currentCategory = 'sustainability_sdgs';

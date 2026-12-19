@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/styles.css?v=20261219">
+  <link rel="stylesheet" href="css/styles.css?v=20261219b">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要內容</a>
@@ -454,13 +454,13 @@
           </div>
           <div style="display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap;">
             <span class="pres-chapters-keys">快捷鍵：O 總覽 · N 備註 · T 閱讀 · D 深淺 · F 全螢幕</span>
-            <button type="button" class="section-collapse-btn" aria-expanded="true" aria-controls="presChapterGridBody" onclick="window.toggleSectionCollapse(this, 'presChapterGridBody')">
-              <span class="collapse-btn-label">收合章節目錄 ▴</span>
+            <button type="button" class="section-collapse-btn" aria-expanded="false" aria-controls="presChapterGridBody" data-expand-label="展開章節目錄 ▾" data-collapse-label="收合章節目錄 ▴" onclick="window.toggleSectionCollapse(this, 'presChapterGridBody')">
+              <span class="collapse-btn-label">展開章節目錄 ▾</span>
             </button>
           </div>
         </div>
 
-        <div id="presChapterGridBody" class="pres-chapter-grid section-collapsible-body">
+        <div id="presChapterGridBody" class="pres-chapter-grid section-collapsible-body is-collapsed">
           <a href="slides.html#slide-1" class="pres-chapter-card">
             <span class="pres-ch-num c1">01</span>
             <div class="pres-ch-body">
@@ -513,11 +513,11 @@
             <span>🏆 四大核心專區｜各別專屬 HTML 互動簡報（4 份）</span>
             <span style="font-size: 0.82rem; font-weight: 600; color: var(--text-muted);">每一核心專區皆獨立製成 16:9 互動簡報</span>
           </div>
-          <button type="button" class="section-collapse-btn" aria-expanded="true" aria-controls="presPillarsDeckGrid" onclick="window.toggleSectionCollapse(this, 'presPillarsDeckGrid')">
-            <span class="collapse-btn-label">收合專區簡報 ▴</span>
+          <button type="button" class="section-collapse-btn" aria-expanded="false" aria-controls="presPillarsDeckGrid" data-expand-label="展開專區簡報 ▾" data-collapse-label="收合專區簡報 ▴" onclick="window.toggleSectionCollapse(this, 'presPillarsDeckGrid')">
+            <span class="collapse-btn-label">展開專區簡報 ▾</span>
           </button>
         </div>
-        <div id="presPillarsDeckGrid" class="pres-sub-grid-4 section-collapsible-body">
+        <div id="presPillarsDeckGrid" class="pres-sub-grid-4 section-collapsible-body is-collapsed">
           <a href="slides-pillar-sustainability.html" class="pres-deck-card">
             <div class="pres-deck-card-top">
               <span class="pres-deck-pill">🌍 核心專區 01</span>
@@ -564,11 +564,11 @@
             <span>🌟 7 大旗艦教學專題｜各別專屬 HTML 互動簡報（7 份）</span>
             <span style="font-size: 0.82rem; font-weight: 600; color: var(--text-muted);">完整收錄設計緣起、SDGs、模組架構、實景畫廊與佐證 PDF</span>
           </div>
-          <button type="button" class="section-collapse-btn" aria-expanded="true" aria-controls="presSpotlightsDeckGrid" onclick="window.toggleSectionCollapse(this, 'presSpotlightsDeckGrid')">
-            <span class="collapse-btn-label">收合專題簡報 ▴</span>
+          <button type="button" class="section-collapse-btn" aria-expanded="false" aria-controls="presSpotlightsDeckGrid" data-expand-label="展開專題簡報 ▾" data-collapse-label="收合專題簡報 ▴" onclick="window.toggleSectionCollapse(this, 'presSpotlightsDeckGrid')">
+            <span class="collapse-btn-label">展開專題簡報 ▾</span>
           </button>
         </div>
-        <div id="presSpotlightsDeckGrid" class="pres-sub-grid-7 section-collapsible-body">
+        <div id="presSpotlightsDeckGrid" class="pres-sub-grid-7 section-collapsible-body is-collapsed">
           <a href="slides-special-sustainability.html" class="pres-deck-card">
             <div class="pres-deck-card-top">
               <span class="pres-deck-pill">🌍 旗艦專題 01</span>
@@ -651,14 +651,14 @@
         深耕教育現場，全方位展現<strong>「永續教育」</strong>（🌍 台灣傑出永續教育人物 · 環境教育認證）、<strong>「師培傳承」</strong>（🎓 高師大師培 × 四維國小）、<strong>「跨域美感」</strong>（🎨 教育部標竿學校 · 苗栗縣教案首獎）及<strong>「閱讀推動」</strong>（📖 永貞國小閱推專任 · 聊書典範教師）四大指標性教育實踐歷程。
       </p>
       <div class="section-collapse-bar">
-        <button type="button" class="section-collapse-btn" aria-expanded="true" aria-controls="teachingPillarsGrid" onclick="window.toggleSectionCollapse(this, 'teachingPillarsGrid')">
-          <span class="collapse-btn-label">收合區段內容 ▴</span>
+        <button type="button" class="section-collapse-btn" aria-expanded="false" aria-controls="teachingPillarsGrid" onclick="window.toggleSectionCollapse(this, 'teachingPillarsGrid')">
+          <span class="collapse-btn-label">展開區段內容 ▾</span>
         </button>
       </div>
     </div>
 
     <!-- Pillars Cards Grid (4 Columns on desktop) -->
-    <div id="teachingPillarsGrid" class="pillars-grid pillars-grid-four section-collapsible-body"></div>
+    <div id="teachingPillarsGrid" class="pillars-grid pillars-grid-four section-collapsible-body is-collapsed"></div>
   </section>
 
   <!-- NEW FLAGSHIP CENTERPIECE: 2026 台灣傑出永續教育人物獎・五大評選構面與 UN SDGs 17 指標互動策展 -->
@@ -677,13 +677,13 @@
           確定榮獲「2026 台灣傑出永續教育人物獎」肯定！完整呈現官方人物專輯文字稿、送審四件套（附件一推薦表、附件二基本資料、附件三 5,000 字實踐報告、附件四 99 項佐證專冊），並整合雲端硬碟「永續SDGs」五大主題 93 場活動相簿（823 張現場照片與社群紀實截圖）。點擊任一 <code>【佐證 X-XX】</code> 標籤或相簿即可開啟高畫質燈箱檢視。
         </p>
         <div class="section-collapse-bar">
-          <button type="button" class="section-collapse-btn" aria-expanded="true" aria-controls="saShowcaseCollapsibleBody" onclick="window.toggleSectionCollapse(this, 'saShowcaseCollapsibleBody')">
-            <span class="collapse-btn-label">收合區段內容 ▴</span>
+          <button type="button" class="section-collapse-btn" aria-expanded="false" aria-controls="saShowcaseCollapsibleBody" onclick="window.toggleSectionCollapse(this, 'saShowcaseCollapsibleBody')">
+            <span class="collapse-btn-label">展開區段內容 ▾</span>
           </button>
         </div>
       </div>
 
-      <div id="saShowcaseCollapsibleBody" class="section-collapsible-body">
+      <div id="saShowcaseCollapsibleBody" class="section-collapsible-body is-collapsed">
         <!-- Candidate Executive Banner Card (Rendered dynamically or enhanced by JS) -->
         <div id="saExecutiveBanner" class="sa-executive-banner"></div>
 
@@ -760,13 +760,13 @@
         <span class="hero-tag" style="background: var(--primary-light); color: var(--primary); font-weight: 700; border-radius: var(--radius-full); padding: 0.4rem 0.95rem; font-size: 0.82rem; border: 1px solid rgba(var(--primary-rgb), 0.25);">
           ✨ 7 大獨立專頁 · SDGs 永續對應 · 本機原檔佐證
         </span>
-        <button type="button" class="section-collapse-btn" aria-expanded="true" aria-controls="spotlightsCollapsibleBody" onclick="window.toggleSectionCollapse(this, 'spotlightsCollapsibleBody')">
-          <span class="collapse-btn-label">收合區段內容 ▴</span>
+        <button type="button" class="section-collapse-btn" aria-expanded="false" aria-controls="spotlightsCollapsibleBody" onclick="window.toggleSectionCollapse(this, 'spotlightsCollapsibleBody')">
+          <span class="collapse-btn-label">展開區段內容 ▾</span>
         </button>
       </div>
     </div>
 
-    <div id="spotlightsCollapsibleBody" class="section-collapsible-body">
+    <div id="spotlightsCollapsibleBody" class="section-collapsible-body is-collapsed">
       <!-- 7 大旗艦策展專題預覽封面圖 (運動會草坪師生大合影) -->
       <div class="spotlight-featured-banner" onclick="window.previewSpotlightDoc('【7大旗艦策展封面】運動會草坪師生大合影（永貞六甲身穿專屬 SDGs 戰袍榮耀綻放）', 'downloads/feature_photos/stream_sports_day_lawn_group.jpg', '', 'image')" title="點擊放大檢視大合影原圖" role="button" tabindex="0">
         <div class="sfb-media-wrap">
@@ -1366,7 +1366,7 @@
   </button>
 
   <!-- Scripts -->
-  <script src="js/data.js?v=20261219" defer></script>
-  <script src="js/app.js?v=20261219" defer></script>
+  <script src="js/data.js?v=20261219b" defer></script>
+  <script src="js/app.js?v=20261219b" defer></script>
 </body>
 </html>

@@ -7871,6 +7871,18 @@ body.modal-open .quick-jump-dock {
   background: var(--primary-light);
 }
 
+.section-collapse-btn[aria-expanded="false"] {
+  color: var(--primary);
+  background: var(--primary-light);
+  border-color: rgba(var(--primary-rgb), 0.35);
+}
+
+.section-collapse-btn[aria-expanded="false"]:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
 .section-collapsible-body.is-collapsed {
   display: none !important;
 }
