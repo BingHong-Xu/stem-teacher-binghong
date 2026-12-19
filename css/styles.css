@@ -25,7 +25,7 @@
   --gold-hover: #92400e;
   --gold-light: #fef3c7;
   --gold-border: #fde68a;
-  --gold-gradient: linear-gradient(135deg, #b45309 0%, #d97706 50%, #f59e0b 100%);
+  --gold-gradient: linear-gradient(135deg, #92400e 0%, #b45309 55%, #d97706 100%);
   /* STEAM 跨域美感旗艦色彩 (Global Skill: teaching-portfolio-design-system) */
   --steam-blue: #2563eb;
   --steam-indigo: #4f46e5;
@@ -2700,11 +2700,19 @@ button {
 /* 成果筆數資訊欄 (Results Meta Info) */
 .results-meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: 0.55rem 0.75rem;
   margin-bottom: 1.25rem;
   font-size: 0.92rem;
   color: var(--text-muted);
+}
+
+.results-count {
+  min-width: 0;
+  flex: 1 1 auto;
+  line-height: 1.45;
 }
 
 .results-count b {
@@ -6293,7 +6301,7 @@ mark.highlight {
   font-size: 0.82rem;
   font-weight: 800;
   cursor: pointer;
-  transition: all 0.18s ease;
+  transition: transform 0.15s ease, border-color 0.15s ease;
   vertical-align: baseline;
 }
 
@@ -6649,7 +6657,7 @@ mark.highlight {
   cursor: pointer;
   opacity: 0.65;
   flex-shrink: 0;
-  transition: all 0.18s ease;
+  transition: transform 0.15s ease, border-color 0.15s ease;
 }
 
 .modal-filmstrip-thumb:hover,
@@ -7767,7 +7775,7 @@ input:focus-visible,
   white-space: nowrap;
   cursor: pointer;
   text-decoration: none;
-  transition: all 0.18s ease;
+  transition: transform 0.15s ease, border-color 0.15s ease;
 }
 
 .quick-jump-btn:hover {
@@ -8442,13 +8450,63 @@ button.quick-jump-btn.is-active:focus {
   .pdf-toolbar-actions::-webkit-scrollbar {
     display: none;
   }
+}
+
+@media (max-width: 1024px) {
   .pdf-toolbar-btn {
-    min-height: 36px !important;
-    padding: 0.35rem 0.65rem !important;
+    min-height: 38px !important;
+    min-width: 38px !important;
+    padding: 0.38rem 0.65rem !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
   }
   .pdf-mobile-open-btn {
-    min-height: 38px;
+    min-height: 40px !important;
+    display: inline-flex !important;
     align-items: center;
+    justify-content: center;
+  }
+  .sa-evidence-pill,
+  .ev-inline-pill,
+  .back-nav {
+    min-height: 38px !important;
+    display: inline-flex !important;
+    align-items: center;
+    padding: 0.32rem 0.68rem;
+  }
+  body.academic-page #publications a,
+  body.academic-page #honors > div:first-child a,
+  body.literary-page #mssr a,
+  body.literary-page #sustainability-nature > div:first-child a {
+    min-height: 38px !important;
+    display: inline-flex !important;
+    align-items: center;
+    padding: 0.25rem 0;
+  }
+  .dot-legend-title-link {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+.sa-album-actions button,
+.sa-album-actions a {
+  min-height: 40px !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-name-keep {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .lac-title {
+    white-space: normal !important;
+    line-height: 1.32;
   }
 }
 
@@ -8939,14 +8997,6 @@ button.quick-jump-btn.is-active:focus {
 }
 
 @media (max-width: 768px) {
-  .sa-evidence-pill,
-  .ev-inline-pill,
-  .back-nav {
-    min-height: 36px;
-    display: inline-flex;
-    align-items: center;
-    padding: 0.3rem 0.65rem;
-  }
   body.academic-page #publications a,
   body.literary-page #mssr a,
   body.literary-page #sustainability-nature > div:first-child a {

@@ -89,6 +89,9 @@ html, body {
   position: sticky;
   top: 0;
   z-index: 40;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   height: 58px;
   padding: 0 1.25rem;
   display: flex;
@@ -195,6 +198,10 @@ html, body {
    2. Main Stage Workspace (16:9 Scaled Canvas)
    ========================================================================== */
 .deck-main {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
   min-height: calc(100dvh - 58px);
   display: flex;
   flex-direction: column;
@@ -468,7 +475,8 @@ html, body {
   margin-right: 0.2rem;
 }
 
-.mobile-deck-tip {
+.mobile-deck-tip,
+.mobile-deck-tip-btn {
   display: none;
 }
 
@@ -561,13 +569,14 @@ html, body {
 .sl-footer {
   position: absolute;
   left: 56px;
-  right: 76px;
+  right: 88px;
   bottom: 16px;
   padding-top: 10px;
   border-top: 1px solid var(--rule);
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 18px;
   font-size: 13px;
   font-weight: 600;
   color: var(--muted);
@@ -1901,6 +1910,12 @@ body.is-immersive .exit-immersive-btn {
   .deck-controls,
   .link-strip {
     width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .link-strip {
+    flex-wrap: wrap;
+    justify-content: center;
   }
 }
 
@@ -1987,8 +2002,26 @@ body.is-immersive .exit-immersive-btn {
     font-weight: 700;
     color: var(--muted);
     text-align: center;
-    padding: 0.25rem 0.9rem 0;
+    padding: 0.15rem 0.9rem 0;
     line-height: 1.5;
+  }
+  .mobile-deck-tip-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 44px;
+    padding: 0.55rem 1.15rem;
+    margin: 0.15rem 0.75rem 0;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(135deg, var(--emerald), var(--accent));
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.86rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(37, 111, 232, 0.25);
   }
   /* Mobile Notes Bottom Sheet — Never Overlaps Sticky Top Toolbar */
   .notes-panel {

@@ -351,6 +351,7 @@
   notesClose?.addEventListener('click', () => setNotes(false));
 
   btnReading?.addEventListener('click', () => setReading(!readingOpen));
+  document.getElementById('btnMobileReadingTip')?.addEventListener('click', () => setReading(true));
   readingClose?.addEventListener('click', () => setReading(false));
 
   btnTheme?.addEventListener('click', toggleTheme);

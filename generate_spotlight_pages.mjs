@@ -593,15 +593,16 @@ function buildLearningMapSections(feat) {
       <h2><span>📑 折頁官方高畫質原檔典藏下載</span></h2>
       <div style="display: flex; flex-direction: column; gap: 0.75rem;">
         ${(feat.documents || []).map(d => {
-          const isPdf = d.type === 'pdf' || (d.path || '').toLowerCase().endsWith('.pdf');
+          const docUrl = d.path || d.localFile || d.onlineUrl || d.url || '';
+          const isPdf = d.type === 'pdf' || docUrl.toLowerCase().endsWith('.pdf');
           return `
           <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; padding: 0.85rem 1.25rem; background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px;">
             <span style="font-weight: 700; color: var(--text-main);">${isPdf ? '📄' : '📑'} ${escapeHtml(d.title)}</span>
-            <div style="display: flex; gap: 0.5rem;">
-              <button class="btn-primary" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;" onclick="window.openSpecialLightbox('${escapeHtml(d.title)}', '${d.path}', '${isPdf ? 'pdf' : 'image'}', '')">
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+              <button class="btn-primary" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;" onclick="window.openSpecialLightbox('${escapeHtml(d.title)}', '${docUrl}', '${isPdf ? 'pdf' : 'image'}', '')">
                 🔍 ${isPdf ? '線上預覽 PDF' : '高畫質預覽'}
               </button>
-              <a href="${d.path}" target="_blank" download class="btn-outline" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+              <a href="${docUrl}" target="_blank" rel="noopener noreferrer" download class="btn-outline" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
                 💾 下載原檔 &rarr;
               </a>
             </div>
@@ -664,7 +665,7 @@ function createPageHtml(feat) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
+  <link rel="stylesheet" href="css/styles.css?v=20261219">
   <style>
     .article-container {
       max-width: 1180px;
@@ -1073,15 +1074,16 @@ function createPageHtml(feat) {
           <h2><span>📑 相關獲獎證明與教案原件</span></h2>
           <div style="display: flex; flex-direction: column; gap: 0.75rem;">
             ${feat.documents.map(d => {
-              const isPdf = d.type === 'pdf' || (d.path || '').toLowerCase().endsWith('.pdf');
+              const docUrl = d.path || d.localFile || d.onlineUrl || d.url || '';
+              const isPdf = d.type === 'pdf' || docUrl.toLowerCase().endsWith('.pdf');
               return `
                 <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; padding: 0.85rem 1.25rem; background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px;">
                   <span style="font-weight: 700; color: var(--text-main);">📑 ${escapeHtml(d.title)}</span>
-                  <div style="display: flex; gap: 0.5rem;">
-                    <button class="btn-primary" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;" onclick="window.openSpecialLightbox('${escapeHtml(d.title)}', '${d.path}', '${isPdf ? 'pdf' : 'image'}', '')">
+                  <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <button class="btn-primary" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;" onclick="window.openSpecialLightbox('${escapeHtml(d.title)}', '${docUrl}', '${isPdf ? 'pdf' : 'image'}', '')">
                       🔍 線上預覽
                     </button>
-                    <a href="${d.path}" target="_blank" download class="btn-outline" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                    <a href="${docUrl}" target="_blank" rel="noopener noreferrer" download class="btn-outline" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
                       💾 下載原件 &rarr;
                     </a>
                   </div>

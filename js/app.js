@@ -424,8 +424,8 @@
             <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; padding: 0.65rem 0.9rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px;">
               <span style="font-size: 0.88rem; font-weight: 700; color: var(--text-main);">📄 ${escapeHtml(d.title)}</span>
               <div style="display: flex; gap: 0.5rem;">
-                <button class="btn-primary" style="padding: 0.35rem 0.8rem; font-size: 0.78rem;" onclick="window.previewSpotlightDoc('${escapeHtml(d.title)}', '${d.path}', '', 'pdf')">線上預覽 PDF</button>
-                <a href="${d.path}" download class="btn-outline" style="padding: 0.35rem 0.8rem; font-size: 0.78rem;">下載 PDF</a>
+                <button class="btn-primary" style="padding: 0.45rem 0.8rem; font-size: 0.78rem; min-height: 40px;" onclick="window.previewSpotlightDoc('${escapeHtml(d.title)}', '${d.path || d.localFile || ''}', '', 'pdf')">線上預覽 PDF</button>
+                <a href="${d.path || d.localFile || ''}" download class="btn-outline" style="padding: 0.45rem 0.8rem; font-size: 0.78rem; min-height: 40px;">下載 PDF</a>
               </div>
             </div>
           `).join('')}
@@ -542,8 +542,8 @@
             <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; padding: 0.75rem 1rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px;">
               <span style="font-size: 0.88rem; font-weight: 700; color: var(--text-main);">📄 ${escapeHtml(d.title)}</span>
               <div style="display: flex; gap: 0.5rem;">
-                <button class="btn-primary" style="padding: 0.35rem 0.8rem; font-size: 0.78rem;" onclick="window.previewSpotlightDoc('${escapeHtml(d.title)}', '${d.path}', '', 'pdf')">線上預覽</button>
-                <a href="${d.path}" download class="btn-outline" style="padding: 0.35rem 0.8rem; font-size: 0.78rem;">下載 PDF</a>
+                <button class="btn-primary" style="padding: 0.45rem 0.8rem; font-size: 0.78rem; min-height: 40px;" onclick="window.previewSpotlightDoc('${escapeHtml(d.title)}', '${d.path || d.localFile || ''}', '', 'pdf')">線上預覽</button>
+                <a href="${d.path || d.localFile || ''}" download class="btn-outline" style="padding: 0.45rem 0.8rem; font-size: 0.78rem; min-height: 40px;">下載 PDF</a>
               </div>
             </div>
           `).join('')}
@@ -1793,13 +1793,15 @@
       if (feat.documents && feat.documents.length > 0) {
         el.spModalDocsWrapper.style.display = 'block';
         el.spModalDocs.innerHTML = feat.documents.map(d => {
-          const isPdf = d.type === 'pdf' || (d.path || '').toLowerCase().endsWith('.pdf') || (d.onlineUrl || '').toLowerCase().includes('.pdf');
+          const isPdf = d.type === 'pdf' || ((d.path || d.localFile || '')).toLowerCase().endsWith('.pdf') || ((d.onlineUrl || d.url || '')).toLowerCase().includes('.pdf');
           const docIcon = isPdf ? '📄' : (d.title.includes('第一名') || d.title.includes('首獎') || d.title.includes('金獎') || d.title.includes('第三') ? '🏆' : '📜');
           const typeBadge = isPdf 
             ? `<span style="font-size: 0.75rem; background: rgba(59,130,246,0.15); color: #3b82f6; padding: 0.2rem 0.55rem; border-radius: 4px; font-weight: 700; border: 1px solid rgba(59,130,246,0.3);">📄 官方文件／教案 PDF</span>`
             : `<span style="font-size: 0.75rem; background: rgba(245,158,11,0.15); color: #f59e0b; padding: 0.2rem 0.55rem; border-radius: 4px; font-weight: 700; border: 1px solid rgba(245,158,11,0.3);">📜 官方獲獎證書/佐證</span>`;
           const btnLabel = isPdf ? '📄 預覽文件全文 &rarr;' : '🖼️ 檢視高清證書 &rarr;';
-          const downloadHref = d.path || d.onlineUrl;
+          const docPath = d.path || d.localFile || '';
+          const docOnline = d.onlineUrl || d.url || '';
+          const downloadHref = docPath || docOnline;
 
           return `
           <div class="spotlight-doc-item" style="display: flex; justify-content: space-between; align-items: center; padding: 0.85rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); gap: 0.75rem; flex-wrap: wrap;">
@@ -1811,7 +1813,7 @@
               </div>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
-              <button class="btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem; cursor: pointer; white-space: nowrap;" onclick="window.previewSpotlightDoc('${escapeHtml(d.title)}', '${d.path}', '${d.onlineUrl || ''}', '${isPdf ? 'pdf' : 'image'}')">
+              <button class="btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem; cursor: pointer; white-space: nowrap;" onclick="window.previewSpotlightDoc('${escapeHtml(d.title)}', '${docPath}', '${docOnline}', '${isPdf ? 'pdf' : 'image'}')">
                 ${btnLabel}
               </button>
               <a href="${downloadHref}" download="${escapeHtml(d.title)}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="padding: 0.45rem 0.75rem; font-size: 0.82rem; white-space: nowrap;" title="下載佐證原件">

@@ -6,7 +6,7 @@ const pillars = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/three_teaching_
 const features = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/special_features.json'), 'utf8'));
 const sustainability = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sustainability_award.json'), 'utf8'));
 
-const DECK_VERSION = '20261218';
+const DECK_VERSION = '20261219';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -197,7 +197,8 @@ ${slidesHtml}
       <span><kbd>F</kbd> 全螢幕</span>
       <span><kbd>Ctrl+P</kbd> 匯出 PDF</span>
     </div>
-    <p class="mobile-deck-tip">👆 左右滑動換頁 · 點上方「📖 閱讀」可大字細讀全 ${total} 頁</p>
+    <button type="button" id="btnMobileReadingTip" class="mobile-deck-tip-btn">📖 開啟大字閱讀模式（推薦手機・全 ${total} 頁）</button>
+    <p class="mobile-deck-tip">👆 亦可於上方舞台左右滑動換頁</p>
   </main>
 
   <div class="site-credit">
