@@ -70,6 +70,10 @@ html[data-deck-theme="dark"] {
   padding: 0;
 }
 
+img {
+  image-orientation: from-image;
+}
+
 html, body {
   min-height: 100dvh;
   font-family: var(--font-sans);

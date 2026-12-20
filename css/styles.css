@@ -304,6 +304,10 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+img {
+  image-orientation: from-image;
+}
+
 body {
   font-family: var(--font-sans);
   background-color: var(--bg-page);
@@ -2813,7 +2817,7 @@ button {
   border-radius: 4px;
   filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.5));
   transition: transform 0.35s cubic-bezier(0.2, 0, 0, 1);
-  image-rendering: -webkit-optimize-contrast;
+  image-rendering: auto;
   image-rendering: high-quality;
 }
 
@@ -3513,7 +3517,7 @@ button {
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.7);
   transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1);
   display: block;
-  image-rendering: -webkit-optimize-contrast;
+  image-rendering: auto;
   image-rendering: high-quality;
 }
 
@@ -4018,7 +4022,7 @@ button {
   height: 175px;
   object-fit: contain;
   background: #090d16;
-  image-rendering: -webkit-optimize-contrast;
+  image-rendering: auto;
   image-rendering: high-quality;
   transition: transform 0.3s ease;
 }
@@ -7071,7 +7075,7 @@ html, body {
 .bento-cover-img,
 .photo-viewer-img,
 .modal-filmstrip-thumb {
-  image-rendering: -webkit-optimize-contrast;
+  image-rendering: auto;
   image-rendering: high-quality;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
