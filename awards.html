@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261221e">
+  <link rel="stylesheet" href="css/styles.css?v=20261221k">
   <style>
     .awards-page-container {
       max-width: 1200px;
@@ -326,22 +326,36 @@
         font-size: 0.82rem;
         word-break: break-word;
       }
+      .awards-table-card .sa-awards-table thead th {
+        font-size: 0.78rem;
+        line-height: 1.3;
+        vertical-align: bottom;
+      }
+      .awards-table-card .sa-awards-table thead th:nth-child(1),
       html[data-theme="dark"] .awards-table-card .sa-awards-table td.awards-idx-cell,
       .awards-table-card .sa-awards-table td.awards-idx-cell {
-        width: 34px !important;
+        width: 36px !important;
+        white-space: nowrap;
       }
+      .awards-table-card .sa-awards-table thead th:nth-child(2),
       html[data-theme="dark"] .awards-table-card .sa-awards-table td.awards-year-cell,
       .awards-year-cell {
-        width: 84px !important;
+        width: 86px !important;
         white-space: normal !important;
       }
+      .awards-table-card .sa-awards-table thead th:nth-child(3) {
+        width: auto !important;
+      }
+      .awards-table-card .sa-awards-table thead th:nth-child(4),
       html[data-theme="dark"] .awards-table-card .sa-awards-table td.awards-org-cell,
       .awards-org-cell {
         min-width: 0 !important;
-        width: 21% !important;
+        width: 22% !important;
       }
+      .awards-table-card .sa-awards-table thead th:nth-child(5),
       .awards-ev-cell {
         width: 126px !important;
+        white-space: nowrap;
       }
       .awards-table-card .sa-evidence-pill {
         padding: 0.3rem 0.48rem;
@@ -385,16 +399,33 @@
         padding: 0.42rem 0.9rem;
       }
     }
+    @media (max-width: 640px) {
+      .awards-search-row {
+        gap: 0.55rem;
+      }
+      .awards-search-input {
+        flex: 1 1 100%;
+        width: 100%;
+        min-width: 100%;
+      }
+      .awards-status {
+        margin-right: auto;
+      }
+    }
     @media (max-width: 480px) {
       .awards-kpi-strip {
         grid-template-columns: 1fr 1fr;
         gap: 0.55rem;
       }
       .awards-kpi {
-        padding: 0.65rem 0.75rem;
+        padding: 0.65rem 0.6rem;
       }
       .awards-kpi-num {
         font-size: 1.3rem;
+      }
+      .awards-kpi-label {
+        font-size: 0.76rem;
+        line-height: 1.3;
       }
     }
   </style>

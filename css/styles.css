@@ -6405,10 +6405,8 @@ mark.highlight {
   font-size: 0.82rem;
   color: var(--text-muted);
   line-height: 1.55;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  display: block;
+  overflow: visible;
 }
 
 /* 93 SDGs Event Albums Grid */
@@ -8315,23 +8313,25 @@ button.quick-jump-btn.is-active:focus {
 }
 
 /* 4. Sports-Day Banner Unobstructed Photo & Spotlight Card Badge Clearance */
-@media (max-width: 640px) {
+@media (max-width: 900px) {
   .sfb-media-wrap {
     height: auto !important;
     display: flex;
     flex-direction: column;
   }
   .sfb-img {
-    height: 205px !important;
+    height: clamp(205px, 50vw, 390px) !important;
     object-position: center 48%;
   }
   .sfb-overlay {
     position: static !important;
     background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
-    padding: 1rem 1.05rem !important;
+    padding: 1.05rem 1.15rem !important;
   }
   .sfb-desc {
-    -webkit-line-clamp: 3;
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: unset;
   }
 }
 
@@ -9015,10 +9015,10 @@ button.quick-jump-btn.is-active:focus {
 
 /* [M4] Universal Minimum Touch Targets (>=38px-40px) Across All Pages */
 .modal-close-btn {
-  min-width: 38px !important;
-  min-height: 38px !important;
-  width: 38px !important;
-  height: 38px !important;
+  min-width: 42px !important;
+  min-height: 42px !important;
+  width: 42px !important;
+  height: 42px !important;
 }
 
 .brand-wrapper,
@@ -9951,7 +9951,7 @@ footer,
 .cv-block-awards h4 a {
   display: inline-flex;
   align-items: center;
-  min-height: 36px;
+  min-height: 40px;
 }
 
 /* ==========================================================================
