@@ -1564,7 +1564,11 @@
     const docs = (sa.awardInfo && sa.awardInfo.officialDocs) || [];
     el.saPanelsContainer.innerHTML = `
       <div class="sa-docs-grid">
-        ${docs.map(doc => `
+        ${docs.map(doc => {
+          const docHref = doc.localFile.startsWith('downloads/sustainability_award/') && !doc.localFile.includes('00_')
+            ? `${doc.localFile}?v=20261029`
+            : doc.localFile;
+          return `
           <article class="sa-doc-card">
             <div>
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.65rem;">
@@ -1579,18 +1583,19 @@
               </p>
             </div>
             <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; padding-top: 0.5rem; border-top: 1px solid var(--border);">
-              <button class="btn-primary" style="flex: 1; justify-content: center; background: var(--sust-emerald); border: none; font-size: 0.82rem; padding: 0.5rem 0.85rem;" onclick="window.previewSpotlightDoc('${escapeHtml(doc.title)}', '${doc.localFile}', '', 'pdf')">
+              <button class="btn-primary" style="flex: 1; justify-content: center; background: var(--sust-emerald); border: none; font-size: 0.82rem; padding: 0.5rem 0.85rem;" onclick="window.previewSpotlightDoc('${escapeHtml(doc.title)}', '${docHref}', '', 'pdf')">
                 🔍 線上預覽 PDF
               </button>
-              <a href="${doc.localFile}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="font-size: 0.82rem; padding: 0.5rem 0.75rem;">
+              <a href="${docHref}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="font-size: 0.82rem; padding: 0.5rem 0.75rem;">
                 ↗ 新分頁
               </a>
-              <a href="${doc.localFile}" download class="btn-outline" style="font-size: 0.82rem; padding: 0.5rem 0.75rem;">
+              <a href="${docHref}" download class="btn-outline" style="font-size: 0.82rem; padding: 0.5rem 0.75rem;">
                 💾 下載
               </a>
             </div>
           </article>
-        `).join('')}
+        `;
+        }).join('')}
       </div>
     `;
   }
