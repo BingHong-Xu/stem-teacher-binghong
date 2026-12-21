@@ -586,7 +586,7 @@ ${googleSitesExtraCss}
     </div>
 
     <!-- 7 大旗艦策展專題預覽封面圖 (運動會草坪師生大合影) -->
-    <div class="spotlight-featured-banner" onclick="window.previewSpotlightDoc('【7大旗艦策展封面】運動會草坪師生大合影（永貞六甲身穿專屬 SDGs 戰袍榮耀綻放）', 'downloads/feature_photos/stream_sports_day_lawn_group.jpg', '', 'image')" title="點擊放大檢視大合影原圖" role="button" tabindex="0">
+    <div class="spotlight-featured-banner" onclick="window.previewSpotlightDoc('【佐證 1-17】永貞國小校慶運動會拔河決賽：全班身穿右臂印有 SDGs 彩色輪環專屬班服全力奮戰', 'downloads/sustainability_award/evidence_imgs/image27.jpeg', '', 'image')" title="點擊放大檢視原圖" role="button" tabindex="0">
       <div class="sfb-media-wrap">
         <img src="${streamBannerBase64}" alt="STREAM 跨域與永續教育創新 · 運動會草坪師生大合影" class="sfb-img" referrerpolicy="no-referrer">
         <div class="sfb-overlay">
