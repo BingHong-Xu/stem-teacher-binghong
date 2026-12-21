@@ -1147,7 +1147,7 @@
       { path: pObj.suit || 'downloads/sustainability_award/portrait_awardee.jpg', title: '徐秉鴻老師｜2026 台灣傑出永續教育人物獎 人物專輯專屬形象照' },
       { path: pObj.teaching || 'downloads/sustainability_award/portrait_teaching.jpg', title: '獲獎教師教學實況照（帶領學童進行 STREAM 跨域實作）' },
       { path: pObj.award || 'downloads/sustainability_award/portrait_award.jpg', title: '獲獎教師榮耀紀實照（全國科學探究競賽金獎頒獎典禮）' },
-      { path: pObj.id || 'downloads/sustainability_award/portrait_id.jpg', title: '獲獎教師科普走讀照（帶領學童參與國科會臺灣科普環島列車）' }
+      { path: pObj.id || 'downloads/sustainability_award/portrait_id.jpg', title: '獲獎教師科普走讀照（帶領學童參與國科會臺灣科普環島列車（帶班導師：徐秉鴻｜統籌規劃：教學組長 駱儀芳老師與行政同仁協助））' }
     ];
     const activePhoto = portraits[saState.activePortraitIdx] || portraits[0];
     const pf = info.profileFeature || null;

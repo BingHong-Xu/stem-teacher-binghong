@@ -35,7 +35,7 @@ function buildSustainabilityExtraSections(sa) {
     { path: pObj.suit || 'downloads/sustainability_award/portrait_awardee.jpg', title: '徐秉鴻老師｜2026 台灣傑出永續教育人物獎 人物專輯專屬形象照', desc: '榮獲「2026 台灣傑出永續教育人物獎」（國民小學組），秉持「永續教育成於生命覺察，優質教育始於不落一人」教育信念' },
     { path: pObj.teaching || 'downloads/sustainability_award/portrait_teaching.jpg', title: '獲獎教師教學實況照（帶領學童進行 STREAM 跨域實作）', desc: '於永貞國小教室帶領學童進行 STREAM 跨域實作與班級說書歷程' },
     { path: pObj.award || 'downloads/sustainability_award/portrait_award.jpg', title: '獲獎教師榮耀紀實照（全國科學探究競賽金獎頒獎典禮）', desc: '指導學生榮獲全國科學探究競賽第一名（金獎）完整頒獎典禮合照' },
-    { path: pObj.id || 'downloads/sustainability_award/portrait_id.jpg', title: '獲獎教師科普走讀照（國科會臺灣科普環島列車師生合影）', desc: '帶領全班身穿 SDGs 班服參與國科會臺灣科普環島列車跨域走讀' }
+    { path: pObj.id || 'downloads/sustainability_award/portrait_id.jpg', title: '獲獎教師科普走讀照（國科會臺灣科普環島列車師生合影）', desc: '帶領全班身穿 SDGs 班服參與國科會臺灣科普環島列車跨域走讀（帶班導師：徐秉鴻｜統籌規劃：教學組長 駱儀芳老師與行政同仁協助）' }
   ];
   const dims = sa.dimensions || [];
   const awards = sa.awards17 || [];
@@ -294,7 +294,7 @@ function buildLearningMapSections(feat) {
         '<strong>全校校慶運動會</strong>：拔河與趣味競賽雙奪「冠軍」雙冠王、大隊接力與躲避球「亞軍」',
         '<strong>全班 17 位學童身穿 SDGs 戰袍</strong>（含<strong>陳姵蓉</strong>等全員）：榮獲苗栗縣長盃與理事長盃樂樂棒球錦標賽全縣「亞軍、季軍」（指導老師：班導師徐秉鴻｜總教練：呂建明老師）',
         '<strong>高靖芸、白羽菲、黃祈恩</strong>：出戰全國小學籃球錦標賽女子乙組勇奪「全國亞軍」',
-        '<strong>黃祈恩</strong>：榮膺全國小學籃球錦標賽「最佳球員」'
+        '<strong>黃祈恩</strong>：榮膺全國小學籃球錦標賽「最佳球員」（帶班導師：徐秉鴻｜總教練：陳欣宏體育老師）'
       ]
     },
     {
@@ -327,9 +327,9 @@ function buildLearningMapSections(feat) {
       focus: '投入國際交流、雙語、藝術深耕課程',
       sdgs: ['SDG 5 性別平權', 'SDG 17 多元夥伴關係'],
       honors: [
-        '英語歌曲、簡報、舞蹈多元展能競賽榮獲「優等」',
-        '國際視訊交流展演 APT 與直笛（校本特色交流）',
-        '<strong>饒恩慈、李姷君</strong>：獲全國音樂比賽陶笛重奏「優等」',
+        '英語歌曲、簡報、舞蹈多元展能競賽榮獲「優等」（帶班導師：徐秉鴻｜統籌規劃：英文老師兼教學組長 駱儀芳老師）',
+        '國際視訊交流展演 APT 與直笛（校本特色交流｜音樂指導：高淑貞老師、帶班導師：徐秉鴻）',
+        '<strong>饒恩慈、李姷君</strong>：獲全國音樂比賽陶笛重奏「優等」（帶班導師：徐秉鴻｜音樂指導：高淑貞老師）',
         '烏克麗麗與雙語課程體驗'
       ]
     },
@@ -348,7 +348,7 @@ function buildLearningMapSections(feat) {
         '中華民國心理衛生協會「SEL 心理韌性桌布」深度體驗',
         '苗栗縣生命教育教案徵選「雙篇優等」',
         '識字金銀島自主學習獎（113-114學年度學習島嶼自主學習）',
-        '<strong>Cool English 自主簡報競賽獲獎</strong>：饒恩慈榮獲「佳作」、白羽菲榮獲「獎品」；高靖芸、吳丞諺、楊雅閑、陳奕安、林庭羽、林莛栩入選自主簡報發表'
+        '<strong>Cool English 自主簡報競賽獲獎</strong>：饒恩慈榮獲「佳作」、白羽菲榮獲「獎品」；高靖芸、吳丞諺、楊雅閑、陳奕安、林庭羽、林莛栩入選自主簡報發表（帶班導師：徐秉鴻｜統籌規劃：英文老師兼教學組長 駱儀芳老師）'
       ]
     },
     {
@@ -363,7 +363,7 @@ function buildLearningMapSections(feat) {
       focus: '參與科普列車與科學探究競賽',
       sdgs: ['SDG 12 責任消費', 'SDG 13 氣候行動', 'SDG 15 陸域生態'],
       honors: [
-        '參加國家科學及技術委員會「科普環島列車」（進駐苗栗站擔任科學關主）',
+        '參加國家科學及技術委員會「科普環島列車」（進駐苗栗站擔任科學關主｜帶班導師：徐秉鴻｜統籌規劃：教學組長 駱儀芳老師與行政同仁協助）',
         '<strong>李姷君</strong>：入選環境知識競賽苗栗山城「環保大使」',
         '<strong>高靖芸、白羽菲</strong>：探究專題作品《竹節蟲黃二的生命奇蹟》入選「全國科學探究競賽」'
       ]
@@ -371,7 +371,7 @@ function buildLearningMapSections(feat) {
   ];
 
   const highlights = [
-    { icon: '🎵', title: '英語歌曲簡報展能競賽', grade: '全縣優等', desc: '全班投入雙語與英語歌曲展能，展現自信口語與肢體表達' },
+    { icon: '🎵', title: '英語歌曲簡報展能競賽', grade: '全縣優等', desc: '全班投入雙語與英語歌曲展能，展現自信口語與肢體表達（帶班導師：徐秉鴻｜統籌規劃：英文老師兼教學組長 駱儀芳老師）' },
     { icon: '🏆', title: '運動會拔河、趣味競賽', grade: '全校冠軍', desc: '班級高度向心力，大隊接力與班際躲避球亦獲全校雙亞軍' },
     { icon: '📚', title: '高年級書籍借閱冊數', grade: '三連霸', desc: '深耕身教式晨讀 MSSR 與自主閱讀，借閱量居全校高年級之冠' },
     { icon: '🏝️', title: '識字金銀島適性學習平台', grade: '自主學習獎', desc: '高師大與國教署適性評估平台，全班自主線上識字學習成效卓越' },
@@ -391,14 +391,14 @@ function buildLearningMapSections(feat) {
       title: '熱血競技與團隊協行',
       color: '#dc2626',
       tags: ['肢體動覺智能', '人際智能'],
-      desc: '拔河趣味競賽雙冠、縣長盃/理事長盃樂樂棒雙亞軍（指導老師：班導師徐秉鴻｜總教練：呂建明老師）、全國小學女籃亞軍與最佳球員，落實多肉公益義賣與全校模範生典範。'
+      desc: '拔河趣味競賽雙冠、縣長盃/理事長盃樂樂棒雙亞軍（指導老師：班導師徐秉鴻｜總教練：呂建明老師）、全國小學女籃亞軍與最佳球員（帶班導師：徐秉鴻｜總教練：陳欣宏體育老師），落實多肉公益義賣與全校模範生典範。'
     },
     {
       icon: '🌿',
       title: '內在涵養與永續共榮',
       color: '#059669',
       tags: ['音樂智能', '內省智能', '自然智能'],
-      desc: '陶笛重奏優等、國際雙語視訊展演、SEL心理韌性生命教育、科普環島列車關主與全國科學探究競賽入選。'
+      desc: '陶笛重奏優等（帶班導師：徐秉鴻｜音樂指導：高淑貞老師）、國際雙語視訊展演、SEL心理韌性生命教育、科普環島列車關主（帶班導師：徐秉鴻｜統籌規劃：教學組長 駱儀芳老師與行政同仁協助）與全國科學探究競賽入選。'
     }
   ];
 

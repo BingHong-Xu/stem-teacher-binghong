@@ -625,13 +625,13 @@ function buildPillarDeck(p) {
                   </div>
                   <div class="sl-story-card c3">
                     <h4>🚂 2025 臺灣科普環島列車</h4>
-                    <p>與學校行政共同帶領學生參與國科會 2025 科普環島列車（大甲站），在動手實作中將科學玩進生活。</p>
+                    <p>由教學組長駱儀芳老師統籌規劃並獲行政同仁協助，徐秉鴻老師以班導師身分帶班參與國科會 2025 科普環島列車（大甲站），在動手實作中將科學玩進生活。</p>
                   </div>
                 </div>
                 <div class="sl-gallery-3">
                   ${renderPhotoCard({ url: 'downloads/feature_photos/20250225_132246.jpg', caption: '🌊 高美濕地木棧道踏查：近距離觀察潮間帶生態' }, { objectPosition: 'center 35%' })}
                   ${renderPhotoCard({ url: 'downloads/feature_photos/20240927_151113.jpg', caption: '🧡 班級教師節溫馨合影：不落一人的正向共學氛圍' }, { objectPosition: 'center 30%' })}
-                  ${renderPhotoCard({ url: 'downloads/feature_photos/IMG_3306_Original.jpg', caption: '🚂 2025 臺灣科普環島列車（大甲站）全班合影' }, { objectPosition: 'center 30%' })}
+                  ${renderPhotoCard({ url: 'downloads/feature_photos/IMG_3306_Original.jpg', caption: '🚂 2025 臺灣科普環島列車（大甲站）全班合影（帶班導師：徐秉鴻｜統籌規劃：教學組長 駱儀芳老師與行政同仁協助）' }, { objectPosition: 'center 30%' })}
                 </div>
               </div>
               <div class="sl-footer">
@@ -643,7 +643,7 @@ function buildPillarDeck(p) {
       section: '永續行動現場紀實',
       title: '走出校園與班級共好：高美濕地、溫馨共學與科普列車',
       summary: '呈現高美濕地木棧道生態踏查、班級溫馨教師節共學合影與國科會 2025 臺灣科普環島列車（大甲站）。',
-      readingText: '從臺中高美濕地木棧道潮間帶生態考察、凝聚班級歸屬感與不落一人信念的溫馨師生共學，到與學校行政共同帶領學生參與國科會 2025 臺灣科普環島列車（大甲站），讓永續行動深植生活並走出教室。',
+      readingText: '從臺中高美濕地木棧道潮間帶生態考察、凝聚班級歸屬感與不落一人信念的溫馨師生共學，到由教學組長駱儀芳老師統籌規劃並獲行政同仁協助、徐秉鴻老師以班導師身分帶班參與國科會 2025 臺灣科普環島列車（大甲站），讓永續行動深植生活並走出教室。',
       notes: '此頁三幅橫幅實景完整呈現永續教育「走進自然場域、厚植班級凝聚力、連結國家級科普盛會」的三維度實踐。',
       links: [{ label: '🗺️ 開啟永續學習地圖簡報 ↗', url: 'slides-special-learning_map.html' }]
     });
@@ -1253,7 +1253,7 @@ function buildSpotlightDeck(feat) {
               <div class="sl-gallery-3">
                 ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image28.jpeg', caption: '🌵 多肉溫室照護、愛心市集義賣與客家電視台專題採訪' })}
                 ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image31.jpeg', caption: '🌊 全班穿 SDGs 班服實地考察高美濕地與離岸風電' })}
-                ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image78.jpeg', caption: '🚂 與學校行政共同帶領學生參與國科會 2025 科普環島列車' })}
+                ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image78.jpeg', caption: '🚂 2025 臺灣科普環島列車（帶班導師：徐秉鴻｜統籌規劃：教學組長 駱儀芳老師與行政同仁協助）' })}
               </div>
               <div class="sl-footer">
                 <span>對應專頁：special-sustainability.html（可點選 99 項編號佐證原圖）</span>
@@ -1569,7 +1569,7 @@ function buildSpotlightDeck(feat) {
               <div class="sl-gallery-3">
                 ${renderPhotoCard({ url: 'downloads/sustainability_award/portrait_teaching.jpg', caption: '📖 永貞六甲教室實況：班級說書與自主閱讀交流' })}
                 ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image27.jpeg', caption: '🏆 全班身著 SDGs 班服齊心拼戰勇奪校慶拔河冠軍' })}
-                ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image78.jpeg', caption: '🚂 與學校行政共同帶領學生參與國科會 2025 科普環島列車' })}
+                ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image78.jpeg', caption: '🚂 2025 臺灣科普環島列車（帶班導師：徐秉鴻｜統籌規劃：教學組長 駱儀芳老師與行政同仁協助）' })}
               </div>
               <div class="sl-footer">
                 <span>對應專頁：special-learning_map.html</span>
