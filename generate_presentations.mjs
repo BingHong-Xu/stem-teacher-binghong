@@ -384,7 +384,7 @@ function buildPillarDeck(p) {
     readingText: hlBot.map((h, i) => `0${i + 4} ${h.title}\n${h.desc}`).join('\n\n'),
     notes: `此頁接續展現【${p.title}】專區在跨界整合、公眾倡議、獲獎肯定與學術研究層面的延伸影響力。`,
     links: [
-      { label: '🗂️ 檢索 1,205 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,204 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
@@ -887,7 +887,7 @@ function buildPillarDeck(p) {
   });
   closingCards.push({
     title: `🏠 返回「四大核心專區」主站區塊`,
-    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,205 筆成果檢索庫',
+    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,204 筆成果檢索庫',
     url: 'index.html#teaching-three-pillars',
     go: '返回專區 ↗',
     external: false
@@ -936,7 +936,7 @@ function buildPillarDeck(p) {
     links: [
       { label: '🏠 返回四大核心專區', url: 'index.html#teaching-three-pillars' },
       { label: '🎬 18 頁全站總簡報 ↗', url: 'slides.html' },
-      { label: '🗂️ 檢索 1,205 筆成果庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,204 筆成果庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
@@ -1586,7 +1586,7 @@ function buildSpotlightDeck(feat) {
     });
   } else if (feat.id === 'succulent') {
     addSlide(`
-          <section class="deck-slide" data-section="以植療心現場實景" data-title="多肉溫室照護、教室探究與 115 生命教育教案優等獎狀">
+          <section class="deck-slide" data-section="多肉課程現場實景" data-title="多肉溫室照護、教室探究與 115 生命教育教案優等獎狀">
             <div class="sl-pad">
               <div class="sl-head">
                 <div>
@@ -1621,7 +1621,7 @@ function buildSpotlightDeck(feat) {
               </div>
             </div>
           </section>`, {
-      section: '以植療心現場實景',
+      section: '多肉課程現場實景',
       title: '以植為鏡：多肉溫室實景 × 生命教育教案優等',
       summary: '左方展現多肉溫室客家電視台採訪全貌，右方完整展示 115 生命教育教案優等獎狀。',
       readingText: '透過「以植為鏡、以智辨真、以藝養韌、以行傳愛」四階段 SEL 模組，榮獲 2026 全國科學探究競賽教師組銅獎、苗栗縣跨領域教案首獎與 115 生命教育教案優等。',
@@ -1648,7 +1648,7 @@ function buildSpotlightDeck(feat) {
                 ${sucGallery.map(ph => renderPhotoCard(ph)).join('')}
               </div>
               <div class="sl-footer">
-                <span>同步典藏：苗栗縣跨領域首獎教案與 2026 永續台灣創意教案全文</span>
+                <span>同步典藏：苗栗縣跨領域首獎教案與全國科探教師組決賽簡報</span>
                 <span>對應專頁：special-succulent.html</span>
               </div>
             </div>

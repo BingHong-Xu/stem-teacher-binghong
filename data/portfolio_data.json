@@ -9,7 +9,7 @@
     "localBackground": "downloads/site_assets/background.jpg",
     "totalWishes": 184,
     "totalSections": 27,
-    "totalItems": 1205
+    "totalItems": 1204
   },
   "categories": [
     {
@@ -633,33 +633,6 @@
         "SDG 12",
         "SDG 15",
         "SDG 17"
-      ]
-    },
-    {
-      "id": 4100000011,
-      "headline": "【永續教案】以植療心、以藝養韌的「嚐(常)、肉(樂)」之道——2026 永續台灣創意教案（16 節完整課程設計）",
-      "title": "【永續教案】以植療心、以藝養韌的「嚐(常)、肉(樂)」之道——2026 永續台灣創意教案（16 節完整課程設計）",
-      "body": "<p><strong>教案名稱：</strong>《以植療心、以藝養韌的「嚐(常)、肉(樂)」之道》（2026 永續台灣創意教案徵件國小組完整 16 節課程方案）</p>\n<p><strong>核心理念：</strong>結合多肉植物抗旱生態觀察（SDG 15）、社會情緒韌性覺察（SDG 3）、跨領域藝術盆器彩繪與校慶公益愛心義賣（SDG 1、SDG 12），建構扎根在地且具共善行動力的校本永續課程。</p>",
-      "sectionId": 334514050,
-      "sectionTitle": "課程設計著作",
-      "categoryId": "research",
-      "categoryName": "學術著作與課程設計",
-      "mediaType": "pdf",
-      "fileUrl": "downloads/attachments/4100000011_2026永續台灣創意教案_以植療心以藝養韌.pdf",
-      "localFile": "downloads/attachments/4100000011_2026永續台灣創意教案_以植療心以藝養韌.pdf",
-      "previewImage": "downloads/attachments/4100000011_2026永續台灣創意教案_以植療心以藝養韌_cover.jpg",
-      "extension": "pdf",
-      "fileSize": 1986352,
-      "createdAt": "2026-09-27T09:00:00.000Z",
-      "updatedAt": "2026-12-12T09:00:00.000Z",
-      "isPinned": false,
-      "status": "downloaded",
-      "fileName": "4100000011_2026永續台灣創意教案_以植療心以藝養韌.pdf",
-      "sdgs": [
-        "SDG 3",
-        "SDG 4",
-        "SDG 12",
-        "SDG 15"
       ]
     },
     {
@@ -33669,7 +33642,7 @@
       "categoryId": "curriculum",
       "categoryName": "創新教學與課程設計",
       "headline": "【決賽】T0011_「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究.pdf（2026全國科學探究競賽教師組決賽簡報）",
-      "body": "<p><strong>🌵 【決賽】T0011_「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究</strong></p><ul><li><strong>所屬專區：</strong>STREAM 議題融入永貞校本多肉植物課程之探究與社會情緒學習 (SEL)｜以植療心、以藝養韌的「嚐(常)、肉(樂)」之道</li><li><strong>教案設計與指導：</strong>苗栗縣頭份市永貞國小 徐秉鴻老師、國立高雄師範大學 陳慈怡老師｜指導老師：彭仁星主任</li><li><strong>檔案路徑：</strong><code>downloads/attachments/【決賽】T0011_「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究.pdf</code></li></ul>",
+      "body": "<p><strong>🌵 【決賽】T0011_「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究</strong></p><ul><li><strong>所屬專區：</strong>STREAM 議題融入永貞校本多肉植物課程之探究與社會情緒學習 (SEL)</li><li><strong>教案設計與指導：</strong>苗栗縣頭份市永貞國小 徐秉鴻老師、國立高雄師範大學 陳慈怡老師｜指導老師：彭仁星主任</li><li><strong>檔案路徑：</strong><code>downloads/attachments/【決賽】T0011_「嚐」試多「肉」的「常樂」之道—STREAM議題融入校本課程之探究.pdf</code></li></ul>",
       "createdAt": "2026-06-20T08:00:00.000Z",
       "isPinned": true,
       "mediaType": "pdf",
