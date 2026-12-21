@@ -524,7 +524,7 @@ function buildPillarDeck(p) {
                 <div>
                   <div class="sl-eyebrow gold">CONFERENCES &amp; ADAPTIVE LITERACY RESEARCH</div>
                   <h2 class="sl-title">從讀到寫實踐家 ×「識字金銀島」國際研討會發表</h2>
-                  <p class="sl-sub">以國教署第四～七期識字評估計畫為實證基礎，連結第一線晨讀聊書與學術實證發表</p>
+                  <p class="sl-sub">以國教署第四～六期識字評估計畫為實證基礎，連結第一線晨讀聊書與學術實證發表</p>
                 </div>
                 <span class="sl-tag-pill">📖 2026 明日閱讀典範學校</span>
               </div>

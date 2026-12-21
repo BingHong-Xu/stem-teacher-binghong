@@ -757,7 +757,7 @@ ${googleSitesExtraCss}
           <ul class="cv-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 0.65rem;">
             <li><strong>國科會專題研究計畫</strong>：培養師資生閱讀理解素養的課程規劃與教學模組之實踐研究（高師大 方金雅教授主持）</li>
             <li><strong>教育部精進師培計畫</strong>：持續融入學習評量與實地學習的師培課程「閱讀理解策略」之教學與實踐（高師大 方金雅教授主持）</li>
-            <li><strong>國教署委託研發計畫</strong>：國民中小學學生識字能力評估第四、五、六、七期計畫（高師大 方金雅教授主持）</li>
+            <li><strong>國教署委託研發計畫</strong>：國民中小學學生識字能力評估第四、五、六期計畫（高師大 方金雅教授主持）</li>
             <li><strong>教育部跨域美感計畫</strong>：跨領域美感教育卓越領航計畫 115學年度標竿學校、114學年度種子學校（團隊聯絡人：徐秉鴻教師）</li>
             <li><strong>教育部高教深耕計畫</strong>：高師大理學院「里山與里海的生態對話」＆ PBL 創新教學「環境教育課程設計研究」（蔡執仲教授主持）</li>
             <li><strong>國科會科普推廣活動</strong>：2025 臺灣科普環島列車（帶班導師：徐秉鴻｜統籌規劃：教學組長 駱儀芳老師與行政同仁協助）</li>
