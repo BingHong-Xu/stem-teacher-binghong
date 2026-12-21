@@ -472,13 +472,13 @@ ${googleSitesExtraCss}
         <div class="hero-dot-legend">
           <div class="dot-legend-header">
             <span class="dot-legend-title">
-              🎨 欄位色彩取材自國教署與高師大閱讀評量與教學研究中心研發之<a href="https://pair-learn.nknu.edu.tw/" target="_blank" rel="noopener noreferrer" class="dot-legend-title-link" title="前往國教署與高師大閱讀評量與教學研究中心「識字金銀島」官方平台">「識字金銀島」↗</a>十二色點指標體系：
+              🎨 欄位色彩取材自國教署與高師大閱讀評量與教學研究中心研發之<a href="https://pair-nknu.k12ea.gov.tw/" target="_blank" rel="noopener noreferrer" class="dot-legend-title-link" title="前往國教署與高師大閱讀評量與教學研究中心「識字金銀島」官方平台">「識字金銀島」↗</a>十二色點指標體系：
             </span>
             <div class="dot-legend-actions">
               <button type="button" class="dot-legend-guide-btn" onclick="window.openLiteracyModal('white')" title="開啟十二色點完整指標對照表與適性閱讀學習地圖">
                 📊 十二色點互動對照表
               </button>
-              <a href="https://pair-learn.nknu.edu.tw/" target="_blank" rel="noopener noreferrer" class="dot-legend-ext-pill" title="前往國教署與高師大閱讀評量與教學研究中心「識字金銀島」官方測驗與自主學習平台">
+              <a href="https://pair-nknu.k12ea.gov.tw/" target="_blank" rel="noopener noreferrer" class="dot-legend-ext-pill" title="前往國教署與高師大閱讀評量與教學研究中心「識字金銀島」官方測驗與自主學習平台">
                 <span>🏝️ 識字金銀島官網 ↗</span>
               </a>
             </div>
@@ -1001,7 +1001,7 @@ ${googleSitesExtraCss}
           <span>🎓 國立高雄師範大學閱讀評量與教學研究中心 (PAIR)</span>
         </div>
         <div style="display: flex; gap: 0.5rem;">
-          <a href="https://pair-learn.nknu.edu.tw/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
+          <a href="https://pair-nknu.k12ea.gov.tw/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 0.45rem 0.95rem; font-size: 0.82rem;">
             🏝️ 開啟識字金銀島官方平台 ↗
           </a>
           <button class="btn-outline" style="padding: 0.45rem 0.85rem; font-size: 0.82rem;" onclick="window.closeLiteracyModal()">關閉</button>
@@ -1597,7 +1597,7 @@ ${googleSitesExtraCss}
         '  <p class="lac-xu-text">' + escapeHtml(dot.xuTeaching) + '</p>',
         '</div>',
         '<div class="lac-actions">',
-        '  <a href="https://pair-learn.nknu.edu.tw/" target="_blank" rel="noopener noreferrer" class="lac-btn-ext" title="前往國教署與高師大閱讀評量與教學研究中心「識字金銀島」平台進行測驗或自主學習">',
+        '  <a href="https://pair-nknu.k12ea.gov.tw/" target="_blank" rel="noopener noreferrer" class="lac-btn-ext" title="前往國教署與高師大閱讀評量與教學研究中心「識字金銀島」平台進行測驗或自主學習">',
         '    <span>🏝️ 前往「識字金銀島」官方平台 (高師大 PAIR 中心) ↗</span>',
         '  </a>',
         '  <button type="button" class="lac-btn-search" onclick="window.filterLiteracyFromModal(\'' + dot.searchKeyword + '\')" title="關閉視窗並在成果庫中自動檢索相關成果">',

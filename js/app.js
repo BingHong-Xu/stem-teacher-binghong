@@ -1048,7 +1048,7 @@
       </div>
 
       <div class="lac-actions">
-        <a href="https://pair-learn.nknu.edu.tw/" target="_blank" rel="noopener noreferrer" class="lac-btn-ext" title="前往國教署與高師大閱讀評量與教學研究中心「識字金銀島」平台進行測驗或自主學習">
+        <a href="https://pair-nknu.k12ea.gov.tw/" target="_blank" rel="noopener noreferrer" class="lac-btn-ext" title="前往國教署與高師大閱讀評量與教學研究中心「識字金銀島」平台進行測驗或自主學習">
           <span>🏝️ 前往「識字金銀島」官方平台 (高師大 PAIR 中心) ↗</span>
         </a>
         <button type="button" class="lac-btn-search" onclick="window.filterLiteracyFromModal('${dot.searchKeyword}')" title="關閉視窗並在成果庫中自動檢索「${dot.searchKeyword}」相關成果">

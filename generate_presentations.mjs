@@ -869,7 +869,7 @@ function buildPillarDeck(p) {
       notes: '結合大學學術輔導、班級晨讀日常與全國認證三大環節，展現閱讀推動的扎實深度。',
       links: [
         { label: '📖 開啟閱讀深耕專題簡報 ↗', url: 'slides-special-reading.html' },
-        { label: '🏝️ 識字金銀島官方平台 ↗', url: 'https://pair-learn.nknu.edu.tw/' }
+        { label: '🏝️ 識字金銀島官方平台 ↗', url: 'https://pair-nknu.k12ea.gov.tw/' }
       ]
     });
   }
