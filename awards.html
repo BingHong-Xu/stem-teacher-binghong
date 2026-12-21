@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261220">
+  <link rel="stylesheet" href="css/styles.css?v=20261221e">
   <style>
     .awards-page-container {
       max-width: 1200px;
@@ -42,9 +42,15 @@
       display: inline-flex;
       align-items: center;
       gap: 0.45rem;
+      min-height: 40px;
       font-weight: 700;
       color: var(--primary);
       font-size: 0.92rem;
+    }
+    .awards-back-row .btn-outline {
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
     }
     .awards-hero {
       background: linear-gradient(135deg, rgba(15, 23, 42, 0.96) 0%, rgba(16, 40, 44, 0.95) 55%, rgba(20, 35, 58, 0.96) 100%);
@@ -302,6 +308,48 @@
       color: var(--text-muted);
       font-size: 0.95rem;
     }
+    @media (max-width: 960px) and (min-width: 641px) {
+      .awards-page-container {
+        padding: 0 1rem;
+      }
+      .awards-table-card {
+        padding: 0.85rem;
+      }
+      .awards-table-card .sa-awards-table {
+        min-width: 0 !important;
+        width: 100% !important;
+        table-layout: fixed;
+      }
+      .awards-table-card .sa-awards-table th,
+      .awards-table-card .sa-awards-table td {
+        padding: 0.6rem 0.4rem;
+        font-size: 0.82rem;
+        word-break: break-word;
+      }
+      html[data-theme="dark"] .awards-table-card .sa-awards-table td.awards-idx-cell,
+      .awards-table-card .sa-awards-table td.awards-idx-cell {
+        width: 34px !important;
+      }
+      html[data-theme="dark"] .awards-table-card .sa-awards-table td.awards-year-cell,
+      .awards-year-cell {
+        width: 84px !important;
+        white-space: normal !important;
+      }
+      html[data-theme="dark"] .awards-table-card .sa-awards-table td.awards-org-cell,
+      .awards-org-cell {
+        min-width: 0 !important;
+        width: 21% !important;
+      }
+      .awards-ev-cell {
+        width: 126px !important;
+      }
+      .awards-table-card .sa-evidence-pill {
+        padding: 0.3rem 0.48rem;
+        font-size: 0.74rem;
+        max-width: 100%;
+        white-space: nowrap;
+      }
+    }
     @media (max-width: 900px) {
       .awards-kpi-strip {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -311,6 +359,12 @@
       .awards-page-container {
         padding: 0 0.85rem;
         margin: 1rem auto 2.5rem;
+      }
+      .awards-search-input {
+        font-size: 16px !important;
+        min-height: 44px;
+        min-width: 0;
+        width: 100%;
       }
       .awards-hero {
         padding: 1.35rem 1.1rem;
@@ -640,6 +694,8 @@
     const themeBtn = document.getElementById('themeToggleBtn');
     const syncIcon = (theme) => {
       if (!themeBtn) return;
+      themeBtn.setAttribute('aria-label', theme === 'dark' ? '切換為淺色模式' : '切換為深色模式');
+      themeBtn.setAttribute('title', theme === 'dark' ? '目前為深色模式（點擊切換淺色）' : '目前為淺色模式（點擊切換深色）');
       themeBtn.innerHTML = theme === 'dark'
         ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
         : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
@@ -648,9 +704,14 @@
     if (themeBtn) {
       themeBtn.addEventListener('click', () => {
         const nxt = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.classList.add('theme-switching');
         document.documentElement.setAttribute('data-theme', nxt);
+        void document.documentElement.offsetHeight;
         syncIcon(nxt);
         try { if (window.localStorage) window.localStorage.setItem('theme', nxt); } catch (_) {}
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          document.documentElement.classList.remove('theme-switching');
+        }));
       });
     }
 

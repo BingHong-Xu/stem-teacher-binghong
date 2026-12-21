@@ -67,9 +67,9 @@
 
   // 1. Precision 16:9 Vector Scaling
   function updateScale() {
-    const rect = stageWrap.getBoundingClientRect();
-    if (rect.width > 0) {
-      const scale = rect.width / 1280;
+    const w = Math.floor(stageWrap.clientWidth || stageWrap.getBoundingClientRect().width);
+    if (w > 0) {
+      const scale = w / 1280;
       document.documentElement.style.setProperty('--stage-scale', String(scale));
     }
   }

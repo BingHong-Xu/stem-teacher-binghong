@@ -147,9 +147,14 @@
     el.themeToggleBtn?.addEventListener('click', () => {
       const current = document.documentElement.getAttribute('data-theme');
       const next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.classList.add('theme-switching');
       document.documentElement.setAttribute('data-theme', next);
+      void document.documentElement.offsetHeight;
       safeSetStorage('theme', next);
       updateThemeIcon(next);
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        document.documentElement.classList.remove('theme-switching');
+      }));
       if (el.literacyDotsModalBackdrop && el.literacyDotsModalBackdrop.classList.contains('open')) {
         renderLiteracyTabs();
         window.selectLiteracyDot(currentLiteracyDotId);
@@ -1654,7 +1659,7 @@
                 ${escapeHtml(doc.desc || '')}
               </p>
             </div>
-            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; padding-top: 0.5rem; border-top: 1px solid var(--border);">
+            <div class="sa-doc-actions" style="display: flex; gap: 0.5rem; flex-wrap: wrap; padding-top: 0.5rem; border-top: 1px solid var(--border);">
               <button class="btn-primary" style="flex: 1; justify-content: center; background: var(--sust-emerald); border: none; font-size: 0.82rem; padding: 0.5rem 0.85rem;" onclick="window.previewSpotlightDoc('${escapeHtml(doc.title)}', '${docHref}', '', 'pdf')">
                 🔍 線上預覽 PDF
               </button>
