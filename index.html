@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220">
+  <link rel="stylesheet" href="css/styles.css?v=20261221c">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要內容</a>
@@ -651,14 +651,14 @@
         深耕教育現場，全方位展現<strong>「永續教育」</strong>（🌍 台灣傑出永續教育人物 · 環境教育認證）、<strong>「師培傳承」</strong>（🎓 高師大師培 × 四維國小）、<strong>「跨域美感」</strong>（🎨 教育部標竿學校 · 苗栗縣教案首獎）及<strong>「閱讀推動」</strong>（📖 永貞國小閱推專任 · 聊書典範教師）四大指標性教育實踐歷程。
       </p>
       <div class="section-collapse-bar">
-        <button type="button" class="section-collapse-btn" aria-expanded="false" aria-controls="teachingPillarsGrid" onclick="window.toggleSectionCollapse(this, 'teachingPillarsGrid')">
-          <span class="collapse-btn-label">展開區段內容 ▾</span>
+        <button type="button" class="section-collapse-btn" aria-expanded="true" aria-controls="teachingPillarsGrid" onclick="window.toggleSectionCollapse(this, 'teachingPillarsGrid')">
+          <span class="collapse-btn-label">收合區段內容 ▴</span>
         </button>
       </div>
     </div>
 
     <!-- Pillars Cards Grid (4 Columns on desktop) -->
-    <div id="teachingPillarsGrid" class="pillars-grid pillars-grid-four section-collapsible-body is-collapsed"></div>
+    <div id="teachingPillarsGrid" class="pillars-grid pillars-grid-four section-collapsible-body"></div>
   </section>
 
   <!-- NEW FLAGSHIP CENTERPIECE: 2026 台灣傑出永續教育人物獎・五大評選構面與 UN SDGs 17 指標互動策展 -->
@@ -909,25 +909,35 @@
       <div class="cv-grid">
         <div class="cv-block cv-block-service">
           <h4>🏫 現職與永續教育專業服務</h4>
-          <ul class="cv-list">
-            <li><a href="https://yes.mlc.edu.tw/Home/Index.php" target="_blank" rel="noopener"><strong>苗栗縣頭份市永貞國民小學</strong></a>：專任教師（2024迄今）、高年級導師（2024-2026）</li>
-            <li><a href="https://yes.mlc.edu.tw/Home/Index.php" target="_blank" rel="noopener"><strong>苗栗縣頭份市永貞國民小學</strong></a>：兼任<a href="https://cirn.k12ea.gov.tw/web1186/dl_page.aspx?fid=12429" target="_blank" rel="noopener">圖書館閱讀推動教師</a>（2025迄今）、兼任文書組長（2026迄今）</li>
-            <li><a href="https://iern.mlc.edu.tw/tw/about/index.php?num=26" target="_blank" rel="noopener"><strong>苗栗縣國際教育中心</strong></a>：專業工作人員（2025迄今）</li>
-            <li><strong>環境部認證環境教育人員</strong>：學校及社會環境教育領域（字號：(112)環署訓證字第EP106004號）</li>
-            <li><strong>國立高雄師範大學師培處</strong>：國民小學教學實習總召</li>
-            <li><strong>財團法人永齡教育基金會</strong>：希望小學高師大分校優良課輔教師（2020-2024）</li>
-          </ul>
+          <div id="cvClampService" class="cv-clamp-body is-clamped">
+            <ul class="cv-list">
+              <li><a href="https://yes.mlc.edu.tw/Home/Index.php" target="_blank" rel="noopener"><strong>苗栗縣頭份市永貞國民小學</strong></a>：專任教師（2024迄今）、高年級導師（2024-2026）</li>
+              <li><a href="https://yes.mlc.edu.tw/Home/Index.php" target="_blank" rel="noopener"><strong>苗栗縣頭份市永貞國民小學</strong></a>：兼任<a href="https://cirn.k12ea.gov.tw/web1186/dl_page.aspx?fid=12429" target="_blank" rel="noopener">圖書館閱讀推動教師</a>（2025迄今）、兼任文書組長（2026迄今）</li>
+              <li><a href="https://iern.mlc.edu.tw/tw/about/index.php?num=26" target="_blank" rel="noopener"><strong>苗栗縣國際教育中心</strong></a>：專業工作人員（2025迄今）</li>
+              <li><strong>環境部認證環境教育人員</strong>：學校及社會環境教育領域（字號：(112)環署訓證字第EP106004號）</li>
+              <li><strong>國立高雄師範大學師培處</strong>：國民小學教學實習總召</li>
+              <li><strong>財團法人永齡教育基金會</strong>：希望小學高師大分校優良課輔教師（2020-2024）</li>
+            </ul>
+          </div>
+          <div class="cv-clamp-toggle-bar">
+            <button type="button" class="cv-clamp-toggle" aria-expanded="false" aria-controls="cvClampService" onclick="window.toggleCvClamp(this, 'cvClampService')">展開完整內容 ▾</button>
+          </div>
         </div>
 
         <div class="cv-block cv-block-edu">
           <h4>🎓 學歷與多元師資認證</h4>
-          <ul class="cv-list">
-            <li><strong>國立高雄師範大學</strong>：科學教育暨環境教育研究所 科學教育博士班、閱讀教學微學分學程（2026迄今在讀中）</li>
-            <li><strong>國立高雄師範大學</strong>：科學教育暨環境教育研究所 碩士班 113級（國民小學教育學程）</li>
-            <li><strong>國立高雄師範大學</strong>：數學系應用數學組 大學部 109級（國中、高中教育學程數學領域）</li>
-            <li><strong>教育部合格教師證書</strong>：國民小學教師證書（108課綱）、中等學校數學科教師證書（99課綱）</li>
-            <li><strong>多元教育專業認證</strong>：客語能力初級認證、教育部學習扶助（國小國語／國小數學／國中數學）、臺師大數學活動師（第四、五期）</li>
-          </ul>
+          <div id="cvClampEdu" class="cv-clamp-body is-clamped">
+            <ul class="cv-list">
+              <li><strong>國立高雄師範大學</strong>：科學教育暨環境教育研究所 科學教育博士班、閱讀教學微學分學程（2026迄今在讀中）</li>
+              <li><strong>國立高雄師範大學</strong>：科學教育暨環境教育研究所 碩士班 113級（國民小學教育學程）</li>
+              <li><strong>國立高雄師範大學</strong>：數學系應用數學組 大學部 109級（國中、高中教育學程數學領域）</li>
+              <li><strong>教育部合格教師證書</strong>：國民小學教師證書（108課綱）、中等學校數學科教師證書（99課綱）</li>
+              <li><strong>多元教育專業認證</strong>：客語能力初級認證、教育部學習扶助（國小國語／國小數學／國中數學）、臺師大數學活動師（第四、五期）</li>
+            </ul>
+          </div>
+          <div class="cv-clamp-toggle-bar">
+            <button type="button" class="cv-clamp-toggle" aria-expanded="false" aria-controls="cvClampEdu" onclick="window.toggleCvClamp(this, 'cvClampEdu')">展開完整內容 ▾</button>
+          </div>
         </div>
 
         <div class="cv-block cv-block-awards">
@@ -935,28 +945,38 @@
             <span>🏆 代表性永續與科學教育榮譽（精選殊榮）</span>
             <a href="awards.html" style="font-size: 0.78rem; font-weight: 700; color: var(--primary); text-decoration: none; white-space: nowrap;">完整獲獎與證書列表 &rarr;</a>
           </h4>
-          <ul class="cv-list">
-            <li class="highlight-award"><strong>2026 台灣傑出永續教育人物獎（國民小學組）</strong>：榮獲台灣永續能源研究基金會（TAISE）與緯創資通共同主辦全國永續教育最高人物獎項肯定</li>
-            <li class="highlight-award"><strong>苗栗縣 115 年度教案競賽雙喜（特優＆優等）</strong>：毒品危害防制融入課程教案比賽國小中年級組【特優】（著作分數 0.5）、生命教育議題融入課程教案比賽【優等】（著作分數 0.4）</li>
-            <li class="highlight-award"><strong>社團法人中華明日閱讀協會（2026）</strong>：引領永貞國小榮獲「明日閱讀典範學校」全國最高榮譽</li>
-            <li class="highlight-award"><strong>教育部跨領域美感教育卓越領航計畫</strong>：引領永貞國小榮獲 115 學年度「標竿學校」、114 學年度「種子學校」</li>
-            <li class="highlight-award"><strong>國教署全國科學探究競賽（2025 &amp; 2022）</strong>：指導「火鍋防溢探究」、「香蕉假莖探究」雙獲全國第一名（金獎）</li>
-            <li class="highlight-award-bronze"><strong>國教署全國科學探究競賽（2026 &amp; 2024）</strong>：教師組「多肉校本探究」、大專社會組「視覺立體影像」雙獲全國第三名（銅獎）</li>
-            <li class="highlight-award"><strong>苗栗縣精進計畫素養導向教案競賽</strong>：跨領域素養導向課程教案設計組全縣首獎（第一名）</li>
-            <li><strong>教育部全國性教案與實習殊榮</strong>：2026 永續台灣創意教案感謝狀、114年品德教育徵稿全國甲組入選、112年度人權教育教案全國佳作、110年度教育部實習績優獎</li>
-            <li><strong>苗栗縣縣長盃樂樂棒球錦標賽（115年度）</strong>：指導六年級團隊榮獲全縣雙亞軍（第二名）</li>
-          </ul>
+          <div id="cvClampAwards" class="cv-clamp-body is-clamped">
+            <ul class="cv-list">
+              <li class="highlight-award"><strong>2026 台灣傑出永續教育人物獎（國民小學組）</strong>：榮獲台灣永續能源研究基金會（TAISE）與緯創資通共同主辦全國永續教育最高人物獎項肯定</li>
+              <li class="highlight-award"><strong>苗栗縣 115 年度教案競賽雙喜（特優＆優等）</strong>：毒品危害防制融入課程教案比賽國小中年級組【特優】（著作分數 0.5）、生命教育議題融入課程教案比賽【優等】（著作分數 0.4）</li>
+              <li class="highlight-award"><strong>社團法人中華明日閱讀協會（2026）</strong>：引領永貞國小榮獲「明日閱讀典範學校」全國最高榮譽</li>
+              <li class="highlight-award"><strong>教育部跨領域美感教育卓越領航計畫</strong>：引領永貞國小榮獲 115 學年度「標竿學校」、114 學年度「種子學校」</li>
+              <li class="highlight-award"><strong>國教署全國科學探究競賽（2025 &amp; 2022）</strong>：指導「火鍋防溢探究」、「香蕉假莖探究」雙獲全國第一名（金獎）</li>
+              <li class="highlight-award-bronze"><strong>國教署全國科學探究競賽（2026 &amp; 2024）</strong>：教師組「多肉校本探究」、大專社會組「視覺立體影像」雙獲全國第三名（銅獎）</li>
+              <li class="highlight-award"><strong>苗栗縣精進計畫素養導向教案競賽</strong>：跨領域素養導向課程教案設計組全縣首獎（第一名）</li>
+              <li><strong>教育部全國性教案與實習殊榮</strong>：2026 永續台灣創意教案感謝狀、114年品德教育徵稿全國甲組入選、112年度人權教育教案全國佳作、110年度教育部實習績優獎</li>
+              <li><strong>苗栗縣縣長盃樂樂棒球錦標賽（115年度）</strong>：指導六年級團隊榮獲全縣雙亞軍（第二名）</li>
+            </ul>
+          </div>
+          <div class="cv-clamp-toggle-bar">
+            <button type="button" class="cv-clamp-toggle" aria-expanded="false" aria-controls="cvClampAwards" onclick="window.toggleCvClamp(this, 'cvClampAwards')">展開完整內容 ▾</button>
+          </div>
         </div>
 
         <div class="cv-block cv-block-papers">
           <h4>📚 代表性學術期刊與研討會論文</h4>
-          <ul class="cv-list">
-            <li class="highlight-award"><strong>TSSCI 第一級核心期刊論文（正式刊登 Vol. 34(3)）</strong>：蔡執仲*、徐秉鴻(2026)。STEM專題導向探究教學情境中教師專業成長轉化歷程之研究。《科學教育學刊》，34(3)（同步刊出官方英文研究簡報 CJSE Research Briefs）。【TSSCI I】</li>
-            <li class="highlight-award"><strong>TSSCI 第一級核心期刊論文（第一作者）</strong>：徐秉鴻、蔡執仲*(2025)。探討結合STEM議題的5E探究教學模式在設計國中探究與實作課程之研究。《科學教育學刊》，33(1)，39-78。【TSSCI I】</li>
-            <li class="highlight-award"><strong>全國教師在職進修資訊網《教師專業發展電子報》（2026.12 錄取）</strong>：徐秉鴻(2026)。當理性幾何遇見感性藝術——探索「美數．數美」跨領域美感課程。</li>
-            <li><strong>碩士學位論文</strong>：徐秉鴻(2024)。發展STEM議題融入科學探究專題課程之教學實踐研究。國立高雄師範大學。</li>
-            <li><strong>國內外研討會發表</strong>：2026 自主學習節暨 AI 賦能教與學研討會（數位學習歷程與跨領域美感海報發表）、2026 PAIR 第16屆閱讀評量與教學研討會、2025 TALP 自主學習節研討會、2024 國際素養研討會、2023 ICTE 第11屆師資培育國際研討會、2022 ASET 第38屆科學教育國際研討會。</li>
-          </ul>
+          <div id="cvClampPapers" class="cv-clamp-body is-clamped">
+            <ul class="cv-list">
+              <li class="highlight-award"><strong>TSSCI 第一級核心期刊論文（正式刊登 Vol. 34(3)）</strong>：蔡執仲*、徐秉鴻(2026)。STEM專題導向探究教學情境中教師專業成長轉化歷程之研究。《科學教育學刊》，34(3)（同步刊出官方英文研究簡報 CJSE Research Briefs）。【TSSCI I】</li>
+              <li class="highlight-award"><strong>TSSCI 第一級核心期刊論文（第一作者）</strong>：徐秉鴻、蔡執仲*(2025)。探討結合STEM議題的5E探究教學模式在設計國中探究與實作課程之研究。《科學教育學刊》，33(1)，39-78。【TSSCI I】</li>
+              <li class="highlight-award"><strong>全國教師在職進修資訊網《教師專業發展電子報》（2026.12 錄取）</strong>：徐秉鴻(2026)。當理性幾何遇見感性藝術——探索「美數．數美」跨領域美感課程。</li>
+              <li><strong>碩士學位論文</strong>：徐秉鴻(2024)。發展STEM議題融入科學探究專題課程之教學實踐研究。國立高雄師範大學。</li>
+              <li><strong>國內外研討會發表</strong>：2026 自主學習節暨 AI 賦能教與學研討會（數位學習歷程與跨領域美感海報發表）、2026 PAIR 第16屆閱讀評量與教學研討會、2025 TALP 自主學習節研討會、2024 國際素養研討會、2023 ICTE 第11屆師資培育國際研討會、2022 ASET 第38屆科學教育國際研討會。</li>
+            </ul>
+          </div>
+          <div class="cv-clamp-toggle-bar">
+            <button type="button" class="cv-clamp-toggle" aria-expanded="false" aria-controls="cvClampPapers" onclick="window.toggleCvClamp(this, 'cvClampPapers')">展開完整內容 ▾</button>
+          </div>
         </div>
 
         <div class="cjse-feature-block" id="cjse-vol34-3">
@@ -975,93 +995,103 @@
             </div>
           </div>
 
-          <div class="cjse-highlights-row">
-            <div class="cjse-highlight-pill">
-              <strong>🔍 研究核心與理論架構</strong>
-              以 Clarke &amp; Hollingsworth (2002) 教師專業成長互動模式為基礎，追蹤國中新手教師結合 5E 探究與專題導向學習（PjBL）之 STEM 課程實施歷程。
+          <div id="cvClampCjse" class="cv-clamp-body is-clamped">
+            <div class="cjse-highlights-row">
+              <div class="cjse-highlight-pill">
+                <strong>🔍 研究核心與理論架構</strong>
+                以 Clarke &amp; Hollingsworth (2002) 教師專業成長互動模式為基礎，追蹤國中新手教師結合 5E 探究與專題導向學習（PjBL）之 STEM 課程實施歷程。
+              </div>
+              <div class="cjse-highlight-pill">
+                <strong>⚡ 關鍵發現：非線性專業轉化</strong>
+                課堂中「學生抗拒與學習困難」成為關鍵反思事件（Critical Incidents），促使教師透過反思與實踐（Reflection &amp; Enactment）反覆調整課程鷹架與適性評量。
+              </div>
+              <div class="cjse-highlight-pill">
+                <strong>🌱 實務啟示：情境化教學專業</strong>
+                專業成長並非單向線性累積，而是源於個人信念、教學實踐、學生回饋與外部專業支持之間的遞迴互動，轉化為情境化教學知識與專業自主力。
+              </div>
             </div>
-            <div class="cjse-highlight-pill">
-              <strong>⚡ 關鍵發現：非線性專業轉化</strong>
-              課堂中「學生抗拒與學習困難」成為關鍵反思事件（Critical Incidents），促使教師透過反思與實踐（Reflection &amp; Enactment）反覆調整課程鷹架與適性評量。
+
+            <div class="cjse-gallery-grid">
+              <button type="button" class="cjse-page-card" onclick="window.previewSpotlightDoc('《科學教育學刊》Vol. 34(3) 官方刊登證明（2026.10.06）', 'downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.jpg', '', 'image')" title="點擊放大檢視中英文官方刊登證明">
+                <div class="cjse-page-thumb-wrap">
+                  <img src="downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.jpg" alt="《科學教育學刊》刊登證明（蔡執仲、徐秉鴻）" decoding="async">
+                </div>
+                <div class="cjse-page-caption">
+                  <span class="cjse-page-tag">官方刊登證明</span>
+                  <strong>中英文刊登證明書</strong>
+                  <span>ASET / CJSE 總編輯 楊芳瑩（2026.10.06）</span>
+                </div>
+              </button>
+
+              <button type="button" class="cjse-page-card" onclick="window.previewSpotlightDoc('CJSE Research Briefs Vol. 34, No. 3 (2026) — Page 1: Overview, Key Points & Introduction', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p1.jpg', '', 'image')" title="點擊放大檢視 CJSE 英文研究簡報第 1 頁">
+                <div class="cjse-page-thumb-wrap">
+                  <img src="downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p1.jpg" alt="CJSE Research Briefs Vol. 34 No. 3 第 1 頁" decoding="async">
+                </div>
+                <div class="cjse-page-caption">
+                  <span class="cjse-page-tag">Briefs · P.1</span>
+                  <strong>英文研究簡報（第 1 頁）</strong>
+                  <span>Overview · Key Points · Introduction</span>
+                </div>
+              </button>
+
+              <button type="button" class="cjse-page-card" onclick="window.previewSpotlightDoc('CJSE Research Briefs Vol. 34, No. 3 (2026) — Page 2: Findings & Interconnected Model', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p2.jpg', '', 'image')" title="點擊放大檢視 CJSE 英文研究簡報第 2 頁">
+                <div class="cjse-page-thumb-wrap">
+                  <img src="downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p2.jpg" alt="CJSE Research Briefs Vol. 34 No. 3 第 2 頁" decoding="async">
+                </div>
+                <div class="cjse-page-caption">
+                  <span class="cjse-page-tag">Briefs · P.2</span>
+                  <strong>英文研究簡報（第 2 頁）</strong>
+                  <span>Findings · 專業成長互動模型圖</span>
+                </div>
+              </button>
+
+              <button type="button" class="cjse-page-card" onclick="window.previewSpotlightDoc('CJSE Research Briefs Vol. 34, No. 3 (2026) — Page 3: Takeaways & Implications', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p3.jpg', '', 'image')" title="點擊放大檢視 CJSE 英文研究簡報第 3 頁">
+                <div class="cjse-page-thumb-wrap">
+                  <img src="downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p3.jpg" alt="CJSE Research Briefs Vol. 34 No. 3 第 3 頁" decoding="async">
+                </div>
+                <div class="cjse-page-caption">
+                  <span class="cjse-page-tag">Briefs · P.3</span>
+                  <strong>英文研究簡報（第 3 頁）</strong>
+                  <span>Takeaways · STEM 師培與教學啟示</span>
+                </div>
+              </button>
             </div>
-            <div class="cjse-highlight-pill">
-              <strong>🌱 實務啟示：情境化教學專業</strong>
-              專業成長並非單向線性累積，而是源於個人信念、教學實踐、學生回饋與外部專業支持之間的遞迴互動，轉化為情境化教學知識與專業自主力。
+
+            <div class="cjse-actions-row">
+              <button type="button" class="btn-primary" style="background: linear-gradient(135deg, #047857, #0d9488); border: none; font-size: 0.84rem; padding: 0.5rem 1rem;" onclick="window.previewSpotlightDoc('CJSE Research Briefs Vol. 34, No. 3 (2026) 完整三頁 PDF', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_2026.pdf', '', 'pdf', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p1.jpg')">
+                📕 預覽 3 頁英文研究簡報 PDF
+              </button>
+              <button type="button" class="btn-outline" style="font-size: 0.84rem; padding: 0.5rem 0.95rem;" onclick="window.previewSpotlightDoc('《科學教育學刊》Vol. 34(3) 正式接受刊登證明 PDF', 'downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.pdf', '', 'pdf', 'downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.jpg')">
+                📜 預覽官方刊登證明 PDF
+              </button>
+              <a href="special-science.html" class="btn-outline" style="font-size: 0.84rem; padding: 0.5rem 0.95rem;">
+                🔬 開啟科學探究與 TSSCI 專頁 ↗
+              </a>
             </div>
           </div>
-
-          <div class="cjse-gallery-grid">
-            <button type="button" class="cjse-page-card" onclick="window.previewSpotlightDoc('《科學教育學刊》Vol. 34(3) 官方刊登證明（2026.10.06）', 'downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.jpg', '', 'image')" title="點擊放大檢視中英文官方刊登證明">
-              <div class="cjse-page-thumb-wrap">
-                <img src="downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.jpg" alt="《科學教育學刊》刊登證明（蔡執仲、徐秉鴻）" decoding="async">
-              </div>
-              <div class="cjse-page-caption">
-                <span class="cjse-page-tag">官方刊登證明</span>
-                <strong>中英文刊登證明書</strong>
-                <span>ASET / CJSE 總編輯 楊芳瑩（2026.10.06）</span>
-              </div>
-            </button>
-
-            <button type="button" class="cjse-page-card" onclick="window.previewSpotlightDoc('CJSE Research Briefs Vol. 34, No. 3 (2026) — Page 1: Overview, Key Points & Introduction', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p1.jpg', '', 'image')" title="點擊放大檢視 CJSE 英文研究簡報第 1 頁">
-              <div class="cjse-page-thumb-wrap">
-                <img src="downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p1.jpg" alt="CJSE Research Briefs Vol. 34 No. 3 第 1 頁" decoding="async">
-              </div>
-              <div class="cjse-page-caption">
-                <span class="cjse-page-tag">Briefs · P.1</span>
-                <strong>英文研究簡報（第 1 頁）</strong>
-                <span>Overview · Key Points · Introduction</span>
-              </div>
-            </button>
-
-            <button type="button" class="cjse-page-card" onclick="window.previewSpotlightDoc('CJSE Research Briefs Vol. 34, No. 3 (2026) — Page 2: Findings & Interconnected Model', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p2.jpg', '', 'image')" title="點擊放大檢視 CJSE 英文研究簡報第 2 頁">
-              <div class="cjse-page-thumb-wrap">
-                <img src="downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p2.jpg" alt="CJSE Research Briefs Vol. 34 No. 3 第 2 頁" decoding="async">
-              </div>
-              <div class="cjse-page-caption">
-                <span class="cjse-page-tag">Briefs · P.2</span>
-                <strong>英文研究簡報（第 2 頁）</strong>
-                <span>Findings · 專業成長互動模型圖</span>
-              </div>
-            </button>
-
-            <button type="button" class="cjse-page-card" onclick="window.previewSpotlightDoc('CJSE Research Briefs Vol. 34, No. 3 (2026) — Page 3: Takeaways & Implications', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p3.jpg', '', 'image')" title="點擊放大檢視 CJSE 英文研究簡報第 3 頁">
-              <div class="cjse-page-thumb-wrap">
-                <img src="downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p3.jpg" alt="CJSE Research Briefs Vol. 34 No. 3 第 3 頁" decoding="async">
-              </div>
-              <div class="cjse-page-caption">
-                <span class="cjse-page-tag">Briefs · P.3</span>
-                <strong>英文研究簡報（第 3 頁）</strong>
-                <span>Takeaways · STEM 師培與教學啟示</span>
-              </div>
-            </button>
-          </div>
-
-          <div class="cjse-actions-row">
-            <button type="button" class="btn-primary" style="background: linear-gradient(135deg, #047857, #0d9488); border: none; font-size: 0.84rem; padding: 0.5rem 1rem;" onclick="window.previewSpotlightDoc('CJSE Research Briefs Vol. 34, No. 3 (2026) 完整三頁 PDF', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_2026.pdf', '', 'pdf', 'downloads/attachments/4100000012_CJSE_Research_Brief_34_3_p1.jpg')">
-              📕 預覽 3 頁英文研究簡報 PDF
-            </button>
-            <button type="button" class="btn-outline" style="font-size: 0.84rem; padding: 0.5rem 0.95rem;" onclick="window.previewSpotlightDoc('《科學教育學刊》Vol. 34(3) 正式接受刊登證明 PDF', 'downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.pdf', '', 'pdf', 'downloads/attachments/3980000001_科學教育學刊_刊登證明_蔡執仲_徐秉鴻_STEM專題導向探究教學情境中教師專業成長轉化歷程之研究.jpg')">
-              📜 預覽官方刊登證明 PDF
-            </button>
-            <a href="special-science.html" class="btn-outline" style="font-size: 0.84rem; padding: 0.5rem 0.95rem;">
-              🔬 開啟科學探究與 TSSCI 專頁 ↗
-            </a>
+          <div class="cv-clamp-toggle-bar">
+            <button type="button" class="cv-clamp-toggle" aria-expanded="false" aria-controls="cvClampCjse" data-expand-label="展開完整圖文與 PDF ▾" data-collapse-label="收合內容 ▴" onclick="window.toggleCvClamp(this, 'cvClampCjse')">展開完整圖文與 PDF ▾</button>
           </div>
         </div>
 
         <div class="cv-block cv-block-research" style="grid-column: 1 / -1;">
           <h4>🔬 教育部、國科會與高師大研究計畫執行經歷</h4>
-          <ul class="cv-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0.65rem;">
-            <li><strong>國科會專題研究計畫</strong>：培養師資生閱讀理解素養的課程規劃與教學模組之實踐研究（高師大 方金雅教授主持）</li>
-            <li><strong>教育部精進師培計畫</strong>：持續融入學習評量與實地學習的師培課程「閱讀理解策略」之教學與實踐（高師大 方金雅教授主持）</li>
-            <li><strong>國教署委託研發計畫</strong>：國民中小學學生識字能力評估第四、五、六、七期計畫（高師大 方金雅教授主持）</li>
-            <li><strong>教育部跨域美感計畫</strong>：跨領域美感教育卓越領航計畫 115學年度標竿學校、114學年度種子學校（團隊聯絡人：徐秉鴻教師）</li>
-            <li><strong>教育部高教深耕計畫</strong>：高師大理學院「里山與里海的生態對話」＆ PBL 創新教學「環境教育課程設計研究」（蔡執仲教授主持）</li>
-            <li><strong>教育部國教署晨讀與聊書計畫</strong>：「推動國民中小學晨讀運動─身教式閱讀與聊書計畫」（113–115學年度，永貞國小執行教師）</li>
-            <li><strong>教育部國教署閱讀推動教師計畫</strong>：補助「增置國民中小學圖書館閱讀推動教師計畫」（115學年度，苗栗縣永貞國小圖書館閱讀推動教師）</li>
-            <li><strong>教育部國教署／苗栗縣學習扶助計畫</strong>：「國民小學及國民中學學習扶助實施方案」（115學年度，永貞國小學習扶助業務承辦人）</li>
-            <li><strong>國科會科普推廣活動</strong>：2025 臺灣科普環島列車</li>
-          </ul>
+          <div id="cvClampResearch" class="cv-clamp-body is-clamped">
+            <ul class="cv-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0.65rem;">
+              <li><strong>國科會專題研究計畫</strong>：培養師資生閱讀理解素養的課程規劃與教學模組之實踐研究（高師大 方金雅教授主持）</li>
+              <li><strong>教育部精進師培計畫</strong>：持續融入學習評量與實地學習的師培課程「閱讀理解策略」之教學與實踐（高師大 方金雅教授主持）</li>
+              <li><strong>國教署委託研發計畫</strong>：國民中小學學生識字能力評估第四、五、六、七期計畫（高師大 方金雅教授主持）</li>
+              <li><strong>教育部跨域美感計畫</strong>：跨領域美感教育卓越領航計畫 115學年度標竿學校、114學年度種子學校（團隊聯絡人：徐秉鴻教師）</li>
+              <li><strong>教育部高教深耕計畫</strong>：高師大理學院「里山與里海的生態對話」＆ PBL 創新教學「環境教育課程設計研究」（蔡執仲教授主持）</li>
+              <li><strong>教育部國教署晨讀與聊書計畫</strong>：「推動國民中小學晨讀運動─身教式閱讀與聊書計畫」（113–115學年度，永貞國小執行教師）</li>
+              <li><strong>教育部國教署閱讀推動教師計畫</strong>：補助「增置國民中小學圖書館閱讀推動教師計畫」（115學年度，苗栗縣永貞國小圖書館閱讀推動教師）</li>
+              <li><strong>教育部國教署／苗栗縣學習扶助計畫</strong>：「國民小學及國民中學學習扶助實施方案」（115學年度，永貞國小學習扶助業務承辦人）</li>
+              <li><strong>國科會科普推廣活動</strong>：2025 臺灣科普環島列車</li>
+            </ul>
+          </div>
+          <div class="cv-clamp-toggle-bar">
+            <button type="button" class="cv-clamp-toggle" aria-expanded="false" aria-controls="cvClampResearch" onclick="window.toggleCvClamp(this, 'cvClampResearch')">展開完整內容 ▾</button>
+          </div>
         </div>
       </div>
     </section>
@@ -1376,6 +1406,6 @@
 
   <!-- Scripts -->
   <script src="js/data.js?v=20261221b" defer></script>
-  <script src="js/app.js?v=20261221b" defer></script>
+  <script src="js/app.js?v=20261221c" defer></script>
 </body>
 </html>

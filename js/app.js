@@ -221,6 +221,7 @@
     renderCategoryTabs();
     applyFilters();
     initScrollSpyAndProgress();
+    initCvClamps();
   }
 
   function applyUrlParams() {
@@ -312,6 +313,77 @@
     if (!bodyEl || !bodyEl.id) return;
     const btn = sectionEl.querySelector(`.section-collapse-btn[aria-controls="${bodyEl.id}"]`);
     if (btn) window.toggleSectionCollapse(btn, bodyEl.id, true);
+  }
+
+  window.toggleCvClamp = function(btn, bodyId, forceState) {
+    const bodyEl = document.getElementById(bodyId);
+    if (!bodyEl || !btn) return;
+    const willExpand = typeof forceState === 'boolean'
+      ? forceState
+      : bodyEl.classList.contains('is-clamped');
+    bodyEl.classList.toggle('is-clamped', !willExpand);
+    bodyEl.classList.remove('no-overflow');
+    bodyEl.dataset.userExpanded = willExpand ? 'true' : 'false';
+    btn.setAttribute('aria-expanded', willExpand ? 'true' : 'false');
+    const bar = btn.closest('.cv-clamp-toggle-bar');
+    if (bar) bar.classList.remove('is-hidden');
+    const expandLbl = btn.dataset.expandLabel || '展開完整內容 ▾';
+    const collapseLbl = btn.dataset.collapseLabel || '收合內容 ▴';
+    btn.textContent = willExpand ? collapseLbl : expandLbl;
+  };
+
+  function updateCvClamps() {
+    const bodies = document.querySelectorAll('.cv-clamp-body');
+    if (!bodies.length) return;
+    bodies.forEach(bodyEl => {
+      if (!bodyEl.id) return;
+      const btn = document.querySelector(`.cv-clamp-toggle[aria-controls="${bodyEl.id}"]`);
+      const bar = btn?.closest('.cv-clamp-toggle-bar');
+      if (bodyEl.dataset.userExpanded === 'true') {
+        bodyEl.classList.remove('is-clamped', 'no-overflow');
+        if (bar) bar.classList.remove('is-hidden');
+        return;
+      }
+      bodyEl.classList.add('is-clamped');
+      bodyEl.classList.remove('no-overflow');
+      if (bodyEl.clientHeight === 0) return;
+      const overflows = bodyEl.scrollHeight > bodyEl.clientHeight + 8;
+      if (overflows) {
+        if (bar) bar.classList.remove('is-hidden');
+        if (btn) {
+          btn.setAttribute('aria-expanded', 'false');
+          btn.textContent = btn.dataset.expandLabel || '展開完整內容 ▾';
+        }
+      } else {
+        bodyEl.classList.add('no-overflow');
+        if (bar) bar.classList.add('is-hidden');
+      }
+    });
+  }
+
+  function expandCvHashTarget() {
+    if (window.location.hash === '#cjse-vol34-3') {
+      const btn = document.querySelector('.cv-clamp-toggle[aria-controls="cvClampCjse"]');
+      if (btn) window.toggleCvClamp(btn, 'cvClampCjse', true);
+    }
+  }
+
+  function initCvClamps() {
+    if (!document.querySelector('.cv-clamp-body')) return;
+    expandCvHashTarget();
+    updateCvClamps();
+    if (window.__cvClampsBound) return;
+    window.__cvClampsBound = true;
+    requestAnimationFrame(updateCvClamps);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(updateCvClamps).catch(() => {});
+    }
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(updateCvClamps, 150);
+    });
+    window.addEventListener('hashchange', expandCvHashTarget);
   }
 
   window.focusCatalogSearch = function() {

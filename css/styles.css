@@ -9793,3 +9793,112 @@ footer,
     justify-content: center;
   }
 }
+
+/* ==========================================================================
+   CV Section 12-Line Default Clamp & Toggle Controls (#curriculum-vitae)
+   ========================================================================== */
+.cv-clamp-body {
+  position: relative;
+}
+
+.cjse-feature-block .cv-clamp-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cv-clamp-body.is-clamped {
+  max-height: 18.6rem;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 3.2rem), transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 3.2rem), transparent 100%);
+}
+
+.cjse-feature-block .cv-clamp-body.is-clamped {
+  max-height: 11.5rem;
+}
+
+.cv-clamp-body.no-overflow,
+.cjse-feature-block .cv-clamp-body.no-overflow {
+  max-height: none;
+  overflow: visible;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.cv-clamp-toggle-bar {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 0.75rem;
+}
+
+.cv-clamp-toggle-bar.is-hidden {
+  display: none !important;
+}
+
+.cjse-feature-block .cv-clamp-toggle-bar {
+  margin-top: -0.15rem;
+}
+
+.cv-clamp-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 38px;
+  padding: 0.35rem 0.95rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--primary-light);
+  border: 1px solid rgba(var(--primary-rgb), 0.32);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.cv-clamp-toggle:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.cv-clamp-toggle[aria-expanded="true"] {
+  color: var(--text-muted);
+  background: var(--bg-muted);
+  border-color: var(--border);
+}
+
+.cv-clamp-toggle[aria-expanded="true"]:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+[data-theme="dark"] .cv-clamp-toggle {
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.16);
+  border-color: rgba(147, 197, 253, 0.32);
+}
+
+[data-theme="dark"] .cv-clamp-toggle:hover {
+  background: #2563eb;
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+
+[data-theme="dark"] .cv-clamp-toggle[aria-expanded="true"] {
+  color: #cbd5e1;
+  background: rgba(148, 163, 184, 0.14);
+  border-color: rgba(148, 163, 184, 0.3);
+}
+
+@media (max-width: 768px) {
+  .cjse-feature-block .cv-clamp-body.is-clamped {
+    max-height: 12.5rem;
+  }
+  .cv-clamp-toggle {
+    min-height: 40px;
+    width: 100%;
+  }
+}
