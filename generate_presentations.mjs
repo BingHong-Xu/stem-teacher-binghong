@@ -384,7 +384,7 @@ function buildPillarDeck(p) {
     readingText: hlBot.map((h, i) => `0${i + 4} ${h.title}\n${h.desc}`).join('\n\n'),
     notes: `此頁接續展現【${p.title}】專區在跨界整合、公眾倡議、獲獎肯定與學術研究層面的延伸影響力。`,
     links: [
-      { label: '🗂️ 檢索 1,179 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,205 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
@@ -887,7 +887,7 @@ function buildPillarDeck(p) {
   });
   closingCards.push({
     title: `🏠 返回「四大核心專區」主站區塊`,
-    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,179 筆成果檢索庫',
+    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,205 筆成果檢索庫',
     url: 'index.html#teaching-three-pillars',
     go: '返回專區 ↗',
     external: false
@@ -936,7 +936,7 @@ function buildPillarDeck(p) {
     links: [
       { label: '🏠 返回四大核心專區', url: 'index.html#teaching-three-pillars' },
       { label: '🎬 18 頁全站總簡報 ↗', url: 'slides.html' },
-      { label: '🗂️ 檢索 1,179 筆成果庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,205 筆成果庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
