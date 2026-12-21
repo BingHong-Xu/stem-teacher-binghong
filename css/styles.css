@@ -9953,3 +9953,226 @@ footer,
   align-items: center;
   min-height: 36px;
 }
+
+/* ==========================================================================
+   Presentation Hub Color Hierarchy & Header Alignment Polish
+   ========================================================================== */
+#presentation-hub .pres-track-card:first-of-type {
+  background: linear-gradient(135deg, rgba(5, 150, 105, 0.08) 0%, rgba(16, 185, 129, 0.02) 52%, var(--bg-card) 100%);
+  border-color: rgba(5, 150, 105, 0.28);
+  border-left: 4px solid #059669;
+}
+
+#presentation-hub .pres-track-card:first-of-type:hover {
+  border-color: #059669;
+  box-shadow: 0 8px 22px rgba(5, 150, 105, 0.14);
+}
+
+#presentation-hub .pres-track-card:first-of-type .pres-track-go {
+  color: #047857;
+}
+
+#presentation-hub .pres-track-card:last-of-type {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(59, 130, 246, 0.02) 52%, var(--bg-card) 100%);
+  border-color: rgba(37, 99, 235, 0.28);
+  border-left: 4px solid #2563eb;
+}
+
+#presentation-hub .pres-track-card:last-of-type:hover {
+  border-color: #2563eb;
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.14);
+}
+
+/* Card 1: 章節快速直達 (Teal / Emerald) */
+#presentation-hub .pres-hub-chapters-card {
+  background: linear-gradient(135deg, rgba(13, 148, 136, 0.09) 0%, rgba(16, 185, 129, 0.03) 48%, var(--bg-card) 100%);
+  border-color: rgba(13, 148, 136, 0.30);
+  border-left: 5px solid #0d9488;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#presentation-hub .pres-hub-chapters-card:hover {
+  border-color: rgba(13, 148, 136, 0.55);
+  box-shadow: 0 8px 22px rgba(13, 148, 136, 0.10);
+}
+
+#presentation-hub .pres-hub-chapters-card .section-collapse-btn {
+  color: #0f766e;
+  background: rgba(13, 148, 136, 0.12);
+  border-color: rgba(13, 148, 136, 0.36);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+#presentation-hub .pres-hub-chapters-card .section-collapse-btn:hover {
+  background: #0d9488;
+  border-color: #0d9488;
+  color: #ffffff;
+}
+
+/* Card 2: 四大核心專區 (Amber Gold) */
+#presentation-hub #presentation-hub-pillars {
+  background: linear-gradient(135deg, rgba(217, 119, 6, 0.10) 0%, rgba(245, 158, 11, 0.03) 48%, var(--bg-card) 100%);
+  border-color: rgba(217, 119, 6, 0.30);
+  border-left: 5px solid #d97706;
+}
+
+#presentation-hub #presentation-hub-pillars:hover {
+  border-color: rgba(217, 119, 6, 0.55);
+  box-shadow: 0 8px 22px rgba(217, 119, 6, 0.11);
+}
+
+#presentation-hub #presentation-hub-pillars .section-collapse-btn {
+  color: #b45309;
+  background: rgba(217, 119, 6, 0.12);
+  border-color: rgba(217, 119, 6, 0.38);
+}
+
+#presentation-hub #presentation-hub-pillars .section-collapse-btn:hover {
+  background: #d97706;
+  border-color: #d97706;
+  color: #ffffff;
+}
+
+/* Card 3: 7 大旗艦教學專題 (Indigo / Violet) */
+#presentation-hub #presentation-hub-spotlights {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.10) 0%, rgba(139, 92, 246, 0.03) 48%, var(--bg-card) 100%);
+  border-color: rgba(99, 102, 241, 0.30);
+  border-left: 5px solid #6366f1;
+}
+
+#presentation-hub #presentation-hub-spotlights:hover {
+  border-color: rgba(99, 102, 241, 0.55);
+  box-shadow: 0 8px 22px rgba(99, 102, 241, 0.11);
+}
+
+#presentation-hub #presentation-hub-spotlights .section-collapse-btn {
+  color: #4338ca;
+  background: rgba(99, 102, 241, 0.12);
+  border-color: rgba(99, 102, 241, 0.38);
+}
+
+#presentation-hub #presentation-hub-spotlights .section-collapse-btn:hover {
+  background: #6366f1;
+  border-color: #6366f1;
+  color: #ffffff;
+}
+
+/* Keep collapse buttons aligned on the right & eliminate empty space when collapsed */
+#presentation-hub .pres-chapters-head {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-bottom: 0;
+}
+
+#presentation-hub .pres-chapters-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-wrap: wrap;
+  row-gap: 0.2rem;
+}
+
+#presentation-hub .pres-chapters-head > div:last-child {
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+}
+
+#presentation-hub .pres-chapters-keys {
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(13, 148, 136, 0.08);
+  border: 1px solid rgba(13, 148, 136, 0.20);
+  color: #0f766e;
+  white-space: nowrap;
+}
+
+#presentation-hub .pres-hub-chapters-card .section-collapsible-body:not(.is-collapsed) {
+  margin-top: 1rem;
+}
+
+/* Dark theme harmony */
+[data-theme="dark"] #presentation-hub .pres-track-card:first-of-type {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, var(--bg-card) 60%);
+  border-color: rgba(52, 211, 153, 0.32);
+  border-left-color: #10b981;
+}
+
+[data-theme="dark"] #presentation-hub .pres-track-card:first-of-type .pres-track-go {
+  color: #34d399;
+}
+
+[data-theme="dark"] #presentation-hub .pres-track-card:last-of-type {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.16) 0%, var(--bg-card) 60%);
+  border-color: rgba(96, 165, 250, 0.32);
+  border-left-color: #3b82f6;
+}
+
+[data-theme="dark"] #presentation-hub .pres-hub-chapters-card {
+  background: linear-gradient(135deg, rgba(20, 184, 166, 0.15) 0%, var(--bg-card) 58%);
+  border-color: rgba(45, 212, 191, 0.30);
+  border-left-color: #14b8a6;
+}
+
+[data-theme="dark"] #presentation-hub .pres-hub-chapters-card .section-collapse-btn {
+  color: #5eead4;
+  background: rgba(20, 184, 166, 0.18);
+  border-color: rgba(94, 234, 212, 0.38);
+}
+
+[data-theme="dark"] #presentation-hub .pres-chapters-keys {
+  background: rgba(20, 184, 166, 0.14);
+  border-color: rgba(94, 234, 212, 0.25);
+  color: #5eead4;
+}
+
+[data-theme="dark"] #presentation-hub #presentation-hub-pillars {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.16) 0%, var(--bg-card) 58%);
+  border-color: rgba(251, 191, 36, 0.30);
+  border-left-color: #f59e0b;
+}
+
+[data-theme="dark"] #presentation-hub #presentation-hub-pillars .section-collapse-btn {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(252, 211, 77, 0.38);
+}
+
+[data-theme="dark"] #presentation-hub #presentation-hub-spotlights {
+  background: linear-gradient(135deg, rgba(129, 140, 248, 0.17) 0%, var(--bg-card) 58%);
+  border-color: rgba(165, 180, 252, 0.30);
+  border-left-color: #818cf8;
+}
+
+[data-theme="dark"] #presentation-hub #presentation-hub-spotlights .section-collapse-btn {
+  color: #c7d2fe;
+  background: rgba(99, 102, 241, 0.22);
+  border-color: rgba(165, 180, 252, 0.40);
+}
+
+@media (max-width: 1080px) {
+  #presentation-hub .pres-chapters-head {
+    flex-wrap: wrap;
+  }
+  #presentation-hub .pres-chapters-head > div:last-child {
+    flex-wrap: wrap;
+  }
+  #presentation-hub .pres-chapters-keys {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 768px) {
+  #presentation-hub .pres-chapters-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #presentation-hub .pres-chapters-head > div:last-child {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #presentation-hub .pres-hub-chapters-card .section-collapse-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
