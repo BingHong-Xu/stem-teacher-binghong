@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>獲獎與證書完整列表（共 139 項官方佐證） - 徐秉鴻老師教學成果與永續教育典藏</title>
+  <meta name="description" content="苗栗縣頭份市永貞國小徐秉鴻老師歷年獲獎紀錄、教育部與環境部專業證照、指導學生獲獎及服務感謝狀與研習證明完整總表（共 139 項官方佐證，可即時點閱原圖與 PDF）。">
+  <link rel="canonical" href="https://binghong-xu.github.io/stem-teacher-binghong/awards.html">
+  <link rel="icon" href="downloads/site_assets/avatar.jpg" type="image/jpeg">
+  <script>
+    (function() {
+      var savedTheme = 'dark';
+      try {
+        var stored = window.localStorage && window.localStorage.getItem('theme');
+        if (stored === 'light' || stored === 'dark') savedTheme = stored;
+      } catch (_) {}
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=20261220">
+  <style>
+    .awards-page-container {
+      max-width: 1200px;
+      width: 100%;
+      box-sizing: border-box;
+      min-width: 0;
+      margin: 1.75rem auto 4rem;
+      padding: 0 1.5rem;
+    }
+    .awards-back-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.35rem;
+    }
+    .awards-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.92rem;
+    }
+    .awards-hero {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.96) 0%, rgba(16, 40, 44, 0.95) 55%, rgba(20, 35, 58, 0.96) 100%);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      border-radius: var(--radius-xl);
+      padding: 2rem 2.25rem;
+      margin-bottom: 1.5rem;
+      color: #f8fafc;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    html[data-theme="light"] .awards-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #064e3b 60%, #1e3a5f 100%);
+    }
+    .awards-hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.32rem 0.85rem;
+      border-radius: var(--radius-full);
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #6ee7b7;
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+    }
+    .awards-hero h1 {
+      font-size: clamp(1.45rem, 3.8vw, 2.2rem);
+      font-weight: 800;
+      line-height: 1.28;
+      margin-bottom: 0.55rem;
+      color: #ffffff;
+    }
+    .awards-hero p {
+      font-size: 0.95rem;
+      color: #cbd5e1;
+      max-width: 780px;
+      line-height: 1.65;
+    }
+    .awards-kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 1.35rem;
+    }
+    .awards-kpi {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 0.75rem 0.95rem;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+      text-align: left;
+      color: inherit;
+    }
+    .awards-kpi:hover {
+      transform: translateY(-2px);
+      border-color: rgba(16, 185, 129, 0.6);
+      background: rgba(16, 185, 129, 0.12);
+    }
+    .awards-kpi-num {
+      display: block;
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: #34d399;
+      line-height: 1.15;
+    }
+    .awards-kpi-label {
+      display: block;
+      font-size: 0.78rem;
+      color: #cbd5e1;
+      margin-top: 0.2rem;
+    }
+    .awards-controls {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 1.1rem 1.25rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .awards-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .awards-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.48rem 0.95rem;
+      min-height: 40px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      color: var(--text-main);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .awards-tab:hover {
+      border-color: #10b981;
+      color: #10b981;
+    }
+    .awards-tab.is-active {
+      background: linear-gradient(135deg, #059669, #0d9488);
+      color: #ffffff;
+      border-color: #059669;
+      box-shadow: 0 4px 12px rgba(5, 150, 105, 0.28);
+    }
+    .awards-tab-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      padding: 0.08rem 0.42rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      background: rgba(148, 163, 184, 0.22);
+    }
+    .awards-tab.is-active .awards-tab-count {
+      background: rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+    }
+    .awards-search-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .awards-search-input {
+      flex: 1;
+      min-width: 220px;
+      height: 42px;
+      padding: 0 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-size: 0.9rem;
+      font-family: inherit;
+    }
+    .awards-search-input:focus {
+      outline: 2px solid rgba(16, 185, 129, 0.5);
+      border-color: #10b981;
+    }
+    .awards-status {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .awards-table-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .awards-table-card .sa-awards-table-wrapper {
+      margin-bottom: 0;
+      border-radius: 12px;
+    }
+    html[data-theme="dark"] .awards-table-card .sa-awards-table th {
+      background: #131c2e;
+      color: #f8fafc;
+      font-size: 0.88rem;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+    }
+    html[data-theme="dark"] .awards-table-card .sa-awards-table td {
+      background: #0f172a;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+      color: #e2e8f0;
+    }
+    html[data-theme="dark"] .awards-table-card .sa-awards-table tr:hover td {
+      background: rgba(16, 185, 129, 0.08);
+    }
+    .awards-table-card .sa-awards-table td.awards-idx-cell {
+      font-weight: 800;
+      color: #10b981;
+      width: 52px;
+      font-variant-numeric: tabular-nums;
+    }
+    .awards-year-cell {
+      white-space: nowrap;
+      font-weight: 700;
+      color: var(--text-main);
+      width: 132px;
+    }
+    .awards-title-cell {
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.45;
+    }
+    .awards-subcat-badge {
+      display: inline-block;
+      margin-left: 0.45rem;
+      padding: 0.1rem 0.48rem;
+      border-radius: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: rgba(148, 163, 184, 0.14);
+      color: var(--text-muted);
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    .awards-org-cell {
+      color: var(--text-muted);
+      line-height: 1.4;
+      min-width: 165px;
+    }
+    .awards-ev-cell {
+      white-space: nowrap;
+      width: 148px;
+    }
+    .awards-table-card .sa-evidence-pill {
+      padding: 0.34rem 0.78rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.55);
+      color: #34d399;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      gap: 0.3rem;
+      min-height: 34px;
+      transition: all 0.18s ease;
+    }
+    html[data-theme="light"] .awards-table-card .sa-evidence-pill {
+      background: rgba(5, 150, 105, 0.1);
+      border-color: rgba(5, 150, 105, 0.5);
+      color: #047857;
+    }
+    .awards-table-card .sa-evidence-pill:hover {
+      background: #059669;
+      border-color: #059669;
+      color: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(5, 150, 105, 0.35);
+    }
+    .awards-empty {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    @media (max-width: 900px) {
+      .awards-kpi-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 768px) {
+      .awards-page-container {
+        padding: 0 0.85rem;
+        margin: 1rem auto 2.5rem;
+      }
+      .awards-hero {
+        padding: 1.35rem 1.1rem;
+      }
+      .awards-controls {
+        padding: 0.95rem;
+      }
+      .awards-table-card {
+        padding: 0.85rem;
+      }
+      .awards-subcat-badge {
+        margin-left: 0;
+        margin-top: 0.25rem;
+        display: table;
+      }
+      .awards-table-card .sa-evidence-pill {
+        min-height: 40px !important;
+        padding: 0.42rem 0.9rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .awards-kpi-strip {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.55rem;
+      }
+      .awards-kpi {
+        padding: 0.65rem 0.75rem;
+      }
+      .awards-kpi-num {
+        font-size: 1.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-wrapper">
+        <div class="brand-avatar-container">
+          <img src="downloads/site_assets/avatar.jpg" alt="徐秉鴻老師｜STEM 科學探究與跨域教育實踐現場" class="brand-avatar" decoding="async">
+          <span class="brand-status-dot"></span>
+        </div>
+        <div class="brand-info">
+          <span class="brand-name has-short-brand"><span class="brand-name-text"><span class="brand-full-desktop">徐秉鴻 老師</span><span class="brand-short-mobile">徐秉鴻</span></span> <span class="brand-sust-pill">🏆 獲獎與證書</span></span>
+          <span class="brand-role">苗栗縣永貞國小 · 高師大科環所博士班 · 環境教育人員</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="special-sustainability.html" class="btn-outline hide-on-mobile" style="font-size: 0.85rem; padding: 0.45rem 0.85rem;">
+          🌍 永續人物專頁
+        </a>
+        <a href="index.html#curriculum-vitae" class="btn-primary header-back-btn" style="font-size: 0.85rem; padding: 0.48rem 0.95rem;">
+          <span class="btn-back-text-full">&larr; 返回履歷與首頁</span>
+          <span class="btn-back-text-short">&larr; 首頁</span>
+        </a>
+        <button type="button" id="themeToggleBtn" class="btn-icon" title="切換深淺模式" aria-label="切換深淺模式">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button type="button" onclick="window.print()" class="btn-icon hide-on-mobile" title="列印獲獎與證書列表" aria-label="列印獲獎與證書列表">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress-bar" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content" class="awards-page-container">
+    <div class="awards-back-row">
+      <a href="index.html#curriculum-vitae" class="awards-back-link">&larr; 返回「學術履歷與代表性殊榮一覽」</a>
+      <a href="index.html#portfolio-catalog" class="btn-outline" style="font-size: 0.82rem; padding: 0.4rem 0.85rem;">🗂️ 前往全站 1,205 筆成果典藏庫 &rarr;</a>
+    </div>
+
+    <section class="awards-hero">
+      <div class="awards-hero-kicker">📋 官方獲獎紀錄 · 專業證照認證 · 完整佐證索引</div>
+      <h1>徐秉鴻老師「獲獎與證書」完整列表</h1>
+      <p>彙整歷年個人與團隊競賽殊榮、教育部／環境部／國際數位專業證照、指導學生獲獎紀錄、志工服務感謝狀與研習證明，共收錄 <strong>139</strong> 項官方佐證文件。點擊右側「📌 佐證」膠囊即可高畫質即時檢視原件或 PDF 全文。</p>
+      <div class="awards-kpi-strip">
+        <button type="button" class="awards-kpi" data-jump-tab="honors">
+          <span class="awards-kpi-num">34</span>
+          <span class="awards-kpi-label">🏆 競賽獲獎與殊榮</span>
+        </button>
+        <button type="button" class="awards-kpi" data-jump-tab="certifications">
+          <span class="awards-kpi-num">33</span>
+          <span class="awards-kpi-label">📜 專業證照與認證</span>
+        </button>
+        <button type="button" class="awards-kpi" data-jump-tab="mentorship">
+          <span class="awards-kpi-num">27</span>
+          <span class="awards-kpi-label">🎓 指導學生獲獎與榮譽</span>
+        </button>
+        <button type="button" class="awards-kpi" data-jump-tab="engagement">
+          <span class="awards-kpi-num">45</span>
+          <span class="awards-kpi-label">🌿 服務感謝狀與研習認證</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="awards-controls" aria-label="篩選與搜尋獲獎與證書">
+      <div class="awards-tabs" role="tablist">
+        <button type="button" class="awards-tab is-active" data-tab="all" role="tab" aria-selected="true">
+          <span>🌟 全部項目</span><span class="awards-tab-count">139</span>
+        </button>
+        <button type="button" class="awards-tab" data-tab="honors" role="tab" aria-selected="false">
+          <span>🏆 競賽獲獎與殊榮</span><span class="awards-tab-count">34</span>
+        </button>
+        <button type="button" class="awards-tab" data-tab="certifications" role="tab" aria-selected="false">
+          <span>📜 專業證照與認證</span><span class="awards-tab-count">33</span>
+        </button>
+        <button type="button" class="awards-tab" data-tab="mentorship" role="tab" aria-selected="false">
+          <span>🎓 指導學生獲獎</span><span class="awards-tab-count">27</span>
+        </button>
+        <button type="button" class="awards-tab" data-tab="engagement" role="tab" aria-selected="false">
+          <span>🌿 感謝狀與研習證明</span><span class="awards-tab-count">45</span>
+        </button>
+      </div>
+      <div class="awards-search-row">
+        <input type="search" id="awardsSearchInput" class="awards-search-input" placeholder="搜尋獎項、證書、年度或機關（例如：教育部、114、科學探究、Google、借書、足球）..." aria-label="搜尋獲獎與證書">
+        <span id="awardsStatus" class="awards-status">顯示 139 / 139 項</span>
+        <button type="button" id="awardsResetBtn" class="btn-outline" style="min-height: 40px; padding: 0.35rem 0.85rem; font-size: 0.82rem;">重設</button>
+      </div>
+    </section>
+
+    <section class="awards-table-card" aria-label="獲獎與證書佐證列表">
+      <div class="sa-awards-table-wrapper">
+        <table class="sa-awards-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>核定年度</th>
+              <th>獲獎級別與殊榮名稱</th>
+              <th>頒發／主辦機關</th>
+              <th>對應官方佐證</th>
+            </tr>
+          </thead>
+          <tbody id="awardsTableBody"></tbody>
+        </table>
+      </div>
+      <div id="awardsEmptyState" class="awards-empty" style="display: none;">找不到符合條件的獲獎或證書項目，請嘗試其他關鍵字或點選「重設」。</div>
+    </section>
+  </main>
+
+  <div id="awardsLightbox" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="alTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span id="alBadge" class="modal-section-badge">獲獎與證書官方佐證</span>
+          <h2 id="alTitle" class="modal-title">預覽</h2>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="window.closeAwardsLightbox()" aria-label="關閉視窗">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="alViewer" class="modal-viewer-container"></div>
+        <div id="alDescWrap" class="modal-details" style="display: none;">
+          <div id="alDesc" class="modal-body-text"></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <span style="font-size: 0.82rem; color: var(--text-muted);">徐秉鴻老師獲獎與證書官方佐證典藏</span>
+        <div style="display: flex; gap: 0.5rem;">
+          <a id="alDownload" href="#" download class="btn-primary">💾 下載原件</a>
+          <button type="button" class="btn-outline" onclick="window.closeAwardsLightbox()">關閉視窗</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-meta">
+        <strong>徐秉鴻老師 獲獎與證書官方佐證列表（共 139 項）</strong>
+        <span>苗栗縣頭份市永貞國民小學｜國立高雄師範大學 科學教育暨環境教育研究所博士班｜環境部認證環境教育人員</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">成果首頁</a>
+        <a href="index.html#curriculum-vitae">學術履歷</a>
+        <a href="awards.html">🏆 獲獎與證書</a>
+        <a href="special-sustainability.html">🌍 傑出永續教育人物專頁</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const AWARDS_DATA = [{"id": 3780863881, "code": "1-06", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽個人殊榮", "year": "114學年度", "sortYear": 2025, "title": "品德教育－品德主題故事類－全國甲組入選", "org": "教育部", "localFile": "downloads/attachments/3780863881_教育部－【114年教育部品德教育徵稿】 －入選品德主題故事類-甲組.png", "previewImage": "downloads/attachments/3780863881_教育部－【114年教育部品德教育徵稿】 －入選品德主題故事類-甲組.png", "mediaType": "image", "desc": ""}, {"id": 3675130950, "code": "2-16", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽團隊殊榮", "year": "112學年度", "sortYear": 2023, "title": "人權教育教案競賽－全國佳作", "org": "教育部", "localFile": "downloads/attachments/3675130950_教育部－【112年度人權教育教案競賽】－全國佳作.jpg", "previewImage": "downloads/attachments/3675130950_教育部－【112年度人權教育教案競賽】－全國佳作.jpg", "mediaType": "image", "desc": ""}, {"id": 3675131699, "code": "1-01", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽個人殊榮", "year": "110學年度", "sortYear": 2021, "title": "教育實習績優獎－全國實習學生優良獎", "org": "教育部", "localFile": "downloads/attachments/3675131699_教育部－【110年度教育部實習績優獎】－全國實習學生優良獎.jpg", "previewImage": "downloads/attachments/3675131699_教育部－【110年度教育部實習績優獎】－全國實習學生優良獎.jpg", "mediaType": "image", "desc": ""}, {"id": 3954197891, "code": "5-06", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽團隊殊榮", "year": "2026年", "sortYear": 2026, "title": "2026 全國科學探究競賽－教師組全國第三名（銅獎）", "org": "教育部國教署", "localFile": "downloads/attachments/3954197891_國教署－【2026全國科學探究競賽】－教師組全國第三.png", "previewImage": "downloads/attachments/3954197891_國教署－【2026全國科學探究競賽】－教師組全國第三.png", "mediaType": "image", "desc": ""}, {"id": 3675132377, "code": "3-04", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽團隊殊榮", "year": "2025年", "sortYear": 2025, "title": "2025 全國科學探究競賽－指導大專社會組全國第一名（金獎）", "org": "教育部國教署", "localFile": "downloads/attachments/3675132377_國教署－【2025全國科學探究競賽】－指導大專社會組全國第一.png", "previewImage": "downloads/attachments/3675132377_國教署－【2025全國科學探究競賽】－指導大專社會組全國第一.png", "mediaType": "image", "desc": "指導團隊參加教育部國教署「2025 全國科學探究競賽」，榮獲 大專社會組 全國第一名（金獎） 肯定。 深化生活經驗與科學探究之連結，結合探究提問與嚴謹實驗歷程。 【教育部國教署官方成果公告】"}, {"id": 3675134240, "code": "5-07", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽個人殊榮", "year": "2024年", "sortYear": 2024, "title": "2024 全國科學探究競賽－大專社會組「視覺立體影像」全國第三名（銅獎）", "org": "教育部國教署", "localFile": "downloads/attachments/3675134240_國教署－【2024全國科學探究競賽】－參加大專社會組全國第三.jpg", "previewImage": "downloads/attachments/3675134240_國教署－【2024全國科學探究競賽】－參加大專社會組全國第三.jpg", "mediaType": "image", "desc": "參加教育部國教署「2024 全國科學探究競賽」，榮獲 大專社會組「視覺立體影像」全國第三名（銅獎） 佳績。 聚焦生活科學探究實作與創新實驗歷程，深化學童科學核心素養與自主探究能力。 【教育部國教署官方成果公告】"}, {"id": 3675135307, "code": "5-08", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽團隊殊榮", "year": "2023年", "sortYear": 2023, "title": "2023 全國科學探究競賽－教師組兩份並列全國佳作", "org": "教育部國教署", "localFile": "downloads/attachments/3675135307_國教署－【2023全國科學探究競賽】－教師組兩份並列全國佳作.jpg", "previewImage": "downloads/attachments/3675135307_國教署－【2023全國科學探究競賽】－教師組兩份並列全國佳作.jpg", "mediaType": "image", "desc": "參加教育部國教署「2023 全國科學探究競賽」，教師組兩項教學探究設計雙雙榮獲 全國佳作 肯定。 將探究與實作融入課程模組，展現深厚之科學課程設計與實踐能量。 【教育部國教署官方成果公告】"}, {"id": 3675136571, "code": "3-03", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽團隊殊榮", "year": "2022年", "sortYear": 2022, "title": "2022 全國科學探究競賽－指導普門中學團隊全國第一名（首獎）", "org": "教育部國教署", "localFile": "downloads/attachments/3675136571_國教署－【2022全國科學探究競賽】－指導普門中學團隊全國第一.jpg", "previewImage": "downloads/attachments/3675136571_國教署－【2022全國科學探究競賽】－指導普門中學團隊全國第一.jpg", "mediaType": "image", "desc": "指導普門中學學生團隊參加教育部國教署「2022 全國科學探究競賽」，榮獲 全國第一名（首獎） 肯定。 以香蕉假莖結構與生活應用為探究主題，引導學生發揮理論與實作兼具之科學精神。 【教育部國教署官方成果公告】"}, {"id": 3675138811, "code": "5-05", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽團隊殊榮", "year": "2021年", "sortYear": 2021, "title": "2021 教育創新 100－苗栗縣公館國中跨域素讀教師社群", "org": "親子天下", "localFile": "downloads/attachments/3675138811_親子天下－【2021教育創新100】－苗栗縣公館國中跨域素讀教師社群.jpg", "previewImage": "downloads/attachments/3675138811_親子天下－【2021教育創新100】－苗栗縣公館國中跨域素讀教師社群.jpg", "mediaType": "image", "desc": ""}, {"id": 3675139861, "code": "1-11", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽個人殊榮", "year": "2023年", "sortYear": 2023, "title": "2023 永齡希望小學－優良課輔教師（2020–2024）", "org": "鴻海永齡慈善教育基金會", "localFile": "downloads/attachments/3675139861_鴻海永齡－【2023永齡希望小學】－優良課輔教師.jpg", "previewImage": "downloads/attachments/3675139861_鴻海永齡－【2023永齡希望小學】－優良課輔教師.jpg", "mediaType": "image", "desc": "【財團法人永齡教育基金會・希望小學高師大分校優良課輔教師（2020-2024）】 連續多年深耕永齡希望小學課輔與學習扶助弱勢學童陪伴，獲頒永齡教育基金會「優良課輔教師」殊榮肯定。"}, {"id": 3967445400, "code": "4-05", "isOfficialEv": true, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "114學年度", "sortYear": 2025, "title": "苗栗縣 114 學年度國際教育優良課程方案徵選活動－佳作", "org": "苗栗縣政府", "localFile": "downloads/attachments/3967445400_苗栗縣114學年度【國際教育優良課程方案徵選活動】佳作.png", "previewImage": "downloads/attachments/3967445400_苗栗縣114學年度【國際教育優良課程方案徵選活動】佳作.png", "mediaType": "image", "desc": "APA7引用格式： 徐秉鴻、彭仁星、李威駿(2026)。 紅磚窗外有世界：從蘆竹湳古厝看全球文化永續 。教案發表於苗栗縣114學年度「國際教育優良課程方案徵選活動」。中華民國臺灣。"}, {"id": 3958828553, "code": "2-18", "isOfficialEv": true, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "114學年度", "sortYear": 2025, "title": "苗栗縣 114 學年度素養導向優良試題與標準本位評量示例競賽－優選", "org": "苗栗縣政府", "localFile": "downloads/attachments/3958828553_苗栗縣114學年度精進計畫【素養導向優良試題與標準本位評量示例競賽】優選.png", "previewImage": "downloads/attachments/3958828553_苗栗縣114學年度精進計畫【素養導向優良試題與標準本位評量示例競賽】優選.png", "mediaType": "image", "desc": "2. 素養導向優良試題與標準本位評量示例競賽 —— 優選 🥈 試題領域： 六年級數學領域 —— 《基準量與比較量／數學閱讀理解》"}, {"id": 3958829014, "code": "2-17", "isOfficialEv": true, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "114學年度", "sortYear": 2025, "title": "苗栗縣 114 學年度跨領域素養導向課程教案設計組－首獎（第一名）", "org": "苗栗縣政府", "localFile": "downloads/attachments/3958829014_苗栗縣114學年度精進計畫【跨領域素養導向課程教案設計組】首獎.png", "previewImage": "downloads/attachments/3958829014_苗栗縣114學年度精進計畫【跨領域素養導向課程教案設計組】首獎.png", "mediaType": "image", "desc": "1. 跨領域素養導向課程教案設計組 —— 首獎 🥇 教案名稱： 《子竹嚐肉（知足常樂）的跨域尋儒美感歷程》 跨語領域： 語文（國語文）、藝術、綜合活動、校訂課程"}, {"id": 3710130246, "code": "1-07", "isOfficialEv": true, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "114年", "sortYear": 2025, "title": "苗栗縣 114 年度毒品危害防制融入課程教案比賽－特優（第一名）", "org": "苗栗縣政府", "localFile": "downloads/attachments/3710130246_114年度【毒品危害防制融入課程教案比賽】特優.pdf", "previewImage": "downloads/pdf_previews/3710130246_114年度【毒品危害防制融入課程教案比賽】特優_cover_1080p.png", "mediaType": "pdf", "desc": ""}, {"id": 3704810353, "code": "1-08", "isOfficialEv": true, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "114學年度", "sortYear": 2025, "title": "苗栗縣 114 學年度生命教育課程教案徵選－優等（官方結果一覽表）", "org": "苗栗縣政府", "localFile": "downloads/attachments/3704810353_114學年【生命教育課程教案徵選】優等.pdf", "previewImage": "downloads/pdf_previews/3704810353_114學年【生命教育課程教案徵選】優等_cover_1080p.png", "mediaType": "pdf", "desc": ""}, {"id": 3675167563, "code": "2-19", "isOfficialEv": true, "group": "honors", "sectionTitle": "師培院校競賽殊榮", "year": "111學年度", "sortYear": 2022, "title": "111-1《新課綱實務課程》教案比賽－優等", "org": "國立高雄師範大學", "localFile": "downloads/attachments/3675167563_111-1【新課綱實務課程教案比賽】優等.jpg", "previewImage": "downloads/attachments/3675167563_111-1【新課綱實務課程教案比賽】優等.jpg", "mediaType": "image", "desc": ""}, {"id": 4100000001, "code": "H-01", "isOfficialEv": false, "group": "honors", "sectionTitle": "全國性競賽個人殊榮", "year": "2026年", "sortYear": 2026, "title": "2026 台灣傑出永續教育人物獎（國民小學組）｜人物專輯", "org": "台灣永續能源研究基金會（TAISE）× 緯創資通", "localFile": "downloads/sustainability_award/portrait_awardee.jpg", "previewImage": "downloads/sustainability_award/portrait_awardee.jpg", "mediaType": "image", "desc": "【確定獲獎】2026 台灣傑出永續教育人物獎（國民小學組）｜人物專輯文字稿 徐秉鴻 ｜苗栗縣頭份市永貞國民小學｜教師兼文書組長 一盆多肉植物教孩子認識生命的韌性；閱讀程度不一的孩子，在適性教學與永續行動裡各有能做的事。 多肉植物在乾旱裡把水存起來，撐過缺水的日子。苗栗縣頭份市永貞國小教師兼文書組長徐秉鴻，擔任導師期間在教室布置了多肉植物角，讓孩子先觀察多肉怎麼度過乾旱，再談人遇到挫折時怎麼調適。「永續教育成於生命覺察，優質教育始於不落一人」，是徐老師寫下的教育信念。 學生替多肉盆器彩繪、包裝，在校慶義賣，所得捐給受飢兒童與在地弱勢長者。班上沒有人置身事外：全班17位學生投入聯合國永續發展目標的學習，並將標誌印在班服上；日常也分工維護"}, {"id": 4100000037, "code": "H-11", "isOfficialEv": false, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "115年度", "sortYear": 2026, "title": "【著作分數證明表】苗栗縣115年度毒品危害防制融入課程教案比賽特優・核給著作分數 0.5 分", "org": "苗栗縣政府教育處", "localFile": "downloads/attachments/4100000037_115反毒教案特優_著作分數證明表.jpg", "previewImage": "downloads/attachments/4100000037_115反毒教案特優_著作分數證明表.jpg", "mediaType": "image", "desc": "核發單位： 苗栗縣政府教育處 作品名稱： 《我「不毒」特！我的健康防衛隊》（國小中年級組特優，115/10/29）｜官方核給著作分數 0.5 分 。"}, {"id": 4100000034, "code": "H-08", "isOfficialEv": false, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "115年", "sortYear": 2026, "title": "【全縣第六名】苗栗縣政府《嗨！「苗」準世界》Podcast 收聽推廣（永貞國小）", "org": "苗栗縣政府", "localFile": "downloads/attachments/4100000034_2026嗨苗準世界Podcast第六名.jpg", "previewImage": "downloads/attachments/4100000034_2026嗨苗準世界Podcast第六名.jpg", "mediaType": "image", "desc": "頒發單位： 苗栗縣政府（府教務字第 1140228253 號） 頒獎日期： 中華民國 115 年 6 月 26 日｜《嗨！「苗」準世界》Podcast 收聽推廣榮獲全縣第六名。"}, {"id": 4100000006, "code": "H-05", "isOfficialEv": false, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "115年度", "sortYear": 2026, "title": "【著作分數證明表】苗栗縣115年度生命教育課程教案比賽優等・核給著作分數 0.4 分官方證明", "org": "苗栗縣政府教育處", "localFile": "downloads/attachments/4100000006_115生命教育教案優等_著作分數證明表.jpg", "previewImage": "downloads/attachments/4100000006_115生命教育教案優等_著作分數證明表.jpg", "mediaType": "image", "desc": "苗栗縣政府教育處核發《苗栗縣 115 年度生命教育課程教案比賽著作分數證明表》：永貞國小徐秉鴻老師以著作《美感轉譯的知足常樂畫室》榮獲 優等 ，核給著作分數 0.4 分 （成績公佈日：115/11/9）。"}, {"id": 4100000005, "code": "H-04", "isOfficialEv": false, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "115年度", "sortYear": 2026, "title": "【優等獎狀】苗栗縣115年度「生命教育議題融入課程教案示例徵件計畫比賽」優等（《美感轉譯的知足常樂畫室》）", "org": "苗栗縣政府", "localFile": "downloads/attachments/4100000005_115生命教育融入課程教案_優等獎狀.jpg", "previewImage": "downloads/attachments/4100000005_115生命教育融入課程教案_優等獎狀.jpg", "mediaType": "image", "desc": "獲獎殊榮： 苗栗縣 115 年度「生命教育議題融入課程教案示例徵件計畫比賽」 優等 （Certificate of Merit — Excellence Award，核定著作分數 0.4 分）。 作品名稱： 《美感轉譯的知足常樂畫室》（作者：永貞國小 徐秉鴻老師） 核發字號與日期： 苗栗縣政府 府教特字第 1150144343 號（中華民國 115 年 12 月 1 日，縣長 鍾東錦）。"}, {"id": 4100000003, "code": "H-03", "isOfficialEv": false, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "115年度", "sortYear": 2026, "title": "【官方獲獎名單】苗栗縣115年度「毒品危害防制融入課程教案比賽」國小中年級組特優核定公告", "org": "苗栗縣政府教育處", "localFile": "downloads/attachments/4100000003_115反毒教案_官方獲獎名單.jpg", "previewImage": "downloads/attachments/4100000003_115反毒教案_官方獲獎名單.jpg", "mediaType": "image", "desc": "苗栗縣 115 年度「毒品危害防制融入課程教案比賽」官方公告獲獎名單（附件二）：永貞國小徐秉鴻老師以《我不「毒」特！我的健康防衛隊》榮獲國小中年級組 特優 。"}, {"id": 4100000002, "code": "H-02", "isOfficialEv": false, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "115年度", "sortYear": 2026, "title": "【特優獎狀】苗栗縣115年度「毒品危害防制融入課程教案比賽」國小中年級組 特優（《我「不毒」特！我的健康防衛隊》）", "org": "苗栗縣政府", "localFile": "downloads/attachments/4100000002_115反毒融入課程教案_特優獎狀.jpg", "previewImage": "downloads/attachments/4100000002_115反毒融入課程教案_特優獎狀.jpg", "mediaType": "image", "desc": "獲獎殊榮： 苗栗縣 115 年度「毒品危害防制融入課程教案比賽」國小中年級組 特優 （全縣最高榮譽，核定著作分數 0.5 分）。 作品名稱： 《我「不毒」特！我的健康防衛隊》（作者：苗栗縣永貞國小 徐秉鴻老師） 核發字號與日期： 苗栗縣政府 府教特字第 1150128562 號（中華民國 115 年 10 月 29 日，縣長 鍾東錦）。"}, {"id": 4100000038, "code": "H-12", "isOfficialEv": false, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "114學年度", "sortYear": 2025, "title": "【著作分數證明表】苗栗縣114學年度標準本位評量示例競賽優選・核給著作分數 0.3 分", "org": "苗栗縣政府教育處", "localFile": "downloads/attachments/4100000038_114標準本位評量優選_著作分數成績表.jpg", "previewImage": "downloads/attachments/4100000038_114標準本位評量優選_著作分數成績表.jpg", "mediaType": "image", "desc": "核發單位： 苗栗縣政府教育處 競賽項目： 114 學年度素養導向優良試題與標準本位評量示例競賽（數學領域優選，115/03）｜官方核給著作分數 0.3 分 。"}, {"id": 4100000036, "code": "H-10", "isOfficialEv": false, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "114年度", "sortYear": 2025, "title": "【著作分數證明表】苗栗縣114年度毒品危害防制融入課程教案比賽特優・核給著作分數 0.5 分", "org": "苗栗縣政府教育處", "localFile": "downloads/attachments/4100000036_114反毒教案特優_著作分數證明表.jpg", "previewImage": "downloads/attachments/4100000036_114反毒教案特優_著作分數證明表.jpg", "mediaType": "image", "desc": "核發單位： 苗栗縣政府教育處 作品名稱： 《閱讀與思辨：「永」遠堅「貞」，堅守拒毒》（國小高年級組特優，114/10/29）｜官方核給著作分數 0.5 分 。"}, {"id": 4100000035, "code": "H-09", "isOfficialEv": false, "group": "honors", "sectionTitle": "地區性競賽殊榮", "year": "114年", "sortYear": 2025, "title": "【優等獎狀】苗栗縣114年度「生命教育議題融入課程教案示例徵件計畫比賽」優等", "org": "苗栗縣政府", "localFile": "downloads/attachments/4100000035_114生命教育融入課程教案_優等獎狀.jpg", "previewImage": "downloads/attachments/4100000035_114生命教育融入課程教案_優等獎狀.jpg", "mediaType": "image", "desc": "頒發單位： 苗栗縣政府（府教特字第 1140136136 號） 頒獎日期： 中華民國 114 年 12 月 1 日｜同屆以《快樂的祕密配方──從閱讀中認識情緒、學會感恩與助人》與《我，是誰？我們，是誰？》兩件作品雙獲優等（各核給著作分數 0.4 分）。"}, {"id": 4100000033, "code": "H-07", "isOfficialEv": false, "group": "honors", "sectionTitle": "全國性競賽團隊殊榮", "year": "114年", "sortYear": 2025, "title": "【年度推薦學校】2025 明日閱讀日「年度推薦學校」獎狀（苗栗縣永貞國小）", "org": "國立中央大學 × 社團法人中華明日閱讀協會", "localFile": "downloads/attachments/4100000033_2025明日閱讀年度推薦學校.jpg", "previewImage": "downloads/attachments/4100000033_2025明日閱讀年度推薦學校.jpg", "mediaType": "image", "desc": "頒發單位： 國立中央大學 × 社團法人中華明日閱讀協會 獲獎日期： 中華民國 114 年 12 月 12 日｜肯定苗栗縣頭份市永貞國民小學推動身教式持續安靜閱讀（MSSR）與晨讀運動之卓越成果。"}, {"id": 3745170915, "code": "1-06", "isOfficialEv": true, "group": "honors", "sectionTitle": "全國性競賽個人殊榮", "year": "114學年度", "sortYear": 2025, "title": "品德教育－品德主題故事類－全國甲組入選（PDF 公文／佐證）", "org": "教育部", "localFile": "downloads/attachments/3745170915_教育部－【114年教育部品德教育徵稿】 －入選品德主題故事類-甲組.pdf", "previewImage": "downloads/pdf_previews/3745170915_教育部－【114年教育部品德教育徵稿】 －入選品德主題故事類-甲組_cover_1080p.png", "mediaType": "pdf", "desc": ""}, {"id": 4100000032, "code": "H-06", "isOfficialEv": false, "group": "honors", "sectionTitle": "全國性競賽個人殊榮", "year": "2023年", "sortYear": 2023, "title": "【獎勵狀】永齡基金會 Class of 2023 畢業祝福獎勵狀", "org": "永齡基金會", "localFile": "downloads/attachments/4100000032_2023永齡基金會獎勵狀.jpg", "previewImage": "downloads/attachments/4100000032_2023永齡基金會獎勵狀.jpg", "mediaType": "image", "desc": "頒發單位： 永齡基金會（創辦人郭台銘敬賀） 年度： Class of 2023（2023 年 6 月）｜肯定永齡希望小學課輔團隊成員投入弱勢學童陪伴與教育服務之實踐精神。"}, {"id": 3833479480, "code": "H-17", "isOfficialEv": false, "group": "honors", "sectionTitle": "師培院校競賽殊榮", "year": "112年", "sortYear": 2023, "title": "112【國立高雄師範大學師資培育獎學金受獎生】", "org": "國立高雄師範大學 × 教育部", "localFile": "downloads/attachments/3833479480_112【國立高雄師範大學師資培育獎學金受獎生】.jpg", "previewImage": "downloads/attachments/3833479480_112【國立高雄師範大學師資培育獎學金受獎生】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675212755, "code": "H-15", "isOfficialEv": false, "group": "honors", "sectionTitle": "師培院校競賽殊榮", "year": "111年", "sortYear": 2022, "title": "111年【教師甄試三折頁製作三部曲培訓及競賽】佳作", "org": "國立高雄師範大學師培處", "localFile": "downloads/attachments/3675212755_111年【教師甄試三折頁製作三部曲培訓及競賽】佳作.jpg", "previewImage": "downloads/attachments/3675212755_111年【教師甄試三折頁製作三部曲培訓及競賽】佳作.jpg", "mediaType": "image", "desc": ""}, {"id": 3675194945, "code": "H-16", "isOfficialEv": false, "group": "honors", "sectionTitle": "師培院校競賽殊榮", "year": "110年", "sortYear": 2021, "title": "110【國立高雄師範大學實習學生優良獎】", "org": "國立高雄師範大學", "localFile": "downloads/attachments/3675194945_110【國立高雄師範大學實習學生優良獎】.png", "previewImage": "downloads/attachments/3675194945_110【國立高雄師範大學實習學生優良獎】.png", "mediaType": "image", "desc": ""}, {"id": 3675166871, "code": "H-14", "isOfficialEv": false, "group": "honors", "sectionTitle": "師培院校競賽殊榮", "year": "110年", "sortYear": 2021, "title": "110年【教師甄試三折頁製作三部曲培訓及競賽】第三名", "org": "國立高雄師範大學師培處", "localFile": "downloads/attachments/3675166871_110年【教師甄試三折頁製作三部曲培訓及競賽】第三名.jpg", "previewImage": "downloads/attachments/3675166871_110年【教師甄試三折頁製作三部曲培訓及競賽】第三名.jpg", "mediaType": "image", "desc": ""}, {"id": 4100000039, "code": "H-13", "isOfficialEv": false, "group": "honors", "sectionTitle": "師培院校競賽殊榮", "year": "109年", "sortYear": 2020, "title": "【德育獎】國立高雄師範大學數學系 學行表現優良獎狀（109年6月）", "org": "國立高雄師範大學", "localFile": "downloads/attachments/4100000039_高師大數學系學行優良德育獎.jpg", "previewImage": "downloads/attachments/4100000039_高師大數學系學行優良德育獎.jpg", "mediaType": "image", "desc": "頒發單位： 國立高雄師範大學（校長吳連賞） 頒獎日期： 中華民國 109 年 6 月｜在學修業期間學行表現優良，特頒獎狀以資鼓勵。"}, {"id": 4100000031, "code": "C-02", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2025–2029", "sortYear": 2029, "title": "Gemini Certified Educator 展期認證證書（效期至 2029/04/25）", "org": "Google for Education", "localFile": "downloads/attachments/4100000031_Gemini_Certified_Educator_2026_2029.pdf", "previewImage": "downloads/pdf_previews/4100000031_Gemini_Certified_Educator_2026_2029_cover.jpg", "mediaType": "pdf", "desc": "頒發機構： Google for Education 發證日期： 2025/09/13｜ 展期有效期限： 2029/04/25（PDF 原始認證文件）。"}, {"id": 3675127787, "code": "C-20", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "112–117年", "sortYear": 2028, "title": "環境部認證環境教育人員－學校及社會環境教育領域（字號：(112)環署訓證字第EP106004號）", "org": "環境部", "localFile": "downloads/attachments/3675127787_環境部－【環境教育人員認證】－學校及社會環境教育領域.jpg", "previewImage": "downloads/attachments/3675127787_環境部－【環境教育人員認證】－學校及社會環境教育領域.jpg", "mediaType": "image", "desc": "【環境部認證環境教育人員】 認證領域：學校及社會環境教育領域 證書字號：(112)環署訓證字第EP106004號"}, {"id": 4100000030, "code": "C-01", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2026年", "sortYear": 2026, "title": "Padlet Certified Black Belt 2026 官方數位認證徽章", "org": "Padlet", "localFile": "downloads/attachments/4100000030_Padlet_Black_Belt_Badge_2026.png", "previewImage": "downloads/attachments/4100000030_Padlet_Black_Belt_Badge_2026.png", "mediaType": "image", "desc": "頒發機構： Padlet 認證項目： 2026 Padlet Certified Black Belt 官方數位認證徽章（全球前 0.1% 頂尖創作者榮譽徽章）。"}, {"id": 4062826860, "code": "C-28", "isOfficialEv": false, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "115年", "sortYear": 2026, "title": "夢的Ｎ次方【課堂實踐家】發表證明書", "org": "教育部國教署（夢的 N 次方）", "localFile": "downloads/attachments/4062826860_夢的Ｎ次方【課堂實踐家】發表證明書.png", "previewImage": "downloads/attachments/4062826860_夢的Ｎ次方【課堂實踐家】發表證明書.png", "mediaType": "image", "desc": ""}, {"id": 4046257031, "code": "1-04", "isOfficialEv": true, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "115年", "sortYear": 2026, "title": "115 年度圖書館閱讀推動教師國小初階研習證明書", "org": "國立臺灣師範大學", "localFile": "downloads/attachments/4046257031_115年度圖書教師國小初階研習證明書.png", "previewImage": "downloads/attachments/4046257031_115年度圖書教師國小初階研習證明書.png", "mediaType": "image", "desc": ""}, {"id": 4046256391, "code": "C-21", "isOfficialEv": false, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "115年度", "sortYear": 2026, "title": "115年度圖書教師國中初階研習證明書", "org": "國立臺灣師範大學 × 教育部國教署", "localFile": "downloads/attachments/4046256391_115年度圖書教師國中初階研習證明書.png", "previewImage": "downloads/attachments/4046256391_115年度圖書教師國中初階研習證明書.png", "mediaType": "image", "desc": ""}, {"id": 3994245610, "code": "1-05", "isOfficialEv": true, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "115年", "sortYear": 2026, "title": "明日閱讀認證－聊書典範教師證書", "org": "社團法人中華明日閱讀協會", "localFile": "downloads/attachments/3994245610_明日閱讀認證-聊書典範教師.png", "previewImage": "downloads/attachments/3994245610_明日閱讀認證-聊書典範教師.png", "mediaType": "image", "desc": ""}, {"id": 3877644438, "code": "C-26", "isOfficialEv": false, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "115年", "sortYear": 2026, "title": "115年全國圖書教師磨課師(進階研習)", "org": "國立臺灣師範大學 × 教育部國教署", "localFile": "downloads/attachments/3877644438_115年全國圖書教師磨課師(進階研習).png", "previewImage": "downloads/attachments/3877644438_115年全國圖書教師磨課師(進階研習).png", "mediaType": "image", "desc": ""}, {"id": 3739122144, "code": "C-03", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2026年", "sortYear": 2026, "title": "Padlet 官方認證教育家榮譽證書", "org": "Padlet", "localFile": "downloads/attachments/3739122144_post_3739122144.jpg", "previewImage": "downloads/attachments/3739122144_post_3739122144.jpg", "mediaType": "image", "desc": ""}, {"id": 3735414535, "code": "C-07", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2026年", "sortYear": 2026, "title": "Gemini Certified University Student", "org": "Google for Education", "localFile": "downloads/attachments/3735414535_Gemini Certified University Student.jpg", "previewImage": "downloads/attachments/3735414535_Gemini Certified University Student.jpg", "mediaType": "image", "desc": ""}, {"id": 3729368656, "code": "C-09", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2026年", "sortYear": 2026, "title": "Padlet Red_Belt_Certificate_2026", "org": "Padlet", "localFile": "downloads/attachments/3729368656_Padlet Red_Belt_Certificate_2026.jpg", "previewImage": "downloads/attachments/3729368656_Padlet Red_Belt_Certificate_2026.jpg", "mediaType": "image", "desc": ""}, {"id": 3994245317, "code": "C-27", "isOfficialEv": false, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "114學年度", "sortYear": 2025, "title": "114學年度-明日英文聽讀教師認證", "org": "國立中央大學 × 社團法人中華明日閱讀協會", "localFile": "downloads/attachments/3994245317_114學年度-明日英文聽讀教師認證.png", "previewImage": "downloads/attachments/3994245317_114學年度-明日英文聽讀教師認證.png", "mediaType": "image", "desc": ""}, {"id": 3877645360, "code": "C-25", "isOfficialEv": false, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "114年", "sortYear": 2025, "title": "114年全國圖書教師磨課師(初階研習)", "org": "國立臺灣師範大學 × 教育部國教署", "localFile": "downloads/attachments/3877645360_114年全國圖書教師磨課師(初階研習).png", "previewImage": "downloads/attachments/3877645360_114年全國圖書教師磨課師(初階研習).png", "mediaType": "image", "desc": ""}, {"id": 3735415776, "code": "C-10", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2025年", "sortYear": 2025, "title": "Google Workspace Docs - Part 1", "org": "Google for Education", "localFile": "downloads/attachments/3735415776_Google Workspace Docs - Part 1.jpg", "previewImage": "downloads/attachments/3735415776_Google Workspace Docs - Part 1.jpg", "mediaType": "image", "desc": ""}, {"id": 3735415761, "code": "C-11", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2025年", "sortYear": 2025, "title": "Google Make Art with Google Sheets", "org": "Google for Education", "localFile": "downloads/attachments/3735415761_Google Make Art with Google Sheets.jpg", "previewImage": "downloads/attachments/3735415761_Google Make Art with Google Sheets.jpg", "mediaType": "image", "desc": ""}, {"id": 3735287806, "code": "C-04", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2025年", "sortYear": 2025, "title": "Google Certified Educator Level 2", "org": "Google for Education", "localFile": "downloads/attachments/3735287806_Google Certified Educator Level 2.jpg", "previewImage": "downloads/attachments/3735287806_Google Certified Educator Level 2.jpg", "mediaType": "image", "desc": ""}, {"id": 3735270105, "code": "C-06", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2025年", "sortYear": 2025, "title": "Gemini Certified Faculty", "org": "Google for Education", "localFile": "downloads/attachments/3735270105_Gemini Certified Faculty_.jpg", "previewImage": "downloads/attachments/3735270105_Gemini Certified Faculty_.jpg", "mediaType": "image", "desc": ""}, {"id": 3734815970, "code": "C-05", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2025年", "sortYear": 2025, "title": "Google Certificate for Educator Level 1", "org": "Google for Education", "localFile": "downloads/attachments/3734815970_Google Certificate for Educator Level 1.jpg", "previewImage": "downloads/attachments/3734815970_Google Certificate for Educator Level 1.jpg", "mediaType": "image", "desc": ""}, {"id": 3719265318, "code": "C-13", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2025年", "sortYear": 2025, "title": "ChatGPT Foundations for Teachers", "org": "OpenAI / Credly", "localFile": "downloads/attachments/3719265318_ChatGPT Foundations for Teachers_.png", "previewImage": "downloads/attachments/3719265318_ChatGPT Foundations for Teachers_.png", "mediaType": "image", "desc": ""}, {"id": 3675204724, "code": "C-12", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2025年", "sortYear": 2025, "title": "Google Understand Your Digital Footprint", "org": "Google for Education", "localFile": "downloads/attachments/3675204724_Google Understand Your Digital Footprint.png", "previewImage": "downloads/attachments/3675204724_Google Understand Your Digital Footprint.png", "mediaType": "image", "desc": ""}, {"id": 3675197939, "code": "1-14", "isOfficialEv": true, "group": "certifications", "sectionTitle": "教育專業證書", "year": "114年", "sortYear": 2025, "title": "國小教師「數位教學能力檢測」精熟級證書", "org": "教育部", "localFile": "downloads/attachments/3675197939_【數位教學能力檢測】精熟級.png", "previewImage": "downloads/attachments/3675197939_【數位教學能力檢測】精熟級.png", "mediaType": "image", "desc": ""}, {"id": 3675193808, "code": "C-23", "isOfficialEv": false, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "114年度", "sortYear": 2025, "title": "114年度國小圖書館閱讀推動教師教育訓練(初階研習)", "org": "國立臺灣師範大學 × 教育部國教署", "localFile": "downloads/attachments/3675193808_114年度國小圖書館閱讀推動教師教育訓練(初階研習).png", "previewImage": "downloads/attachments/3675193808_114年度國小圖書館閱讀推動教師教育訓練(初階研習).png", "mediaType": "image", "desc": ""}, {"id": 3675180439, "code": "C-08", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2025年", "sortYear": 2025, "title": "Gemini Certified Educator", "org": "Google for Education", "localFile": "downloads/attachments/3675180439_Gemini Certified Educator.jpg", "previewImage": "downloads/attachments/3675180439_Gemini Certified Educator.jpg", "mediaType": "image", "desc": ""}, {"id": 3675174631, "code": "C-24", "isOfficialEv": false, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "114年", "sortYear": 2025, "title": "114年全國圖書教師磨課師(進階課程)", "org": "國立臺灣師範大學 × 教育部國教署", "localFile": "downloads/attachments/3675174631_114年全國圖書教師磨課師(進階課程).png", "previewImage": "downloads/attachments/3675174631_114年全國圖書教師磨課師(進階課程).png", "mediaType": "image", "desc": ""}, {"id": 3675146030, "code": "C-18", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2024–2025年", "sortYear": 2025, "title": "PaGamO Level2 素養家", "org": "PaGamO 幫你優", "localFile": "downloads/attachments/3675146030_PaGamO Level2 素養家.png", "previewImage": "downloads/attachments/3675146030_PaGamO Level2 素養家.png", "mediaType": "image", "desc": ""}, {"id": 3675145408, "code": "C-17", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2024–2025年", "sortYear": 2025, "title": "PaGamO Level1 冒險家", "org": "PaGamO 幫你優", "localFile": "downloads/attachments/3675145408_PaGamO Level1 冒險家.png", "previewImage": "downloads/attachments/3675145408_PaGamO Level1 冒險家.png", "mediaType": "image", "desc": ""}, {"id": 3675144328, "code": "C-19", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "2024–2025年", "sortYear": 2025, "title": "PaGamO Level3 領航家", "org": "PaGamO 幫你優", "localFile": "downloads/attachments/3675144328_PaGamO Level3 領航家.png", "previewImage": "downloads/attachments/3675144328_PaGamO Level3 領航家.png", "mediaType": "image", "desc": ""}, {"id": 3675200901, "code": "C-14", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "112–113年", "sortYear": 2024, "title": "學科知能證書【數學】精熟級", "org": "教育部", "localFile": "downloads/attachments/3675200901_學科知能證書【數學】精熟級.png", "previewImage": "downloads/attachments/3675200901_學科知能證書【數學】精熟級.png", "mediaType": "image", "desc": ""}, {"id": 3675200079, "code": "C-15", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "112–113年", "sortYear": 2024, "title": "學科知能證書【社會】精熟級", "org": "教育部", "localFile": "downloads/attachments/3675200079_學科知能證書【社會】精熟級.png", "previewImage": "downloads/attachments/3675200079_學科知能證書【社會】精熟級.png", "mediaType": "image", "desc": ""}, {"id": 3675199213, "code": "1-13", "isOfficialEv": true, "group": "certifications", "sectionTitle": "教育專業證書", "year": "113年", "sortYear": 2024, "title": "國小教師學科知能評量【自然領域】精熟級證書", "org": "教育部", "localFile": "downloads/attachments/3675199213_學科知能證書【自然】精熟級.png", "previewImage": "downloads/attachments/3675199213_學科知能證書【自然】精熟級.png", "mediaType": "image", "desc": ""}, {"id": 3675185408, "code": "1-12", "isOfficialEv": true, "group": "certifications", "sectionTitle": "教育專業證書", "year": "113年", "sortYear": 2024, "title": "中華民國國民小學合格教師證書（108 課綱）", "org": "教育部", "localFile": "downloads/attachments/3675185408_中華民國國民小學教師證書(108課綱).png", "previewImage": "downloads/attachments/3675185408_中華民國國民小學教師證書(108課綱).png", "mediaType": "image", "desc": ""}, {"id": 3675152857, "code": "C-22", "isOfficialEv": false, "group": "certifications", "sectionTitle": "閱讀教學專業人員證書", "year": "113年", "sortYear": 2024, "title": "113【中央大學明日閱讀MSSR】", "org": "國立中央大學明日閱讀團隊", "localFile": "downloads/attachments/3675152857_113【中央大學明日閱讀MSSR】.jpg", "previewImage": "downloads/attachments/3675152857_113【中央大學明日閱讀MSSR】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675183018, "code": "C-16", "isOfficialEv": false, "group": "certifications", "sectionTitle": "教育專業證書", "year": "109年", "sortYear": 2020, "title": "中華民國中等學校教師證書(99課綱)", "org": "教育部", "localFile": "downloads/attachments/3675183018_中華民國中等學校教師證書(99課綱).png", "previewImage": "downloads/attachments/3675183018_中華民國中等學校教師證書(99課綱).png", "mediaType": "image", "desc": ""}, {"id": 4100000053, "code": "M-07", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "115年", "sortYear": 2026, "title": "【小作家證書】國語日報作品刊登證書（林庭羽同學，115年3月28日）", "org": "財團法人國語日報社", "localFile": "downloads/attachments/4100000053_1150328國語日報小作家證書_林庭羽.jpg", "previewImage": "downloads/attachments/4100000053_1150328國語日報小作家證書_林庭羽.jpg", "mediaType": "image", "desc": "頒發單位： 財團法人國語日報社（董事長孫慶國） 刊登日期： 中華民國 115 年 3 月 28 日｜指導永貞國小林庭羽同學作品榮登《國語日報》，獲頒小作家證書。"}, {"id": 4025639919, "code": "M-15", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "114–115年", "sortYear": 2026, "title": "國語日報刊登【高靖芸、黃祈恩、白羽菲、林庭羽】", "org": "財團法人國語日報社", "localFile": "downloads/attachments/4025639919_國語日報刊登【高靖芸、黃祈恩、白羽菲、林庭羽】.jpg", "previewImage": "downloads/attachments/4025639919_國語日報刊登【高靖芸、黃祈恩、白羽菲、林庭羽】.jpg", "mediaType": "image", "desc": ""}, {"id": 3954206352, "code": "M-25", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導體育競賽獲獎", "year": "115年度", "sortYear": 2026, "title": "苗栗縣115年度縣長盃樂樂棒球錦標賽-六年級運動組-第二名-教練陳加漢、導師徐秉鴻", "org": "苗栗縣政府", "localFile": "downloads/attachments/3954206352_苗栗縣115年度縣長盃樂樂棒球錦標賽-六年級運動組-第二名-教練陳加漢、導師徐秉鴻.png", "previewImage": "downloads/attachments/3954206352_苗栗縣115年度縣長盃樂樂棒球錦標賽-六年級運動組-第二名-教練陳加漢、導師徐秉鴻.png", "mediaType": "image", "desc": ""}, {"id": 3954204598, "code": "3-01", "isOfficialEv": true, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "2026年", "sortYear": 2026, "title": "2026 全國科學探究競賽 國小組入選（指導白羽菲、高靖芸）", "org": "教育部國教署", "localFile": "downloads/attachments/3954204598_【2026全國科學探究競賽】指導白羽菲、高靖芸以「竹節蟲黃二的生命奇蹟」獲得國小組入選.jpg", "previewImage": "downloads/attachments/3954204598_【2026全國科學探究競賽】指導白羽菲、高靖芸以「竹節蟲黃二的生命奇蹟」獲得國小組入選.jpg", "mediaType": "image", "desc": ""}, {"id": 4100000052, "code": "M-06", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "2025年", "sortYear": 2025, "title": "【指導感謝狀】2025 明日說書人博覽會（指導楊雅閑同學）", "org": "國立中央大學 × 社團法人中華明日閱讀協會", "localFile": "downloads/attachments/4100000052_2025明日說書人博覽會感謝狀_指導楊雅閑.jpg", "previewImage": "downloads/attachments/4100000052_2025明日說書人博覽會感謝狀_指導楊雅閑.jpg", "mediaType": "image", "desc": "頒發單位： 國立中央大學 × 社團法人中華明日閱讀協會 日期： 中華民國 114 年 12 月 12 日｜感謝指導永貞國小楊雅閑同學參加「2025 明日說書人博覽會」。"}, {"id": 4100000049, "code": "M-03", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導學生獲獎", "year": "114學年度下學期", "sortYear": 2025, "title": "【班級借書第一】114學年度下學期（六年甲班）圖書館借閱總量 922 冊 高年級組第一名", "org": "苗栗縣頭份市永貞國民小學", "localFile": "downloads/attachments/4100000049_114-2班級借書量第一名_922冊.jpg", "previewImage": "downloads/attachments/4100000049_114-2班級借書量第一名_922冊.jpg", "mediaType": "image", "desc": "頒發單位： 苗栗縣頭份市永貞國民小學（校長鍾瑞蓉） 日期： 中華民國 115 年 6 月 9 日｜六年甲班全班學生 114-2 圖書館借閱書籍共計 922 冊，榮獲高年級組第一名，連四學期蟬聯冠軍。"}, {"id": 4025644308, "code": "M-13", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "113–114學年度", "sortYear": 2025, "title": "學習島嶼-識字英雄榜【持續獎30人次(114-2 7人／114-1 8人／113-2 6人／113-1 9人)】", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/4025644308_學習島嶼-識字英雄榜【持續獎30人次(114-2 7人／114-1 8人／113-2 6人／113-.jpg", "previewImage": "downloads/attachments/4025644308_學習島嶼-識字英雄榜【持續獎30人次(114-2 7人／114-1 8人／113-2 6人／113-.jpg", "mediaType": "image", "desc": ""}, {"id": 4025641565, "code": "M-14", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "113–114學年度", "sortYear": 2025, "title": "學習島嶼-識字英雄榜【全國前20名-林柏語、陳彥彤、鍾柏冠、蘇于睿、饒恩慈】", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/4025641565_學習島嶼-識字英雄榜【全國前20名-林柏語、陳彥彤、鍾柏冠、蘇于睿、饒恩慈】.jpg", "previewImage": "downloads/attachments/4025641565_學習島嶼-識字英雄榜【全國前20名-林柏語、陳彥彤、鍾柏冠、蘇于睿、饒恩慈】.jpg", "mediaType": "image", "desc": ""}, {"id": 4025635727, "code": "M-16", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "114學年度", "sortYear": 2025, "title": "苗栗縣品德小故事-佳作【五年級-白羽菲、饒恩慈；六年級-楊雅閑】", "org": "苗栗縣政府", "localFile": "downloads/attachments/4025635727_苗栗縣品德小故事-佳作【五年級-白羽菲、饒恩慈；六年級-楊雅閑】.jpg", "previewImage": "downloads/attachments/4025635727_苗栗縣品德小故事-佳作【五年級-白羽菲、饒恩慈；六年級-楊雅閑】.jpg", "mediaType": "image", "desc": ""}, {"id": 4025629289, "code": "3-09", "isOfficialEv": true, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "2025年", "sortYear": 2025, "title": "2025 明日說書人博覽會（指導高靖芸同學）", "org": "國立中央大學 × 中華明日閱讀協會", "localFile": "downloads/attachments/4025629289_2025明日說書人博覽會【高靖芸】.jpg", "previewImage": "downloads/attachments/4025629289_2025明日說書人博覽會【高靖芸】.jpg", "mediaType": "image", "desc": ""}, {"id": 3961316206, "code": "M-18", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "114-1學期", "sortYear": 2025, "title": "🏆 114-1「識字英雄榜積分前20名」", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3961316206_🏆 114-1「識字英雄榜積分前20名」.png", "previewImage": "downloads/attachments/3961316206_🏆 114-1「識字英雄榜積分前20名」.png", "mediaType": "image", "desc": ""}, {"id": 3961312248, "code": "M-19", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "114-2學期", "sortYear": 2025, "title": "✨114-2「識字英雄榜全國前20名」", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3961312248_✨114-2「識字英雄榜全國前20名」.png", "previewImage": "downloads/attachments/3961312248_✨114-2「識字英雄榜全國前20名」.png", "mediaType": "image", "desc": ""}, {"id": 3961311978, "code": "M-11", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導學生獲獎", "year": "114-2學期", "sortYear": 2025, "title": "✨114-2 「老師感謝狀」名單", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3961311978_✨114-2 「老師感謝狀」名單.png", "previewImage": "downloads/attachments/3961311978_✨114-2 「老師感謝狀」名單.png", "mediaType": "image", "desc": ""}, {"id": 3904792484, "code": "M-22", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "114年", "sortYear": 2025, "title": "「翰墨鳴華．文狀元」苗栗縣114年文狀元選拔-五年級秀才-饒恩慈同學", "org": "苗栗縣政府", "localFile": "downloads/attachments/3904792484_「翰墨鳴華．文狀元」苗栗縣114年文狀元選拔-五年級秀才-饒恩慈同學.jpg", "previewImage": "downloads/attachments/3904792484_「翰墨鳴華．文狀元」苗栗縣114年文狀元選拔-五年級秀才-饒恩慈同學.jpg", "mediaType": "image", "desc": ""}, {"id": 3904790431, "code": "M-21", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "2025年", "sortYear": 2025, "title": "2025年苗栗縣第28屆夢花文學獎-小夢花兒童詩優選-鍾姿涵同學", "org": "苗栗縣政府文化觀光局", "localFile": "downloads/attachments/3904790431_2025年苗栗縣第28屆夢花文學獎-小夢花兒童詩優選-鍾姿涵同學.png", "previewImage": "downloads/attachments/3904790431_2025年苗栗縣第28屆夢花文學獎-小夢花兒童詩優選-鍾姿涵同學.png", "mediaType": "image", "desc": ""}, {"id": 3851661717, "code": "M-24", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導體育競賽獲獎", "year": "114年度", "sortYear": 2025, "title": "苗栗縣114年度縣長盃樂樂棒球錦標賽-五年級-第三名-教練呂建明、導師徐秉鴻", "org": "苗栗縣政府", "localFile": "downloads/attachments/3851661717_苗栗縣114年度縣長盃樂樂棒球錦標賽-五年級-第三名-教練呂建明、導師徐秉鴻.png", "previewImage": "downloads/attachments/3851661717_苗栗縣114年度縣長盃樂樂棒球錦標賽-五年級-第三名-教練呂建明、導師徐秉鴻.png", "mediaType": "image", "desc": ""}, {"id": 3851659128, "code": "M-20", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "2025年", "sortYear": 2025, "title": "2025明日說書人博覽會【楊雅閑】", "org": "國立中央大學 × 社團法人中華明日閱讀協會", "localFile": "downloads/attachments/3851659128_2025明日說書人博覽會【楊雅閑】.jpg", "previewImage": "downloads/attachments/3851659128_2025明日說書人博覽會【楊雅閑】.jpg", "mediaType": "image", "desc": ""}, {"id": 3851657733, "code": "M-12", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導學生獲獎", "year": "114學年度", "sortYear": 2025, "title": "『慧鏡悅心』～ 校園展心韌性桌布體驗", "org": "苗栗縣政府／校際展演", "localFile": "downloads/attachments/3851657733_『慧鏡悅心』～ 校園展心韌性桌布體驗.png", "previewImage": "downloads/attachments/3851657733_『慧鏡悅心』～ 校園展心韌性桌布體驗.png", "mediaType": "image", "desc": ""}, {"id": 4100000055, "code": "M-09", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導體育競賽獲獎", "year": "113年", "sortYear": 2024, "title": "【全縣第三名】113年苗栗縣第26屆縣長盃全國五人制足球錦標賽 學校三年級組第三名", "org": "苗栗縣政府", "localFile": "downloads/attachments/4100000055_113苗栗縣縣長盃全國五人制足球三年級組第三名.jpg", "previewImage": "downloads/attachments/4100000055_113苗栗縣縣長盃全國五人制足球三年級組第三名.jpg", "mediaType": "image", "desc": "頒發單位： 苗栗縣政府（府教體字第 1130023059 號） 頒獎日期： 中華民國 113 年 10 月 24 日｜指導學生參加 113 年苗栗縣第 26 屆縣長盃全國五人制足球錦標賽，榮獲 學校三年級組第三名 。"}, {"id": 4100000054, "code": "M-08", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導體育競賽獲獎", "year": "113年", "sortYear": 2024, "title": "【全縣第一名】113年苗栗縣第26屆縣長盃全國五人制足球錦標賽 學校六年級組第一名", "org": "苗栗縣政府", "localFile": "downloads/attachments/4100000054_113苗栗縣縣長盃全國五人制足球六年級組第一名.jpg", "previewImage": "downloads/attachments/4100000054_113苗栗縣縣長盃全國五人制足球六年級組第一名.jpg", "mediaType": "image", "desc": "頒發單位： 苗栗縣政府（府教體字第 1130023059 號） 頒獎日期： 中華民國 113 年 10 月 22 日｜指導學生參加 113 年苗栗縣第 26 屆縣長盃全國五人制足球錦標賽，榮獲 學校六年級組第一名 。"}, {"id": 4100000051, "code": "M-05", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "113學年度下學期", "sortYear": 2024, "title": "【全國第七名】113-2 學習島嶼－識字英雄榜（林柏語同學）", "org": "國立高雄師範大學閱讀評量與教學中心 × 教育部國教署", "localFile": "downloads/attachments/4100000051_113-2學習島嶼識字英雄榜全國第七名_林柏語.jpg", "previewImage": "downloads/attachments/4100000051_113-2學習島嶼識字英雄榜全國第七名_林柏語.jpg", "mediaType": "image", "desc": "頒發單位： 國立高雄師範大學閱讀評量與教學中心（主任方金雅）兼教育部國教署識字量測驗計畫主持人 日期： 中華民國 114 年 6 月 20 日｜指導永貞國小五年甲班林柏語同學參加 113-2「學習島嶼－識字英雄榜」榮獲 全國排名第七 。"}, {"id": 4100000050, "code": "M-04", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導學生獲獎", "year": "113學年度", "sortYear": 2024, "title": "【班級優等】113學年度校內英語多元展能競賽 五年級組優等（五年甲班）", "org": "苗栗縣頭份市永貞國民小學", "localFile": "downloads/attachments/4100000050_113英語多元展能競賽優等.jpg", "previewImage": "downloads/attachments/4100000050_113英語多元展能競賽優等.jpg", "mediaType": "image", "desc": "頒發單位： 苗栗縣頭份市永貞國民小學（校長鍾瑞蓉） 日期： 中華民國 114 年 5 月 1 日｜五年甲班參加 113 學年度校內英語多元展能競賽榮獲五年級組優等。"}, {"id": 4100000048, "code": "M-02", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導學生獲獎", "year": "113學年度下學期", "sortYear": 2024, "title": "【班級借書第一】113學年度下學期（五年甲班）圖書館借閱總量 913 冊 高年級組第一名", "org": "苗栗縣頭份市永貞國民小學", "localFile": "downloads/attachments/4100000048_113-2班級借書量第一名_913冊.jpg", "previewImage": "downloads/attachments/4100000048_113-2班級借書量第一名_913冊.jpg", "mediaType": "image", "desc": "頒發單位： 苗栗縣頭份市永貞國民小學（校長鍾瑞蓉） 日期： 中華民國 114 年 6 月 25 日｜五年甲班全班學生 113-2 圖書館借閱書籍共計 913 冊，榮獲高年級組第一名。"}, {"id": 4100000047, "code": "M-01", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導學生獲獎", "year": "113學年度上學期", "sortYear": 2024, "title": "【班級借書第一】113學年度上學期（五年甲班）圖書館借閱總量 823 冊 高年級組第一名", "org": "苗栗縣頭份市永貞國民小學", "localFile": "downloads/attachments/4100000047_113-1班級借書量第一名_823冊.jpg", "previewImage": "downloads/attachments/4100000047_113-1班級借書量第一名_823冊.jpg", "mediaType": "image", "desc": "頒發單位： 苗栗縣頭份市永貞國民小學（校長鍾瑞蓉） 日期： 中華民國 114 年 1 月 20 日｜五年甲班全班學生 113-1 圖書館借閱書籍共計 823 冊，榮獲高年級組第一名。"}, {"id": 3961318878, "code": "M-17", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導語文競賽獲獎", "year": "113-1學期", "sortYear": 2024, "title": "🎖️113-1「持續學習獎」", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3961318878_🎖️113-1「持續學習獎」.png", "previewImage": "downloads/attachments/3961318878_🎖️113-1「持續學習獎」.png", "mediaType": "image", "desc": ""}, {"id": 3961318485, "code": "M-10", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導學生獲獎", "year": "113-1學期", "sortYear": 2024, "title": "🏆 113-1「學習島嶼識字英雄榜」積分前20名", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3961318485_🏆 113-1「學習島嶼識字英雄榜」積分前20名.png", "previewImage": "downloads/attachments/3961318485_🏆 113-1「學習島嶼識字英雄榜」積分前20名.png", "mediaType": "image", "desc": ""}, {"id": 3851661336, "code": "M-23", "isOfficialEv": false, "group": "mentorship", "sectionTitle": "指導體育競賽獲獎", "year": "113年度", "sortYear": 2024, "title": "苗栗縣113年度體育會理事長盃樂樂棒球錦標賽-五年級組-第三名-教練呂建明、教練陳加漢、導師徐秉鴻", "org": "苗栗縣體育會／苗栗縣政府", "localFile": "downloads/attachments/3851661336_苗栗縣113年度體育會理事長盃樂樂棒球錦標賽-五年級組-第三名-教練呂建明、教練陳加漢、導師徐秉鴻.jpg", "previewImage": "downloads/attachments/3851661336_苗栗縣113年度體育會理事長盃樂樂棒球錦標賽-五年級組-第三名-教練呂建明、教練陳加漢、導師徐秉鴻.jpg", "mediaType": "image", "desc": ""}, {"id": 4100000010, "code": "E-01", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "2026年", "sortYear": 2026, "title": "【感謝狀】2026 永續台灣創意教案徵件活動 感謝狀（天下雜誌 × 天下雜誌教育基金會 × 國教署）", "org": "天下雜誌 × 天下雜誌教育基金會 × 教育部國教署", "localFile": "downloads/attachments/4100000010_2026永續台灣創意教案徵件_感謝狀.pdf", "previewImage": "downloads/attachments/4100000010_2026永續台灣創意教案徵件_感謝狀_cover.jpg", "mediaType": "pdf", "desc": "頒發單位： 天下雜誌 × 財團法人天下雜誌教育基金會（教育部國民及學前教育署指導） 受贈團隊： 永貞國小 徐秉鴻、彭仁星、王佩婷、鍾瑞蓉、陳怡君 團隊（2026 年 12 月 12 日） 獲頒事由： 共同設計並參與 2026 永續台灣創意教案徵件活動，推動校園永續行動與環境素養教學。"}, {"id": 4062820971, "code": "E-24", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育部計畫與行政認證", "year": "115學年度", "sortYear": 2026, "title": "115跨領域美感教育卓越領航計畫推動【標竿學校】", "org": "教育部 × 國立臺灣師範大學", "localFile": "downloads/attachments/4062820971_115跨領域美感教育卓越領航計畫推動【標竿學校】.png", "previewImage": "downloads/attachments/4062820971_115跨領域美感教育卓越領航計畫推動【標竿學校】.png", "mediaType": "image", "desc": ""}, {"id": 3961310170, "code": "E-31", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "114-2學期", "sortYear": 2025, "title": "114-2學習島嶼【老師感謝狀】", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3961310170_114-2學習島嶼【老師感謝狀】.png", "previewImage": "downloads/attachments/3961310170_114-2學習島嶼【老師感謝狀】.png", "mediaType": "image", "desc": ""}, {"id": 3773261009, "code": "E-30", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "114-1學期", "sortYear": 2025, "title": "114-1學習島嶼【老師感謝狀】", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3773261009_114-1學習島嶼【老師感謝狀】.png", "previewImage": "downloads/attachments/3773261009_114-1學習島嶼【老師感謝狀】.png", "mediaType": "image", "desc": ""}, {"id": 3675179329, "code": "E-34", "isOfficialEv": false, "group": "engagement", "sectionTitle": "廣播電台分享", "year": "2025年", "sortYear": 2025, "title": "2025【教育廣播電台分享】證明", "org": "國立教育廣播電臺", "localFile": "downloads/attachments/3675179329_2025【教育廣播電台分享】證明.jpg", "previewImage": "downloads/attachments/3675179329_2025【教育廣播電台分享】證明.jpg", "mediaType": "image", "desc": ""}, {"id": 3675165288, "code": "E-23", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育部計畫與行政認證", "year": "114學年度", "sortYear": 2025, "title": "114跨領域美感教育卓越領航計畫推動【種子學校】", "org": "教育部 × 國立臺灣師範大學", "localFile": "downloads/attachments/3675165288_114跨領域美感教育卓越領航計畫推動【種子學校】.jpg", "previewImage": "downloads/attachments/3675165288_114跨領域美感教育卓越領航計畫推動【種子學校】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675148305, "code": "E-16", "isOfficialEv": false, "group": "engagement", "sectionTitle": "學習扶助", "year": "114年", "sortYear": 2025, "title": "現職教師-國小數學", "org": "苗栗縣政府 × 教育部國教署", "localFile": "downloads/attachments/3675148305_現職教師-國小數學.jpg", "previewImage": "downloads/attachments/3675148305_現職教師-國小數學.jpg", "mediaType": "image", "desc": ""}, {"id": 3675147909, "code": "E-17", "isOfficialEv": false, "group": "engagement", "sectionTitle": "學習扶助", "year": "114年", "sortYear": 2025, "title": "現職教師-國小國語", "org": "苗栗縣政府 × 教育部國教署", "localFile": "downloads/attachments/3675147909_現職教師-國小國語.jpg", "previewImage": "downloads/attachments/3675147909_現職教師-國小國語.jpg", "mediaType": "image", "desc": ""}, {"id": 4100000044, "code": "E-04", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "113年", "sortYear": 2024, "title": "113【國立高雄師範大學師培處】教師誓詞（教甄分享會）", "org": "國立高雄師範大學師培處", "localFile": "downloads/attachments/4100000044_113高師大教甄分享會教師誓詞.jpg", "previewImage": "downloads/attachments/4100000044_113高師大教甄分享會教師誓詞.jpg", "mediaType": "image", "desc": "頒發單位： 國立高雄師範大學師資培育與就業輔導處 日期： 中華民國 113 年 7 月 18 日｜「以良師為目標，以志業為期望」教師誓詞紀念典藏。"}, {"id": 3675201189, "code": "E-22", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育部計畫與行政認證", "year": "112–113年", "sortYear": 2024, "title": "數學領域【美感內涵與教學】研習", "org": "教育部跨領域美感教育卓越領航計畫", "localFile": "downloads/attachments/3675201189_數學領域【美感內涵與教學】研習.png", "previewImage": "downloads/attachments/3675201189_數學領域【美感內涵與教學】研習.png", "mediaType": "image", "desc": ""}, {"id": 3675186130, "code": "E-44", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育類研究執行經歷", "year": "111–113年", "sortYear": 2024, "title": "【國科會】計畫參與證明", "org": "國家科學及技術委員會（國科會）", "localFile": "downloads/attachments/3675186130_【國科會】計畫參與證明.jpg", "previewImage": "downloads/attachments/3675186130_【國科會】計畫參與證明.jpg", "mediaType": "image", "desc": ""}, {"id": 3675178328, "code": "E-39", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "2024年", "sortYear": 2024, "title": "2024【生成式AI】研習證明", "org": "教育部／研習主辦單位", "localFile": "downloads/attachments/3675178328_2024【生成式AI】研習證明.jpg", "previewImage": "downloads/attachments/3675178328_2024【生成式AI】研習證明.jpg", "mediaType": "image", "desc": ""}, {"id": 3675173423, "code": "E-32", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "113年", "sortYear": 2024, "title": "113教甄分享會【感謝狀】", "org": "國立高雄師範大學師培處", "localFile": "downloads/attachments/3675173423_113教甄分享會【感謝狀】.jpg", "previewImage": "downloads/attachments/3675173423_113教甄分享會【感謝狀】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675173108, "code": "E-28", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "113-2學期", "sortYear": 2024, "title": "113-2學習島嶼【老師感謝狀】", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3675173108_113-2學習島嶼【老師感謝狀】.png", "previewImage": "downloads/attachments/3675173108_113-2學習島嶼【老師感謝狀】.png", "mediaType": "image", "desc": ""}, {"id": 3675172838, "code": "E-29", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "113-1學期", "sortYear": 2024, "title": "113-1學習島嶼【老師感謝狀】", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3675172838_113-1學習島嶼【老師感謝狀】.png", "previewImage": "downloads/attachments/3675172838_113-1學習島嶼【老師感謝狀】.png", "mediaType": "image", "desc": ""}, {"id": 4100000043, "code": "E-03", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育類志工服務", "year": "112年", "sortYear": 2023, "title": "111暑假【永齡希望小學高師大分校】課輔老師感謝狀", "org": "永齡希望小學高師大分校", "localFile": "downloads/attachments/4100000043_111暑假永齡課輔老師感謝狀.jpg", "previewImage": "downloads/attachments/4100000043_111暑假永齡課輔老師感謝狀.jpg", "mediaType": "image", "desc": "頒發單位： 永齡希望小學高師大分校（創辦人郭台銘） 日期： 中華民國 112 年 9 月｜感謝於 111 年度暑期課輔期間擔任課輔老師，協助弱勢學童學習成長。"}, {"id": 3675202491, "code": "E-35", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "112年", "sortYear": 2023, "title": "雙語中心【雙語教案教學觀摩】", "org": "國立高雄師範大學雙語中心", "localFile": "downloads/attachments/3675202491_雙語中心【雙語教案教學觀摩】.jpg", "previewImage": "downloads/attachments/3675202491_雙語中心【雙語教案教學觀摩】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675202377, "code": "E-36", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "112年", "sortYear": 2023, "title": "雙語中心【教甄】參與證明", "org": "國立高雄師範大學雙語中心", "localFile": "downloads/attachments/3675202377_雙語中心【教甄】參與證明.jpg", "previewImage": "downloads/attachments/3675202377_雙語中心【教甄】參與證明.jpg", "mediaType": "image", "desc": ""}, {"id": 3675201726, "code": "E-37", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "112年", "sortYear": 2023, "title": "雙語中心&AIT【微型課程】證書", "org": "國立高雄師範大學雙語中心 × AIT", "localFile": "downloads/attachments/3675201726_雙語中心&AIT【微型課程】證書.jpg", "previewImage": "downloads/attachments/3675201726_雙語中心&AIT【微型課程】證書.jpg", "mediaType": "image", "desc": ""}, {"id": 3675201582, "code": "E-42", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "112年", "sortYear": 2023, "title": "雙語中心&AIT【微型課程】證書", "org": "國立高雄師範大學雙語中心 × AIT", "localFile": "downloads/attachments/3675201582_雙語中心&AIT【微型課程】證書.jpg", "previewImage": "downloads/attachments/3675201582_雙語中心&AIT【微型課程】證書.jpg", "mediaType": "image", "desc": ""}, {"id": 3675178089, "code": "E-40", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "2023年", "sortYear": 2023, "title": "2023高科大【親子天下教育創新國際年會AI教育】研習證明", "org": "國立高雄科技大學 × 親子天下", "localFile": "downloads/attachments/3675178089_2023高科大【親子天下教育創新國際年會AI教育】研習證明.png", "previewImage": "downloads/attachments/3675178089_2023高科大【親子天下教育創新國際年會AI教育】研習證明.png", "mediaType": "image", "desc": ""}, {"id": 3675177755, "code": "E-41", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "2023年", "sortYear": 2023, "title": "2023【第十三屆閱讀評量與教學研討會】研習證明", "org": "國立高雄師範大學閱讀評量與教學中心", "localFile": "downloads/attachments/3675177755_2023【第十三屆閱讀評量與教學研討會】研習證明.png", "previewImage": "downloads/attachments/3675177755_2023【第十三屆閱讀評量與教學研討會】研習證明.png", "mediaType": "image", "desc": ""}, {"id": 3675177319, "code": "E-43", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "2023年", "sortYear": 2023, "title": "2023【EMI教材視覺化】研習證明", "org": "國立高雄師範大學雙語中心", "localFile": "downloads/attachments/3675177319_2023【EMI教材視覺化】研習證明.png", "previewImage": "downloads/attachments/3675177319_2023【EMI教材視覺化】研習證明.png", "mediaType": "image", "desc": ""}, {"id": 4100000045, "code": "E-05", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "111學年度", "sortYear": 2022, "title": "111-1《新課綱實務課程》教案比賽 研習證明（國立高雄師範大學師培處）", "org": "國立高雄師範大學師培處", "localFile": "downloads/attachments/4100000045_111-1新課綱實務課程教案比賽研習證明.jpg", "previewImage": "downloads/attachments/4100000045_111-1新課綱實務課程教案比賽研習證明.jpg", "mediaType": "image", "desc": "頒發單位： 國立高雄師範大學師資培育與就業輔導處（處長譚大純） 日期： 中華民國 112 年 1 月 9 日｜參加 111 學年度第 1 學期《新課綱實務課程》教案比賽研習證明。"}, {"id": 4100000042, "code": "E-02", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育類志工服務", "year": "111-2學期", "sortYear": 2022, "title": "111-2【永齡希望小學高師大分校】課輔老師感謝狀", "org": "永齡希望小學高師大分校", "localFile": "downloads/attachments/4100000042_111-2永齡課輔老師感謝狀.jpg", "previewImage": "downloads/attachments/4100000042_111-2永齡課輔老師感謝狀.jpg", "mediaType": "image", "desc": "頒發單位： 永齡希望小學高師大分校（創辦人郭台銘） 日期： 中華民國 112 年 6 月｜感謝於 111 學年度第二學期擔任課輔老師，奉獻愛心、澤及弱勢學童。"}, {"id": 3675176597, "code": "E-27", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "2022年", "sortYear": 2022, "title": "2022普門中學【指導科展】感謝狀", "org": "高雄市私立普門高級中學", "localFile": "downloads/attachments/3675176597_2022普門中學【指導科展】感謝狀.jpg", "previewImage": "downloads/attachments/3675176597_2022普門中學【指導科展】感謝狀.jpg", "mediaType": "image", "desc": ""}, {"id": 3675176224, "code": "E-33", "isOfficialEv": false, "group": "engagement", "sectionTitle": "廣播電台分享", "year": "2022年", "sortYear": 2022, "title": "2022【教育廣播電台分享】證明", "org": "國立教育廣播電臺", "localFile": "downloads/attachments/3675176224_2022【教育廣播電台分享】證明.jpg", "previewImage": "downloads/attachments/3675176224_2022【教育廣播電台分享】證明.jpg", "mediaType": "image", "desc": ""}, {"id": 3675142782, "code": "E-06", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育類志工服務", "year": "111-1學期", "sortYear": 2022, "title": "111-1【永齡課輔證明】", "org": "永齡希望小學高師大分校", "localFile": "downloads/attachments/3675142782_111-1【永齡課輔證明】.jpg", "previewImage": "downloads/attachments/3675142782_111-1【永齡課輔證明】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675142563, "code": "E-07", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育類志工服務", "year": "111-1學期", "sortYear": 2022, "title": "111-1【永齡志願服務證明】", "org": "永齡希望小學高師大分校", "localFile": "downloads/attachments/3675142563_111-1【永齡志願服務證明】.jpg", "previewImage": "downloads/attachments/3675142563_111-1【永齡志願服務證明】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675203432, "code": "E-25", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "109–110年", "sortYear": 2021, "title": "公館國中【天下雜誌】", "org": "苗栗縣立公館國民中學 × 天下雜誌", "localFile": "downloads/attachments/3675203432_公館國中【天下雜誌】.jpg", "previewImage": "downloads/attachments/3675203432_公館國中【天下雜誌】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675203102, "code": "E-26", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育服務感謝狀", "year": "109–110年", "sortYear": 2021, "title": "公館國中【歐洲周】", "org": "苗栗縣立公館國民中學", "localFile": "downloads/attachments/3675203102_公館國中【歐洲周】.jpg", "previewImage": "downloads/attachments/3675203102_公館國中【歐洲周】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675195921, "code": "E-20", "isOfficialEv": false, "group": "engagement", "sectionTitle": "台師大數學教育中心", "year": "110年", "sortYear": 2021, "title": "第五期國中【數學活動師】", "org": "國立臺灣師範大學數學教育中心", "localFile": "downloads/attachments/3675195921_第五期國中【數學活動師】.jpg", "previewImage": "downloads/attachments/3675195921_第五期國中【數學活動師】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675195145, "code": "E-38", "isOfficialEv": false, "group": "engagement", "sectionTitle": "研習證明", "year": "110年", "sortYear": 2021, "title": "高師大語文中心【亮點教師工作坊】證明", "org": "國立高雄師範大學語文中心", "localFile": "downloads/attachments/3675195145_高師大語文中心【亮點教師工作坊】證明.png", "previewImage": "downloads/attachments/3675195145_高師大語文中心【亮點教師工作坊】證明.png", "mediaType": "image", "desc": ""}, {"id": 3675141720, "code": "E-08", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育類志工服務", "year": "110-1學期", "sortYear": 2021, "title": "110-1【永齡課輔證明】", "org": "永齡希望小學高師大分校", "localFile": "downloads/attachments/3675141720_110-1【永齡課輔證明】.jpg", "previewImage": "downloads/attachments/3675141720_110-1【永齡課輔證明】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675141416, "code": "E-09", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育類志工服務", "year": "110-1學期", "sortYear": 2021, "title": "110-1【永齡志願服務證明】", "org": "永齡希望小學高師大分校", "localFile": "downloads/attachments/3675141416_110-1【永齡志願服務證明】.jpg", "previewImage": "downloads/attachments/3675141416_110-1【永齡志願服務證明】.jpg", "mediaType": "image", "desc": ""}, {"id": 3675196351, "code": "2-21", "isOfficialEv": true, "group": "engagement", "sectionTitle": "台師大數學教育中心", "year": "109年", "sortYear": 2020, "title": "第四期國中【數學活動師】培訓合格證書", "org": "國立臺灣師範大學數學教育中心", "localFile": "downloads/attachments/3675196351_第四期國中【數學活動師】.png", "previewImage": "downloads/attachments/3675196351_第四期國中【數學活動師】.png", "mediaType": "image", "desc": ""}, {"id": 3675151365, "code": "E-21", "isOfficialEv": false, "group": "engagement", "sectionTitle": "台師大數學教育中心", "year": "109年", "sortYear": 2020, "title": "109素養包【數學活動師】柱體與椎體", "org": "國立臺灣師範大學數學教育中心", "localFile": "downloads/attachments/3675151365_109素養包【數學活動師】柱體與椎體.jpg", "previewImage": "downloads/attachments/3675151365_109素養包【數學活動師】柱體與椎體.jpg", "mediaType": "image", "desc": ""}, {"id": 3675151181, "code": "E-19", "isOfficialEv": false, "group": "engagement", "sectionTitle": "台師大數學教育中心", "year": "109年", "sortYear": 2020, "title": "109素養包【數學活動師】天使與惡魔", "org": "國立臺灣師範大學數學教育中心", "localFile": "downloads/attachments/3675151181_109素養包【數學活動師】天使與惡魔.jpg", "previewImage": "downloads/attachments/3675151181_109素養包【數學活動師】天使與惡魔.jpg", "mediaType": "image", "desc": ""}, {"id": 3675150765, "code": "E-18", "isOfficialEv": false, "group": "engagement", "sectionTitle": "學習扶助", "year": "108年", "sortYear": 2019, "title": "非現職教師-國中數學", "org": "金門縣政府 × 教育部國教署", "localFile": "downloads/attachments/3675150765_非現職教師-國中數學.png", "previewImage": "downloads/attachments/3675150765_非現職教師-國中數學.png", "mediaType": "image", "desc": ""}, {"id": 3675192039, "code": "E-11", "isOfficialEv": false, "group": "engagement", "sectionTitle": "學習扶助", "year": "2018年", "sortYear": 2018, "title": "永齡課輔教師數學科證書", "org": "永齡教育基金會 × 國立高雄師範大學", "localFile": "downloads/attachments/3675192039_永齡課輔教師數學科證書.png", "previewImage": "downloads/attachments/3675192039_永齡課輔教師數學科證書.png", "mediaType": "image", "desc": ""}, {"id": 3675191079, "code": "E-12", "isOfficialEv": false, "group": "engagement", "sectionTitle": "學習扶助", "year": "2018年", "sortYear": 2018, "title": "永齡課輔教師國語科證書", "org": "永齡教育基金會 × 國立高雄師範大學", "localFile": "downloads/attachments/3675191079_永齡課輔教師國語科證書.png", "previewImage": "downloads/attachments/3675191079_永齡課輔教師國語科證書.png", "mediaType": "image", "desc": ""}, {"id": 3675189691, "code": "E-13", "isOfficialEv": false, "group": "engagement", "sectionTitle": "學習扶助", "year": "2018年", "sortYear": 2018, "title": "永齡數學科證明", "org": "永齡教育基金會 × 國立高雄師範大學", "localFile": "downloads/attachments/3675189691_永齡數學科證明.png", "previewImage": "downloads/attachments/3675189691_永齡數學科證明.png", "mediaType": "image", "desc": ""}, {"id": 3675188568, "code": "E-14", "isOfficialEv": false, "group": "engagement", "sectionTitle": "學習扶助", "year": "2018年", "sortYear": 2018, "title": "永齡國語科證明", "org": "永齡教育基金會 × 國立高雄師範大學", "localFile": "downloads/attachments/3675188568_永齡國語科證明.png", "previewImage": "downloads/attachments/3675188568_永齡國語科證明.png", "mediaType": "image", "desc": ""}, {"id": 3675187451, "code": "E-15", "isOfficialEv": false, "group": "engagement", "sectionTitle": "學習扶助", "year": "2018年", "sortYear": 2018, "title": "永齡共同科證明", "org": "永齡教育基金會 × 國立高雄師範大學", "localFile": "downloads/attachments/3675187451_永齡共同科證明.png", "previewImage": "downloads/attachments/3675187451_永齡共同科證明.png", "mediaType": "image", "desc": ""}, {"id": 3675194321, "code": "E-10", "isOfficialEv": false, "group": "engagement", "sectionTitle": "教育類志工服務", "year": "大學期間", "sortYear": 0, "title": "牧愛志工【小太陽】感謝狀", "org": "財團法人牧愛堂社會福利慈善基金會", "localFile": "downloads/attachments/3675194321_牧愛志工【小太陽】感謝狀.jpg", "previewImage": "downloads/attachments/3675194321_牧愛志工【小太陽】感謝狀.jpg", "mediaType": "image", "desc": ""}];
+
+    const GROUP_LABEL = {
+      honors: '競賽獲獎',
+      certifications: '專業證照',
+      mentorship: '指導獲獎',
+      engagement: '感謝狀／研習'
+    };
+
+    let currentTab = 'all';
+    let currentQuery = '';
+
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    function renderTable() {
+      const q = currentQuery.trim().toLowerCase();
+      const filtered = AWARDS_DATA.filter(item => {
+        if (currentTab !== 'all' && item.group !== currentTab) return false;
+        if (!q) return true;
+        const hay = (item.code + ' ' + item.year + ' ' + item.title + ' ' + item.org + ' ' + item.sectionTitle + ' ' + item.desc).toLowerCase();
+        return hay.includes(q);
+      });
+
+      const tbody = document.getElementById('awardsTableBody');
+      const empty = document.getElementById('awardsEmptyState');
+      const status = document.getElementById('awardsStatus');
+      if (status) status.textContent = `顯示 ${filtered.length} / ${AWARDS_DATA.length} 項`;
+
+      if (!filtered.length) {
+        tbody.innerHTML = '';
+        if (empty) empty.style.display = 'block';
+        return;
+      }
+      if (empty) empty.style.display = 'none';
+
+      tbody.innerHTML = filtered.map((item, idx) => {
+        const pillLabel = `📌 佐證 ${item.code}`;
+        return `
+          <tr>
+            <td class="awards-idx-cell">${idx + 1}</td>
+            <td class="awards-year-cell">${esc(item.year)}</td>
+            <td class="awards-title-cell">${esc(item.title)}<span class="awards-subcat-badge">${esc(item.sectionTitle || GROUP_LABEL[item.group])}</span></td>
+            <td class="awards-org-cell">${esc(item.org)}</td>
+            <td class="awards-ev-cell">
+              <button type="button" class="sa-evidence-pill" onclick="window.openAwardsItem(${item.id})">${esc(pillLabel)}</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function setTab(tab) {
+      currentTab = tab;
+      document.querySelectorAll('.awards-tab').forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      renderTable();
+    }
+
+    document.querySelectorAll('.awards-tab').forEach(btn => {
+      btn.addEventListener('click', () => setTab(btn.dataset.tab));
+    });
+    document.querySelectorAll('.awards-kpi').forEach(btn => {
+      btn.addEventListener('click', () => {
+        setTab(btn.dataset.jumpTab);
+        document.querySelector('.awards-controls')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    const searchInput = document.getElementById('awardsSearchInput');
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        currentQuery = e.target.value || '';
+        renderTable();
+      });
+    }
+    const resetBtn = document.getElementById('awardsResetBtn');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        currentQuery = '';
+        if (searchInput) searchInput.value = '';
+        setTab('all');
+      });
+    }
+
+    window.openAwardsItem = function(id) {
+      const item = AWARDS_DATA.find(x => x.id === id);
+      if (!item) return;
+      const lb = document.getElementById('awardsLightbox');
+      document.getElementById('alBadge').textContent = `${GROUP_LABEL[item.group] || '官方佐證'} · ${item.sectionTitle} · ${item.year}`;
+      document.getElementById('alTitle').textContent = `【佐證 ${item.code}】${item.title}`;
+      const viewer = document.getElementById('alViewer');
+      const src = item.localFile;
+      if (item.mediaType === 'pdf' || (src || '').toLowerCase().endsWith('.pdf')) {
+        const isMob = window.matchMedia && window.matchMedia('(max-width: 768px)').matches;
+        const cover = item.previewImage && item.previewImage !== src ? item.previewImage : '';
+        viewer.innerHTML = `<div class="pdf-viewer-wrapper">
+          <div class="pdf-mobile-card">
+            ${cover ? `<img src="${esc(cover)}" alt="${esc(item.title)}" style="max-width:100%;max-height:36vh;object-fit:contain;border-radius:8px;border:1px solid var(--border);">` : '<div style="font-size:2.4rem;">📕</div>'}
+            <div style="font-size:0.84rem;color:var(--text-muted);">建議使用系統檢視器開啟完整 PDF 原件：</div>
+            <a href="${esc(src)}" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%;max-width:320px;justify-content:center;min-height:44px;">↗ 開啟高畫質完整 PDF 全文</a>
+          </div>
+          ${isMob ? '' : `<div class="pdf-desktop-embed">
+            <div class="pdf-mobile-fallback-bar">
+              <span>💡 若內嵌視窗無法直接捲動多頁 PDF：</span>
+              <a href="${esc(src)}" target="_blank" rel="noopener noreferrer" class="pdf-mobile-open-btn">↗ 新分頁開啟完整 PDF</a>
+            </div>
+            <iframe src="${esc(src)}#toolbar=1" class="modal-viewer-pdf" style="width:100%;height:70vh;border:none;"></iframe>
+          </div>`}
+        </div>`;
+      } else {
+        viewer.innerHTML = `<div class="photo-viewer-wrapper"><div class="photo-viewer-stage"><img src="${esc(src)}" alt="${esc(item.title)}" class="photo-viewer-img"></div></div>`;
+      }
+      const descWrap = document.getElementById('alDescWrap');
+      const descEl = document.getElementById('alDesc');
+      descEl.textContent = item.desc ? `頒發／主辦機關：${item.org}｜${item.desc}` : `頒發／主辦機關：${item.org}`;
+      descWrap.style.display = 'block';
+      document.getElementById('alDownload').href = src;
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    };
+
+    window.closeAwardsLightbox = function() {
+      const lb = document.getElementById('awardsLightbox');
+      if (lb) lb.classList.remove('open');
+      document.body.style.overflow = '';
+    };
+
+    document.getElementById('awardsLightbox')?.addEventListener('click', (e) => {
+      if (e.target.id === 'awardsLightbox') window.closeAwardsLightbox();
+    });
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && document.getElementById('awardsLightbox')?.classList.contains('open')) {
+        window.closeAwardsLightbox();
+      }
+    });
+
+    const themeBtn = document.getElementById('themeToggleBtn');
+    const syncIcon = (theme) => {
+      if (!themeBtn) return;
+      themeBtn.innerHTML = theme === 'dark'
+        ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+        : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    };
+    syncIcon(document.documentElement.getAttribute('data-theme'));
+    if (themeBtn) {
+      themeBtn.addEventListener('click', () => {
+        const nxt = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', nxt);
+        syncIcon(nxt);
+        try { if (window.localStorage) window.localStorage.setItem('theme', nxt); } catch (_) {}
+      });
+    }
+
+    const hdr = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => {
+      if (!hdr) return;
+      const ratio = Math.min(1, Math.max(0, window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight)));
+      hdr.style.setProperty('--scroll-progress', ratio.toFixed(4));
+    }, { passive: true });
+
+    try {
+      const sp = new URLSearchParams(window.location.search);
+      const t = sp.get('tab');
+      if (t && ['all', 'honors', 'certifications', 'mentorship', 'engagement'].includes(t)) {
+        setTab(t);
+      } else {
+        renderTable();
+      }
+    } catch (_) {
+      renderTable();
+    }
+  </script>
+</body>
+</html>
