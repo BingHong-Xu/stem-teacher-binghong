@@ -3,13 +3,13 @@
     "title": "徐秉鴻－苗栗縣頭份市永貞國民小學🧑‍💻",
     "description": "徐秉鴻－苗栗縣頭份市永貞國民小學－專任教師（2024迄今）、兼任導師（2024-2026）、兼任圖書館閱讀推動教師（2025迄今）、兼任文書組長（2026迄今）／苗栗縣國際教育中心－專業工作人員（2025迄今）／國立高雄師範大學－科學教育暨環境教育研究所科學教育博士班、閱讀教學微學分學程（2026迄今在讀中）－科學教育暨環境教育研究所碩士班113級（小學教育學程）－數學系應用數學組109級（國中、高中教育學程數學領域）",
     "author": "STEM Teacher_Bing",
-    "updatedAt": "2026-12-21T03:20:00.000Z",
+    "updatedAt": "2026-12-23T11:11:14.000Z",
     "padletUrl": "https://padlet.com/binghong0124/padlet-kt3wry5jju07blei",
     "localAvatar": "downloads/site_assets/avatar.jpg",
     "localBackground": "downloads/site_assets/background.jpg",
     "totalWishes": 184,
     "totalSections": 27,
-    "totalItems": 1204
+    "totalItems": 1205
   },
   "categories": [
     {
@@ -657,6 +657,31 @@
       "fileName": "4100000012_CJSE_Research_Brief_34_3_2026.pdf",
       "sdgs": [
         "SDG 4"
+      ]
+    },
+    {
+      "id": 4100000056,
+      "headline": "【研討會發表證明】2026 自主學習節暨 AI 賦能教與學研討會 論文發表證明書（P24）：《以數位學習歷程檔案驅動國小高年級學生跨領域美感學習》（徐秉鴻、蔡執仲）",
+      "title": "【研討會發表證明】2026 自主學習節暨 AI 賦能教與學研討會 論文發表證明書（P24）：《以數位學習歷程檔案驅動國小高年級學生跨領域美感學習》（徐秉鴻、蔡執仲）",
+      "body": "<p><strong>核發機構：</strong>國立高雄師範大學 科學教育暨環境教育研究所</p>\n<p><strong>發表日期：</strong>中華民國 115 年 12 月 9 日（2026 年 12 月 9 日）</p>\n<p><strong>發表作者與題目：</strong>徐秉鴻、蔡執仲 — 於 2026 自主學習節暨 AI 賦能教與學研討會公開發表論文（海報編號 P24）《以數位學習歷程檔案驅動國小高年級學生跨領域美感學習》。</p>",
+      "sectionId": 334513960,
+      "sectionTitle": "學術研究著作",
+      "categoryId": "research",
+      "categoryName": "學術著作與課程設計",
+      "mediaType": "pdf",
+      "fileUrl": "downloads/attachments/4100000056_2026自主學習節研討會_論文發表證明書_P24_徐秉鴻蔡執仲.pdf",
+      "localFile": "downloads/attachments/4100000056_2026自主學習節研討會_論文發表證明書_P24_徐秉鴻蔡執仲.pdf",
+      "previewImage": "downloads/attachments/4100000056_2026自主學習節研討會_論文發表證明書_P24_徐秉鴻蔡執仲_cover.jpg",
+      "extension": "pdf",
+      "fileSize": 326966,
+      "createdAt": "2026-12-09T10:00:00.000Z",
+      "updatedAt": "2026-12-23T11:11:14.000Z",
+      "isPinned": true,
+      "status": "downloaded",
+      "fileName": "4100000056_2026自主學習節研討會_論文發表證明書_P24_徐秉鴻蔡執仲.pdf",
+      "sdgs": [
+        "SDG 4",
+        "SDG 9"
       ]
     },
     {

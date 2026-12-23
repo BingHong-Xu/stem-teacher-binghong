@@ -384,7 +384,7 @@ function buildPillarDeck(p) {
     readingText: hlBot.map((h, i) => `0${i + 4} ${h.title}\n${h.desc}`).join('\n\n'),
     notes: `此頁接續展現【${p.title}】專區在跨界整合、公眾倡議、獲獎肯定與學術研究層面的延伸影響力。`,
     links: [
-      { label: '🗂️ 檢索 1,204 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,205 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
@@ -511,7 +511,8 @@ function buildPillarDeck(p) {
       notes: '透過完整海報脈絡可見永貞國小從 114 學年度種子學校穩健躍升至 115 學年度全國標竿學校的深化軌跡。',
       links: [
         { label: '📄2026畢業成果展.pdf', url: 'downloads/attachments/【NoBGM成果】2026畢業成果展.pdf' },
-        { label: '📄 2026 自主學習節摘要 PDF', url: 'downloads/attachments/4100000014_2026自主學習節研討會_論文摘要_徐秉鴻蔡執仲.pdf' },
+        { label: '📜 2026 自主學習節發表證明 PDF', url: 'downloads/attachments/4100000056_2026自主學習節研討會_論文發表證明書_P24_徐秉鴻蔡執仲.pdf' },
+      { label: '📄 2026 自主學習節摘要 PDF', url: 'downloads/attachments/4100000014_2026自主學習節研討會_論文摘要_徐秉鴻蔡執仲.pdf' },
         { label: '🎨 開啟跨域美感獨立專頁 ↗', url: 'special-aesthetic.html' }
       ]
     });
@@ -887,7 +888,7 @@ function buildPillarDeck(p) {
   });
   closingCards.push({
     title: `🏠 返回「四大核心專區」主站區塊`,
-    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,204 筆成果檢索庫',
+    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,205 筆成果檢索庫',
     url: 'index.html#teaching-three-pillars',
     go: '返回專區 ↗',
     external: false
@@ -936,7 +937,7 @@ function buildPillarDeck(p) {
     links: [
       { label: '🏠 返回四大核心專區', url: 'index.html#teaching-three-pillars' },
       { label: '🎬 18 頁全站總簡報 ↗', url: 'slides.html' },
-      { label: '🗂️ 檢索 1,204 筆成果庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,205 筆成果庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
