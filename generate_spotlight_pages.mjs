@@ -184,9 +184,9 @@ function buildSustainabilityExtraSections(sa) {
 
     <!-- 93 SDGs Event Albums Summary & Grid -->
     <section class="article-section" id="sdgs-93-albums">
-      <h2><span>📸 雲端硬碟「永續SDGs」五大主題 93 場活動相簿全集（共 823 檔）</span></h2>
+      <h2><span>📸 雲端硬碟「永續SDGs」五大主題 94 場活動相簿全集（共 846 檔）</span></h2>
       <p style="font-size: 0.94rem; color: var(--text-muted); margin-bottom: 1.25rem;">
-        以下收錄雲端硬碟「永續SDGs」資料夾內 5 大主題分類、93 個活動場次資料夾（共 570 張活動現場相片與 253 張社群教學紀實截圖）。點擊任一相簿封面可檢視代表照片，或前往主網站典藏庫連播該場次全部照片。
+        以下收錄雲端硬碟「永續SDGs」資料夾內 5 大主題分類、94 個活動場次資料夾（共 570 張活動現場相片與 253 張社群教學紀實截圖）。點擊任一相簿封面可檢視代表照片，或前往主網站典藏庫連播該場次全部照片。
       </p>
       ${themes.map(t => {
         const themeAlbums = albums.filter(a => a.themeCode === t.code);

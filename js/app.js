@@ -189,7 +189,7 @@
     const totalSections = state.data?.sections?.length || 43;
     const pillarsCount = (window.THREE_PILLARS || []).length || 4;
     const spotlightsCount = (window.SPECIAL_FEATURES || []).length || 7;
-    const albumsCount = saState.data?.sdgsAlbums?.length || 93;
+    const albumsCount = saState.data?.sdgsAlbums?.length || 94;
     const awardsCount = saState.data?.awards17?.length || 17;
 
     document.querySelectorAll('[data-count="items"]').forEach(node => {
@@ -1195,7 +1195,7 @@
           <div class="sa-exec-badge-row" style="margin-bottom: 0.75rem;">
             <span class="sa-exec-pill">🏆 榮獲 ${escapeHtml(info.title || '2026 台灣傑出永續教育人物獎')}（${escapeHtml(info.category || '國民小學組')}）</span>
             <span class="sa-exec-pill gold">📜 環境教育人員認證：(112)環署訓證字第EP106004號</span>
-            <span class="sa-exec-pill">📊 五大構面 99 項佐證 × 93 場活動相簿 (823 檔)</span>
+            <span class="sa-exec-pill">📊 五大構面 99 項佐證 × 94 場活動相簿 (846 檔)</span>
           </div>
 
           ${profileBlockHtml}
@@ -1449,7 +1449,7 @@
       <div class="sa-theme-filter-bar">
         <div class="sa-theme-btns">
           <button class="sa-theme-btn ${saState.activeTheme === 'all' ? 'active' : ''}" onclick="window.selectSaAlbumTheme('all')">
-            🌟 全部主題 (${allAlbums.length}場 / 823檔)
+            🌟 全部主題 (${allAlbums.length}場 / 846檔)
           </button>
           ${themes.map(t => {
             const tAlbums = allAlbums.filter(a => a.themeCode === t.code);
@@ -1463,7 +1463,7 @@
           }).join('')}
         </div>
         <div style="display: flex; align-items: center; gap: 0.5rem; min-width: min(100%, 240px); flex: 1;">
-          <input type="text" id="saAlbumSearchInput" value="${escapeHtml(saState.albumSearch)}" placeholder="搜尋 93 場活動名稱或日期..." class="search-input" style="padding: 0.48rem 0.85rem; font-size: 0.84rem; border-radius: 999px; width: 100%;" oninput="window.onSaAlbumSearch(this.value)">
+          <input type="text" id="saAlbumSearchInput" value="${escapeHtml(saState.albumSearch)}" placeholder="搜尋 94 場活動名稱或日期..." class="search-input" style="padding: 0.48rem 0.85rem; font-size: 0.84rem; border-radius: 999px; width: 100%;" oninput="window.onSaAlbumSearch(this.value)">
         </div>
       </div>
     `;

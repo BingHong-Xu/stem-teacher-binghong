@@ -389,7 +389,7 @@ ${googleSitesExtraCss}
             <span class="pillar-icon">🌱</span>
             <div class="pillar-info">
               <span class="pillar-title">2026 台灣傑出永續教育人物</span>
-              <span class="pillar-desc">五大構面 99 項佐證 · 93 場 SDGs 紀實</span>
+              <span class="pillar-desc">五大構面 99 項佐證 · 94 場 SDGs 紀實</span>
             </div>
           </div>
           <div class="pillar-card pillar-science">
@@ -445,7 +445,7 @@ ${googleSitesExtraCss}
             </div>
             <span class="stat-label">大專區與策展 ↗</span>
           </div>
-          <div class="stat-card" data-stat="albums" onclick="window.filterByAlbumTag()" title="點擊檢視 93 場永續SDGs相簿" role="button" tabindex="0">
+          <div class="stat-card" data-stat="albums" onclick="window.filterByAlbumTag()" title="點擊檢視 94 場永續SDGs相簿" role="button" tabindex="0">
             <div class="stat-header-row">
               <span class="stat-number">93</span>
               <span class="stat-dot" title="十二色點・綠（3.6-4.0 三下）">🟢</span>

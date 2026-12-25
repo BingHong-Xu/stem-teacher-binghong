@@ -116,8 +116,8 @@
   "stats": {
     "dimensionsCount": 5,
     "evidenceCount": 99,
-    "albumsCount": 93,
-    "galleryFilesCount": 823,
+    "albumsCount": 94,
+    "galleryFilesCount": 846,
     "awardsCount": 17,
     "sdgsCount": 17
   },
@@ -2837,7 +2837,7 @@
       "code": "05",
       "name": "學生展能與校園活動",
       "sectionId": 900011,
-      "sectionTitle": "🏅 永續相簿 05：學生展能與校園活動（15場全人展能・113檔）",
+      "sectionTitle": "🏅 永續相簿 05：學生展能與校園活動（16場全人展能・136檔）",
       "defaultSdgs": [
         "SDG 3",
         "SDG 4",
@@ -14144,6 +14144,283 @@
           "isRaw": false,
           "fileSize": 1377552,
           "headline": "【永貞國小第三十八屆畢業典禮】FB 貼文與佐證截圖（螢幕擷取畫面 2026-10-04 233317.png）"
+        }
+      ]
+    },
+    {
+      "id": "sdgs-album-94",
+      "themeCode": "05",
+      "themeName": "學生展能與校園活動",
+      "themeFolder": "05_學生展能與校園活動",
+      "sectionId": 900011,
+      "folderName": "2026年12月24日-2026台灣傑出永續教育人物獎頒獎典禮",
+      "title": "2026台灣傑出永續教育人物獎頒獎典禮（香格里拉台北遠東國際大飯店）",
+      "dateLabel": "2026/12/24",
+      "createdAt": "2026-12-24T19:57:00.000Z",
+      "photoCount": 18,
+      "screenshotCount": 5,
+      "otherCount": 0,
+      "totalCount": 23,
+      "coverImage": "downloads/sustainability_award/ceremony_20261224/ceremony_01.jpg",
+      "sdgs": [
+        "SDG 4",
+        "SDG 10",
+        "SDG 11",
+        "SDG 17"
+      ],
+      "files": [
+        {
+          "id": 4100000057,
+          "index": 1,
+          "fileName": "ceremony_01.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_01.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_01.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 212853,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#01 授獎舞台官方合影：徐秉鴻老師獲頒「2026 台灣傑出永續教育人物獎（國民小學組）」獎狀（右為台灣永續能源研究基金會 簡又新大使）"
+        },
+        {
+          "id": 4100000058,
+          "index": 2,
+          "fileName": "ceremony_02.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_02.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_02.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 230435,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#02 2026 台灣傑出永續教育人物獎 全體得獎者舞台大合影"
+        },
+        {
+          "id": 4100000059,
+          "index": 3,
+          "fileName": "ceremony_03.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_03.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_03.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 185520,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#03 徐秉鴻老師與得獎夥伴於「TAISE 2026 wistron 台灣永續教育研討會暨頒獎典禮」主背板合影"
+        },
+        {
+          "id": 4100000060,
+          "index": 4,
+          "fileName": "ceremony_04.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_04.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_04.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 209869,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#04 頒獎典禮直式舞台紀實：大螢幕顯示「國民小學組 徐秉鴻 苗栗縣頭份市永貞國民小學 教師兼文書組長」"
+        },
+        {
+          "id": 4100000061,
+          "index": 5,
+          "fileName": "ceremony_05.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_05.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_05.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 237501,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#05 頒獎典禮榮耀時刻：國民小學組得主徐秉鴻老師於大螢幕前接受授獎"
+        },
+        {
+          "id": 4100000062,
+          "index": 6,
+          "fileName": "ceremony_06.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_06.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_06.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 249864,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#06 徐秉鴻老師與陳慈怡老師於頒獎典禮主背板手持獎狀合影"
+        },
+        {
+          "id": 4100000063,
+          "index": 7,
+          "fileName": "ceremony_07.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_07.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_07.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 207922,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#07 徐秉鴻老師與實習典範學長劉昱良老師手持獎狀比讚合影"
+        },
+        {
+          "id": 4100000064,
+          "index": 8,
+          "fileName": "ceremony_08.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_08.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_08.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 299633,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#08 典禮打卡牆紀念：「各位同學，今天老師得獎了！」教育 × 永續 = ∞"
+        },
+        {
+          "id": 4100000065,
+          "index": 9,
+          "fileName": "ceremony_09.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_09.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_09.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 256863,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#09 會場觀眾席與實習典範學長劉昱良老師開心自拍合影"
+        },
+        {
+          "id": 4100000066,
+          "index": 10,
+          "fileName": "ceremony_10.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_10.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_10.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 248121,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#10 貴賓致詞：教育部資訊及科技教育司 葉家宏司長"
+        },
+        {
+          "id": 4100000067,
+          "index": 11,
+          "fileName": "ceremony_11.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_11.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_11.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 223871,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#11 貴賓致詞：國家發展委員會經濟發展處 陳美菊處長"
+        },
+        {
+          "id": 4100000068,
+          "index": 12,
+          "fileName": "ceremony_12.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_12.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_12.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 240011,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#12 貴賓致詞：緯創資通 林建勳總經理暨執行長"
+        },
+        {
+          "id": 4100000069,
+          "index": 13,
+          "fileName": "ceremony_13.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_13.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_13.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 293982,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#13 貴賓致詞：台灣永續能源研究基金會 簡又新大使"
+        },
+        {
+          "id": 4100000070,
+          "index": 14,
+          "fileName": "ceremony_14.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_14.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_14.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 167118,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#14 頒獎典禮現場與師長夥伴於背板前留影"
+        },
+        {
+          "id": 4100000071,
+          "index": 15,
+          "fileName": "ceremony_15.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_15.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_15.jpg",
+          "isScreenshot": true,
+          "isRaw": false,
+          "fileSize": 266696,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#15 獲獎簡報現場投影片：高雄大樹 × 旗山 農村再生、社區共學與文化共融"
+        },
+        {
+          "id": 4100000072,
+          "index": 16,
+          "fileName": "ceremony_16.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_16.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_16.jpg",
+          "isScreenshot": true,
+          "isRaw": false,
+          "fileSize": 237532,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#16 獲獎簡報現場投影片：高雄茄萣濕地踏查 里山與里海的生態對話與推廣"
+        },
+        {
+          "id": 4100000073,
+          "index": 17,
+          "fileName": "ceremony_17.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_17.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_17.jpg",
+          "isScreenshot": true,
+          "isRaw": false,
+          "fileSize": 231737,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#17 獲獎簡報現場投影片：永續行動實景畫廊（校園日常、戶外走讀與科普擴散）"
+        },
+        {
+          "id": 4100000074,
+          "index": 18,
+          "fileName": "ceremony_18.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_18.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_18.jpg",
+          "isScreenshot": true,
+          "isRaw": false,
+          "fileSize": 136856,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#18 獲獎簡報現場投影片：核心素養與聯合國永續發展目標（SDGs）對應"
+        },
+        {
+          "id": 4100000075,
+          "index": 19,
+          "fileName": "ceremony_19.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_19.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_19.jpg",
+          "isScreenshot": true,
+          "isRaw": false,
+          "fileSize": 217792,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#19 獲獎簡報現場投影片：2026 台灣傑出永續教育人物獎 人物專輯精要"
+        },
+        {
+          "id": 4100000076,
+          "index": 20,
+          "fileName": "ceremony_20.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_20.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_20.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 222641,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#20 獲獎代表發表致詞：徐秉鴻老師於香格里拉台北遠東國際大飯店舞台分享永續教育實踐"
+        },
+        {
+          "id": 4100000077,
+          "index": 21,
+          "fileName": "ceremony_21.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_21.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_21.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 228505,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#21 獲獎代表專題分享：徐秉鴻老師以「理性探究與感性表達」詮釋十年教育路"
+        },
+        {
+          "id": 4100000078,
+          "index": 22,
+          "fileName": "ceremony_22.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_22.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_22.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 219488,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#22 頒獎典禮會場交流與互動紀錄"
+        },
+        {
+          "id": 4100000079,
+          "index": 23,
+          "fileName": "ceremony_23.jpg",
+          "localFile": "downloads/sustainability_award/ceremony_20261224/ceremony_23.jpg",
+          "previewImage": "downloads/sustainability_award/ceremony_20261224/ceremony_23.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 218205,
+          "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#23 典禮現場幕後紀實：頒獎背板前交流時刻"
         }
       ]
     }

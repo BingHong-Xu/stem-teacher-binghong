@@ -9968,6 +9968,230 @@ footer,
   box-shadow: 0 8px 22px rgba(5, 150, 105, 0.14);
 }
 
+/* ==========================================================================
+   2026-12-24 Award Ceremony Photo Gallery & Homepage Preview Strip
+   ========================================================================== */
+.ceremony-hero-strip {
+  margin-top: 1.15rem;
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(217, 119, 6, 0.3);
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.08) 0%, rgba(16, 185, 129, 0.06) 55%, var(--bg-card) 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.ceremony-strip-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+}
+
+.ceremony-strip-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--text-main);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ceremony-strip-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #b45309;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(217, 119, 6, 0.32);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.16s ease, background 0.16s ease;
+}
+
+html[data-theme="dark"] .ceremony-strip-link {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(251, 191, 36, 0.42);
+}
+
+.ceremony-strip-link:hover {
+  transform: translateY(-1px);
+  background: rgba(245, 158, 11, 0.24);
+}
+
+.ceremony-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.ceremony-strip-thumb {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #0f172a;
+  aspect-ratio: 4 / 3;
+  position: relative;
+  text-decoration: none;
+}
+
+.ceremony-strip-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+  transition: transform 0.28s ease;
+}
+
+.ceremony-strip-thumb:hover img {
+  transform: scale(1.04);
+}
+
+.ceremony-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.ceremony-photo-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ceremony-photo-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: #d97706;
+}
+
+.ceremony-photo-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #0f172a;
+}
+
+.ceremony-photo-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+.ceremony-photo-cap {
+  padding: 0.65rem 0.85rem;
+  font-size: 0.82rem;
+  line-height: 1.48;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.ceremony-quote-box {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.08), rgba(16, 185, 129, 0.06));
+  border: 1px solid rgba(217, 119, 6, 0.25);
+  border-left: 4px solid #d97706;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.92rem;
+  line-height: 1.72;
+  color: var(--text-main);
+}
+
+.ceremony-more-details {
+  margin-top: 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--bg-surface);
+  overflow: hidden;
+}
+
+.ceremony-more-details summary {
+  cursor: pointer;
+  padding: 0.85rem 1.1rem;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--text-main);
+  list-style: none;
+}
+
+.ceremony-more-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.ceremony-more-details[open] summary {
+  border-bottom: 1px solid var(--border);
+}
+
+.ceremony-more-inner {
+  padding: 1rem;
+}
+
+.ceremony-fb-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 40px;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #b45309;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+}
+
+html[data-theme="dark"] .ceremony-fb-link {
+  color: #fcd34d;
+}
+
+@media (max-width: 900px) {
+  .ceremony-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .ceremony-strip-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ceremony-strip-link {
+    width: 100%;
+    justify-content: center;
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 520px) {
+  .ceremony-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+  .ceremony-hero-strip {
+    padding: 0.8rem 0.85rem;
+  }
+}
+
 #presentation-hub .pres-track-card:first-of-type .pres-track-go {
   color: #047857;
 }
