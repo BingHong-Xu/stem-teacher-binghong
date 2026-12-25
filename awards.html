@@ -426,6 +426,7 @@
       .awards-kpi-label {
         font-size: 0.76rem;
         line-height: 1.3;
+        text-wrap: balance;
       }
     }
   </style>
@@ -485,11 +486,11 @@
         </button>
         <button type="button" class="awards-kpi" data-jump-tab="mentorship">
           <span class="awards-kpi-num">27</span>
-          <span class="awards-kpi-label">🎓 指導學生獲獎與榮譽</span>
+          <span class="awards-kpi-label">🎓 指導學生獲獎與<span style="white-space: nowrap;">榮譽</span></span>
         </button>
         <button type="button" class="awards-kpi" data-jump-tab="engagement">
           <span class="awards-kpi-num">45</span>
-          <span class="awards-kpi-label">🌿 服務感謝狀與研習認證</span>
+          <span class="awards-kpi-label">🌿 服務感謝狀與<span style="white-space: nowrap;">研習認證</span></span>
         </button>
       </div>
     </section>
@@ -513,7 +514,7 @@
         </button>
       </div>
       <div class="awards-search-row">
-        <input type="search" id="awardsSearchInput" class="awards-search-input" placeholder="搜尋獎項、證書、年度或機關（例如：教育部、114、科學探究、Google、借書、足球）..." aria-label="搜尋獲獎與證書">
+        <input type="search" id="awardsSearchInput" class="awards-search-input" placeholder="搜尋獎項、證書、年度或機關…" aria-label="搜尋獲獎與證書">
         <span id="awardsStatus" class="awards-status">顯示 140 / 140 項</span>
         <button type="button" id="awardsResetBtn" class="btn-outline" style="min-height: 40px; padding: 0.35rem 0.85rem; font-size: 0.82rem;">重設</button>
       </div>
