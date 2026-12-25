@@ -116,8 +116,8 @@
   "stats": {
     "dimensionsCount": 5,
     "evidenceCount": 99,
-    "albumsCount": 94,
-    "galleryFilesCount": 846,
+    "albumsCount": 95,
+    "galleryFilesCount": 855,
     "awardsCount": 17,
     "sdgsCount": 17
   },
@@ -2837,7 +2837,7 @@
       "code": "05",
       "name": "學生展能與校園活動",
       "sectionId": 900011,
-      "sectionTitle": "🏅 永續相簿 05：學生展能與校園活動（16場全人展能・136檔）",
+      "sectionTitle": "🏅 永續相簿 05：學生展能與校園活動（17場全人展能・145檔）",
       "defaultSdgs": [
         "SDG 3",
         "SDG 4",
@@ -14421,6 +14421,129 @@
           "isRaw": false,
           "fileSize": 218205,
           "headline": "【2026台灣傑出永續教育人物獎頒獎典禮】#23 典禮現場幕後紀實：頒獎背板前交流時刻"
+        }
+      ]
+    },
+    {
+      "id": "sdgs-album-95",
+      "themeCode": "05",
+      "themeName": "學生展能與校園活動",
+      "themeFolder": "05_學生展能與校園活動",
+      "sectionId": 900011,
+      "folderName": "2026年12月19日-2026台灣傑出永續教育人物獎官方榜單與典禮攝影",
+      "title": "2026台灣傑出永續教育人物獎｜官方榜單、工商時報全版專刊與典禮高畫質攝影",
+      "dateLabel": "2026/12/19–24",
+      "createdAt": "2026-12-25T16:00:00.000Z",
+      "photoCount": 9,
+      "screenshotCount": 0,
+      "otherCount": 0,
+      "totalCount": 9,
+      "coverImage": "downloads/sustainability_award/official_2026/official_winner_poster.jpg",
+      "sdgs": [
+        "SDG 4",
+        "SDG 10",
+        "SDG 11",
+        "SDG 17"
+      ],
+      "files": [
+        {
+          "id": 4100000080,
+          "index": 1,
+          "fileName": "official_winner_poster.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_winner_poster.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_winner_poster.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 363629,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#01 2026 台灣傑出永續教育人物獎｜國民小學組 徐秉鴻 官方得獎海報（「攜手共進，讓孩子多元展能 共創永續未來！」）"
+        },
+        {
+          "id": 4100000081,
+          "index": 2,
+          "fileName": "official_xu_stage_led.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_xu_stage_led.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_xu_stage_led.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 581889,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#02 頒獎典禮官方攝影：國民小學組得主徐秉鴻老師於主螢幕前接受授獎（右為 TAISE 簡又新大使）"
+        },
+        {
+          "id": 4100000082,
+          "index": 3,
+          "fileName": "official_xu_closeup.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_xu_closeup.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_xu_closeup.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 603708,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#03 頒獎典禮官方特寫：徐秉鴻老師獲頒「2026 台灣傑出永續教育人物獎（國民小學組）」獎狀"
+        },
+        {
+          "id": 4100000083,
+          "index": 4,
+          "fileName": "official_group_stage.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_group_stage.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_group_stage.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 618283,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#04 頒獎典禮官方合影：2026 台灣傑出永續教育人物獎 得獎者與頒獎嘉賓舞台大合影"
+        },
+        {
+          "id": 4100000084,
+          "index": 5,
+          "fileName": "official_press_ctee_20261219.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_press_ctee_20261219.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_press_ctee_20261219.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 1020939,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#05 《工商時報》2026/12/19 全版專刊：TAISE 攜手緯創打造台灣永續教育新里程碑（揭曉首屆 85 位教育典範）"
+        },
+        {
+          "id": 4100000085,
+          "index": 6,
+          "fileName": "official_list_elementary.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_list_elementary.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_list_elementary.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 426487,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#06 2026 台灣傑出永續教育人物獎 官方獲獎榜單：國民小學組（徐秉鴻・苗栗縣頭份市永貞國小，召集人：潘文忠前教育部長）"
+        },
+        {
+          "id": 4100000086,
+          "index": 7,
+          "fileName": "official_list_secondary.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_list_secondary.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_list_secondary.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 411087,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#07 2026 台灣傑出永續教育人物獎 官方獲獎榜單：中等教育組（召集人：吳清基前教育部長）"
+        },
+        {
+          "id": 4100000087,
+          "index": 8,
+          "fileName": "official_list_university.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_list_university.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_list_university.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 415923,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#08 2026 台灣傑出永續教育人物獎 官方獲獎榜單：大專校院組（召集人：曾志朗前教育部長）"
+        },
+        {
+          "id": 4100000088,
+          "index": 9,
+          "fileName": "official_announce_1219.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_announce_1219.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_announce_1219.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 386521,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#09 TAISE × Wistron 2026 台灣傑出永續教育人物獎 官方放榜日程公告（12/19 官網公告・工商時報）"
         }
       ]
     }

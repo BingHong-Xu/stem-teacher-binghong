@@ -384,7 +384,7 @@ function buildPillarDeck(p) {
     readingText: hlBot.map((h, i) => `0${i + 4} ${h.title}\n${h.desc}`).join('\n\n'),
     notes: `此頁接續展現【${p.title}】專區在跨界整合、公眾倡議、獲獎肯定與學術研究層面的延伸影響力。`,
     links: [
-      { label: '🗂️ 檢索 1,228 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,237 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
@@ -404,9 +404,9 @@ function buildPillarDeck(p) {
                 <div>
                   <div class="sl-eyebrow emerald">FIVE EVALUATION DIMENSIONS · 99 EVIDENCES</div>
                   <h2 class="sl-title">五大評選構面 × 99 項官方佐證完整架構</h2>
-                  <p class="sl-sub">對應 2026 台灣傑出永續教育人物獎（國民小學組）五大評選指標與 94 場 SDGs 活動相簿</p>
+                  <p class="sl-sub">對應 2026 台灣傑出永續教育人物獎（國民小學組）五大評選指標與 95 場 SDGs 活動相簿</p>
                 </div>
-                <span class="sl-tag-pill">99 項佐證 · 846 檔紀實</span>
+                <span class="sl-tag-pill">99 項佐證 · 855 檔紀實</span>
               </div>
               <div class="sl-steps-5">
                 ${dims.map(dm => `
@@ -430,7 +430,7 @@ function buildPillarDeck(p) {
           </section>`, {
       section: '五大評選構面',
       title: '五大評選構面 × 99 項官方佐證完整架構',
-      summary: '五大評選構面（19 / 27 / 16 / 12 / 25，共 99 項官方佐證）與 94 場活動相簿架構。',
+      summary: '五大評選構面（19 / 27 / 16 / 12 / 25，共 99 項官方佐證）與 95 場活動相簿架構。',
       readingText: (p.sustainabilityDimensions || []).join('\n\n'),
       notes: '本頁完整呈現 2026 台灣傑出永續教育人物獎五大評選構面的官方分類與佐證數量分布。',
       links: [
@@ -582,7 +582,7 @@ function buildPillarDeck(p) {
                   <h2 class="sl-title">永續日常現場：SDGs 班服、多肉溫室與搶救剩食</h2>
                   <p class="sl-sub">讓永續指標走出課本，落實在班級向心力、生命覺察溫室與惜食共創行動</p>
                 </div>
-                <span class="sl-tag-pill">📸 94 場活動相簿精選</span>
+                <span class="sl-tag-pill">📸 95 場活動相簿精選</span>
               </div>
               <div class="sl-gallery-3">
                 ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image27.jpeg', caption: '👕 【佐證 1-17】全班身穿 UN SDGs 彩色輪環專屬班服勇奪拔河冠軍' })}
@@ -888,7 +888,7 @@ function buildPillarDeck(p) {
   });
   closingCards.push({
     title: `🏠 返回「四大核心專區」主站區塊`,
-    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,228 筆成果檢索庫',
+    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,237 筆成果檢索庫',
     url: 'index.html#teaching-three-pillars',
     go: '返回專區 ↗',
     external: false
@@ -937,7 +937,7 @@ function buildPillarDeck(p) {
     links: [
       { label: '🏠 返回四大核心專區', url: 'index.html#teaching-three-pillars' },
       { label: '🎬 18 頁全站總簡報 ↗', url: 'slides.html' },
-      { label: '🗂️ 檢索 1,228 筆成果庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,237 筆成果庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
@@ -1247,9 +1247,9 @@ function buildSpotlightDeck(feat) {
                 <div>
                   <div class="sl-eyebrow emerald">FIELD EVIDENCE GALLERY</div>
                   <h2 class="sl-title">📸 永續行動實景畫廊：校園日常 × 戶外走讀 × 科普擴散</h2>
-                  <p class="sl-sub">從 94 場雲端「永續 SDGs」活動相簿（846 檔）精選具代表性之教學現場影像</p>
+                  <p class="sl-sub">從 95 場雲端「永續 SDGs」活動相簿（855 檔）精選具代表性之教學現場影像</p>
                 </div>
-                <span class="sl-tag-pill">94 場相簿 · 846 檔紀實</span>
+                <span class="sl-tag-pill">95 場相簿 · 855 檔紀實</span>
               </div>
               <div class="sl-gallery-3">
                 ${renderPhotoCard({ url: 'downloads/sustainability_award/evidence_imgs/image28.jpeg', caption: '🌵 多肉溫室照護、愛心市集義賣與客家電視台專題採訪' })}
@@ -1267,7 +1267,7 @@ function buildSpotlightDeck(feat) {
       summary: '精選多肉溫室與客家電視台採訪、高美濕地考察與國科會科普環島列車實景。',
       readingText: '三張代表性現場紀實照片展現多肉生命教育、高美濕地生態綠能走讀與科普環島列車公眾推廣。',
       notes: '在獨立專頁 special-sustainability.html 中可進一步依 UN SDGs 17 項指標篩選全部 93 本相簿。',
-      links: [{ label: '📸 瀏覽全部 94 場 SDGs 相簿', url: 'index.html#sustainability-showcase' }]
+      links: [{ label: '📸 瀏覽全部 95 場 SDGs 相簿', url: 'index.html#sustainability-showcase' }]
     });
 
     addSlide(`
@@ -1315,7 +1315,7 @@ function buildSpotlightDeck(feat) {
       notes: '這段深耕高雄大樹與旗山社區的共學服務經驗，讓我真正理解永續教育不只存在於校園教室，更能走入農村、瓦窯與社區長照站，與在地居民共同創造土地價值。',
       links: [
         { label: '🌍 專頁檢視【佐證 2-06～2-11】', url: 'special-sustainability.html#ev-card-2-06' },
-        { label: '📸 瀏覽 94 場 SDGs 活動相簿', url: 'special-sustainability.html#sdgs-93-albums' }
+        { label: '📸 瀏覽 95 場 SDGs 活動相簿', url: 'special-sustainability.html#sdgs-93-albums' }
       ]
     });
 
