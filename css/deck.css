@@ -212,12 +212,12 @@ html, body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 1rem 1.25rem 1.25rem;
-  gap: 0.8rem;
+  padding: 0.65rem 1.25rem 0.72rem;
+  gap: 0.58rem;
 }
 
 .deck-stage-shell {
-  width: min(100%, 1600px, calc((100dvh - 228px) * 16 / 9));
+  width: min(100%, 1600px, calc((100dvh - 282px) * 16 / 9));
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -300,12 +300,12 @@ html, body {
   }
 }
 
-/* Edge tap zones inside stage */
+/* Edge tap zones inside stage (kept inside side padding so photos stay clickable!) */
 .stage-tap-zone {
   position: absolute;
   top: 0;
   bottom: 0;
-  width: 10%;
+  width: 3.8%;
   z-index: 6;
   cursor: pointer;
   background: transparent;
@@ -336,7 +336,7 @@ html, body {
    3. Controls Bar, Progress Track, Link Strip & Hints
    ========================================================================== */
 .deck-controls {
-  width: min(100%, 1600px, calc((100dvh - 228px) * 16 / 9));
+  width: min(100%, 1600px, calc((100dvh - 282px) * 16 / 9));
   display: flex;
   align-items: center;
   gap: 0.9rem;
@@ -405,12 +405,17 @@ html, body {
 
 .progress-track {
   position: relative;
-  height: 5px;
+  height: 7px;
   width: 100%;
   border-radius: 999px;
   background: rgba(148, 163, 184, 0.28);
-  overflow: hidden;
+  overflow: visible;
   cursor: pointer;
+  transition: height 0.16s ease;
+}
+
+.progress-track:hover {
+  height: 9px;
 }
 
 .progress-fill {
@@ -419,17 +424,91 @@ html, body {
   border-radius: 999px;
   background: linear-gradient(90deg, var(--emerald), var(--accent));
   transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.progress-tooltip {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0;
+  transform: translateX(-50%);
+  padding: 0.28rem 0.65rem;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.92);
+  color: #f8fafc;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.25);
+  z-index: 20;
+  transition: opacity 0.14s ease;
+}
+
+.progress-tooltip.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Compact Chapter Quick-Jump Pill Bar */
+.deck-chapter-bar {
+  width: min(100%, 1600px, calc((100dvh - 282px) * 16 / 9));
+  display: flex;
+  align-items: center;
+  justify-content: safe center;
+  gap: 0.3rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 0.08rem 0.15rem;
+  min-height: 28px;
+}
+
+.deck-chapter-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.chapter-pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  padding: 0.2rem 0.54rem;
+  min-height: 26px;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.18s ease;
+}
+
+.chapter-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.chapter-pill.is-active {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(5, 150, 105, 0.28);
 }
 
 /* Dynamic Contextual Resource Links */
 .link-strip {
-  width: min(100%, 1600px, calc((100dvh - 228px) * 16 / 9));
+  width: min(100%, 1600px, calc((100dvh - 282px) * 16 / 9));
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  min-height: 40px;
+  min-height: 38px;
 }
 
 .link-pill {
@@ -1233,6 +1312,7 @@ html, body {
 }
 
 .sl-photo-frame {
+  position: relative;
   background: var(--slide-card);
   border: 1px solid var(--rule);
   border-radius: 16px;
@@ -1249,12 +1329,212 @@ html, body {
   min-height: 0;
   object-fit: cover;
   display: block;
+  cursor: zoom-in;
+  transition: transform 0.24s ease;
+}
+
+.sl-photo-frame img:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+.sl-photo-frame:hover img {
+  transform: scale(1.018);
 }
 
 .sl-photo-frame img.contain {
   object-fit: contain;
   background: #f8fafc;
   padding: 8px;
+}
+
+.sl-photo-frame img.contain-dark {
+  object-fit: contain;
+  background: #0f172a;
+  padding: 4px;
+}
+
+.sl-zoom-hint {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 4;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #f8fafc;
+  font-size: 11px;
+  font-weight: 700;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-2px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.sl-photo-frame:hover .sl-zoom-hint,
+.sl-photo-frame:focus-within .sl-zoom-hint {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Balanced Ceremony Mosaic Layout (3× 3:2 Top + Cutout & Info Card Bottom) */
+.sl-ceremony-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+  min-height: 0;
+}
+
+.sl-ceremony-top {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  flex: 1.24;
+  min-height: 0;
+}
+
+.sl-ceremony-bottom {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 16px;
+  flex: 0.96;
+  min-height: 0;
+}
+
+.sl-ceremony-info {
+  background: linear-gradient(145deg, #0f1f33 0%, #16304c 100%);
+  color: #f8fafc;
+  border-radius: 16px;
+  padding: 20px 26px;
+  border: 1px solid #264362;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.18);
+}
+
+.sl-ceremony-quote {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #fef3c7;
+  border-left: 4px solid #fbbf24;
+  padding-left: 14px;
+}
+
+.sl-ceremony-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.sl-ceremony-fact {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.sl-ceremony-fact strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 900;
+  color: #34d399;
+  line-height: 1.2;
+}
+
+.sl-ceremony-fact span {
+  display: block;
+  font-size: 12px;
+  color: #cbd5e1;
+  font-weight: 600;
+  margin-top: 3px;
+  line-height: 1.35;
+}
+
+.sl-ceremony-meta {
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+/* Proportional 3-Column Press/Poster Showcase (Matches Poster / Newspaper / List ratios) */
+.sl-grid-press {
+  display: grid;
+  grid-template-columns: 0.864fr 1.194fr 0.865fr;
+  gap: 16px;
+  flex: 1;
+  min-height: 0;
+}
+
+/* Inline Certificate Strip inside Compare Card */
+.sl-inline-cert {
+  margin-top: auto;
+  border-radius: 14px;
+  border: 1px solid var(--rule);
+  background: var(--slide-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 196px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.sl-inline-cert img {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  object-fit: contain;
+  background: #f8fafc;
+  padding: 6px;
+  cursor: zoom-in;
+}
+
+/* Wide Media Split for 3-Certificate Academic Slide */
+.sl-split.wide-media {
+  grid-template-columns: 1.28fr 0.72fr;
+  gap: 22px;
+}
+
+.sl-split-media.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+/* 3x3 Balanced Closing Bookmarks Grid */
+.sl-bookmarks-grid.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.sl-bookmarks-grid.cols-3 .sl-bookmark-card {
+  padding: 13px 16px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.sl-bookmarks-grid.cols-3 .sl-bookmark-card h4 {
+  font-size: 16px;
+  line-height: 1.32;
+}
+
+.sl-bookmarks-grid.cols-3 .sl-bookmark-card p {
+  font-size: 12.8px;
+  line-height: 1.45;
+}
+
+.sl-bookmarks-grid.cols-3 .sl-bookmark-go {
+  align-self: flex-end;
+  padding: 4px 11px;
+  font-size: 12px;
 }
 
 .sl-photo-cap {
@@ -1837,9 +2117,274 @@ html, body {
   color: var(--muted);
 }
 
+/* Overview Search & Section Filter Bar */
+.overview-controls {
+  max-width: 1360px;
+  width: 100%;
+  margin: 0 auto 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.overview-search {
+  flex: 1 1 240px;
+  max-width: 340px;
+  min-height: 38px;
+  padding: 0.42rem 0.88rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--rule);
+  background: var(--panel);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.86rem;
+  outline: none;
+}
+
+.overview-search:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.overview-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+}
+
+.overview-filter-pill {
+  min-height: 34px;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.overview-filter-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.overview-filter-pill.is-active {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+}
+
+.overview-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+/* Reading Mode Inline Thumbnail Gallery */
+.reading-thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.65rem;
+}
+
+.reading-thumb-btn {
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--panel-soft);
+  padding: 0;
+  cursor: zoom-in;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-family: inherit;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.reading-thumb-btn:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.reading-thumb-btn img {
+  width: 100%;
+  height: 112px;
+  object-fit: cover;
+  display: block;
+}
+
+.reading-thumb-btn img.contain-thumb {
+  object-fit: contain;
+  background: #f8fafc;
+  padding: 4px;
+}
+
+.reading-thumb-btn span {
+  padding: 0.32rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--muted);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* High-Resolution Click-to-Zoom Deck Lightbox */
+.deck-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(7, 15, 26, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1rem 1rem;
+  gap: 0.65rem;
+}
+
+.deck-lightbox.is-open {
+  display: flex;
+}
+
+.lightbox-topbar {
+  width: 100%;
+  max-width: 1440px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: #f8fafc;
+}
+
+.lightbox-counter {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #34d399;
+  white-space: nowrap;
+}
+
+.lightbox-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.lightbox-btn {
+  min-height: 38px;
+  padding: 0.38rem 0.82rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.1);
+  color: #f8fafc;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem;
+  white-space: nowrap;
+  transition: background 0.16s ease, border-color 0.16s ease;
+}
+
+.lightbox-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.lightbox-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: 1440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  border-radius: 12px;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  cursor: zoom-in;
+  transition: width 0.2s ease, max-width 0.2s ease, max-height 0.2s ease;
+}
+
+.lightbox-stage.is-zoomed {
+  display: block;
+  text-align: center;
+}
+
+.lightbox-stage.is-zoomed .lightbox-img {
+  max-width: none;
+  max-height: none;
+  width: max(150%, 1200px);
+  cursor: zoom-out;
+}
+
+.lightbox-nav-btn {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(15, 23, 42, 0.72);
+  color: #f8fafc;
+  font-size: 1.2rem;
+  font-weight: 800;
+  cursor: pointer;
+  z-index: 125;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-nav-btn:hover:not(:disabled) {
+  background: rgba(37, 111, 232, 0.85);
+}
+
+.lightbox-nav-btn:disabled {
+  opacity: 0.28;
+  cursor: default;
+}
+
+.lightbox-nav-prev { left: 16px; }
+.lightbox-nav-next { right: 16px; }
+
+.lightbox-caption {
+  max-width: 1120px;
+  text-align: center;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
 /* Immersive / Fullscreen Mode */
 body.is-immersive .deck-toolbar,
 body.is-immersive .deck-controls,
+body.is-immersive .deck-chapter-bar,
 body.is-immersive .link-strip,
 body.is-immersive .deck-hint,
 body.is-immersive .site-credit {
@@ -1887,7 +2432,7 @@ body.is-immersive .exit-immersive-btn {
 /* ==========================================================================
    6. Responsive Tablet & Mobile Adaptations (<= 1280px, <= 1080px, <= 640px)
    ========================================================================== */
-@media (max-width: 1280px) {
+@media (max-width: 1480px) {
   .site-credit {
     display: none;
   }
@@ -1913,10 +2458,14 @@ body.is-immersive .exit-immersive-btn {
   }
   .deck-stage-shell,
   .deck-controls,
+  .deck-chapter-bar,
   .link-strip {
     width: 100%;
     max-width: 100%;
     min-width: 0;
+  }
+  .deck-chapter-bar {
+    justify-content: flex-start;
   }
   .link-strip {
     flex-wrap: wrap;
@@ -1973,11 +2522,40 @@ body.is-immersive .exit-immersive-btn {
     border-right: none;
   }
   .stage-tap-zone {
-    width: 22%;
+    width: 6%;
   }
   .deck-controls {
     padding: 0 0.75rem;
     gap: 0.6rem;
+  }
+  .deck-chapter-bar {
+    padding: 0.1rem 0.75rem;
+    justify-content: flex-start;
+  }
+  .chapter-pill {
+    min-height: 32px;
+    padding: 0.3rem 0.72rem;
+    font-size: 0.75rem;
+  }
+  .lightbox-nav-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+    top: auto;
+    bottom: 68px;
+    transform: none;
+  }
+  .lightbox-nav-prev { left: 12px; }
+  .lightbox-nav-next { right: 12px; }
+  .lightbox-caption {
+    font-size: 0.82rem;
+    padding: 0 0.5rem;
+  }
+  .lightbox-topbar {
+    flex-wrap: wrap;
+  }
+  .reading-thumbs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .nav-circle-btn {
     width: 40px;
@@ -2096,14 +2674,22 @@ body.is-immersive .exit-immersive-btn {
   }
   .deck-toolbar,
   .deck-controls,
+  .deck-chapter-bar,
   .link-strip,
   .deck-hint,
   .site-credit,
   .deck-overlay,
+  .deck-lightbox,
+  .progress-tooltip,
+  .sl-zoom-hint,
   .notes-panel,
   .exit-immersive-btn,
   .stage-tap-zone {
     display: none !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
   .deck-main,
   .deck-stage-shell,

@@ -27,6 +27,7 @@
   const progressFill = document.getElementById('progressFill');
   const slideBadge = document.getElementById('slideIndexBadge');
   const linkStrip = document.getElementById('deckLinkStrip');
+  const chapterBar = document.getElementById('deckChapterBar');
 
   const btnOverview = document.getElementById('btnOverview');
   const btnNotes = document.getElementById('btnNotes');
@@ -64,6 +65,213 @@
   let notesOpen = false;
   let overviewOpen = false;
   let readingOpen = false;
+  let lightboxOpen = false;
+  let lightboxItems = [];
+  let lightboxIndex = 0;
+  let lightboxZoomed = false;
+  let overviewSectionFilter = 'ALL';
+  let overviewSearchQuery = '';
+  let chapters = [];
+  const preloadedSrcs = new Set();
+
+  // Dynamic Lightbox + Progress Tooltip Creation (works on all decks automatically!)
+  let progressTooltip = null;
+  if (progressTrack) {
+    progressTooltip = document.createElement('div');
+    progressTooltip.className = 'progress-tooltip';
+    progressTooltip.setAttribute('aria-hidden', 'true');
+    progressTrack.appendChild(progressTooltip);
+  }
+
+  const lightboxEl = document.createElement('div');
+  lightboxEl.id = 'deckLightbox';
+  lightboxEl.className = 'deck-lightbox';
+  lightboxEl.setAttribute('role', 'dialog');
+  lightboxEl.setAttribute('aria-modal', 'true');
+  lightboxEl.setAttribute('aria-label', '高畫質影像放大檢視');
+  lightboxEl.innerHTML = `
+    <div class="lightbox-topbar">
+      <span class="lightbox-counter" id="lbCounter">1 / 1</span>
+      <div class="lightbox-actions">
+        <button type="button" class="lightbox-btn" id="lbZoomBtn" title="切換 1:1 放大檢視（適合閱讀新聞與獎狀細節）">🔍 放大</button>
+        <a class="lightbox-btn" id="lbOpenBtn" href="#" target="_blank" rel="noopener noreferrer" title="在新分頁開啟原始高畫質圖片">↗ 原圖</a>
+        <button type="button" class="lightbox-btn" id="lbCloseBtn" aria-label="關閉放大檢視">✕ 關閉</button>
+      </div>
+    </div>
+    <button type="button" class="lightbox-nav-btn lightbox-nav-prev" id="lbPrevBtn" aria-label="上一張影像">‹</button>
+    <div class="lightbox-stage" id="lbStage">
+      <img class="lightbox-img" id="lbImg" src="" alt="">
+    </div>
+    <button type="button" class="lightbox-nav-btn lightbox-nav-next" id="lbNextBtn" aria-label="下一張影像">›</button>
+    <div class="lightbox-caption" id="lbCaption"></div>
+  `;
+  document.body.appendChild(lightboxEl);
+
+  const lbCounter = lightboxEl.querySelector('#lbCounter');
+  const lbZoomBtn = lightboxEl.querySelector('#lbZoomBtn');
+  const lbOpenBtn = lightboxEl.querySelector('#lbOpenBtn');
+  const lbCloseBtn = lightboxEl.querySelector('#lbCloseBtn');
+  const lbPrevBtn = lightboxEl.querySelector('#lbPrevBtn');
+  const lbNextBtn = lightboxEl.querySelector('#lbNextBtn');
+  const lbStage = lightboxEl.querySelector('#lbStage');
+  const lbImg = lightboxEl.querySelector('#lbImg');
+  const lbCaption = lightboxEl.querySelector('#lbCaption');
+
+  function getSlideGallery(slideEl) {
+    if (!slideEl) return [];
+    const imgs = Array.from(slideEl.querySelectorAll('.sl-photo-frame img, .sl-inline-cert img'));
+    return imgs.map((img) => {
+      const fig = img.closest('figure');
+      const capEl = fig ? fig.querySelector('figcaption') : null;
+      return {
+        src: img.getAttribute('src') || '',
+        alt: img.getAttribute('alt') || '',
+        caption: (capEl ? capEl.textContent : img.getAttribute('alt')) || '',
+        contain: img.classList.contains('contain') || img.classList.contains('contain-dark')
+      };
+    }).filter((item) => item.src);
+  }
+
+  function renderLightboxItem() {
+    if (!lightboxItems.length) return;
+    const item = lightboxItems[lightboxIndex];
+    lbImg.src = item.src;
+    lbImg.alt = item.alt || item.caption;
+    lbCaption.textContent = item.caption || item.alt || '';
+    lbOpenBtn.href = item.src;
+    lbCounter.textContent = `${lightboxIndex + 1} / ${lightboxItems.length}`;
+    const multi = lightboxItems.length > 1;
+    lbPrevBtn.style.display = multi ? 'inline-flex' : 'none';
+    lbNextBtn.style.display = multi ? 'inline-flex' : 'none';
+    lbPrevBtn.disabled = lightboxIndex === 0;
+    lbNextBtn.disabled = lightboxIndex === lightboxItems.length - 1;
+    lightboxZoomed = false;
+    lbStage.classList.remove('is-zoomed');
+    lbZoomBtn.textContent = '🔍 放大';
+    lbStage.scrollTop = 0;
+    lbStage.scrollLeft = 0;
+  }
+
+  function openLightbox(items, startIdx) {
+    if (!items || !items.length) return;
+    lightboxItems = items;
+    lightboxIndex = Math.max(0, Math.min(items.length - 1, startIdx || 0));
+    lightboxOpen = true;
+    lightboxEl.classList.add('is-open');
+    renderLightboxItem();
+    lbCloseBtn.focus();
+  }
+
+  function closeLightbox() {
+    lightboxOpen = false;
+    lightboxEl.classList.remove('is-open');
+    lightboxZoomed = false;
+    lbStage.classList.remove('is-zoomed');
+  }
+
+  function toggleLightboxZoom() {
+    lightboxZoomed = !lightboxZoomed;
+    lbStage.classList.toggle('is-zoomed', lightboxZoomed);
+    lbZoomBtn.textContent = lightboxZoomed ? '🗗 還原' : '🔍 放大';
+  }
+
+  lbCloseBtn.addEventListener('click', closeLightbox);
+  lbZoomBtn.addEventListener('click', toggleLightboxZoom);
+  lbImg.addEventListener('click', (e) => {
+    e.stopPropagation();
+    toggleLightboxZoom();
+  });
+  lbStage.addEventListener('click', (e) => {
+    if (e.target === lbStage) closeLightbox();
+  });
+  lightboxEl.addEventListener('click', (e) => {
+    if (e.target === lightboxEl) closeLightbox();
+  });
+  lbPrevBtn.addEventListener('click', () => {
+    if (lightboxIndex > 0) { lightboxIndex -= 1; renderLightboxItem(); }
+  });
+  lbNextBtn.addEventListener('click', () => {
+    if (lightboxIndex < lightboxItems.length - 1) { lightboxIndex += 1; renderLightboxItem(); }
+  });
+
+  // Wire click-to-zoom affordance on all slide photos
+  slides.forEach((sl) => {
+    const imgs = Array.from(sl.querySelectorAll('.sl-photo-frame img, .sl-inline-cert img'));
+    imgs.forEach((img, imgIdx) => {
+      const frame = img.closest('.sl-photo-frame, .sl-inline-cert');
+      if (frame && frame.classList.contains('sl-photo-frame') && !frame.querySelector('.sl-zoom-hint')) {
+        const hint = document.createElement('span');
+        hint.className = 'sl-zoom-hint';
+        hint.textContent = '🔍 點擊放大';
+        hint.setAttribute('aria-hidden', 'true');
+        frame.appendChild(hint);
+      }
+      img.setAttribute('role', 'button');
+      img.setAttribute('tabindex', '0');
+      if (!img.getAttribute('title')) {
+        img.setAttribute('title', '點擊放大檢視高畫質影像');
+      }
+      const triggerOpen = (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        openLightbox(getSlideGallery(sl), imgIdx);
+      };
+      img.addEventListener('click', triggerOpen);
+      img.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') triggerOpen(e);
+      });
+    });
+  });
+
+  // Preload adjacent slide images for snappy transitions
+  function preloadSlide(idx) {
+    if (idx < 0 || idx >= total) return;
+    const imgs = slides[idx].querySelectorAll('img[src]');
+    imgs.forEach((img) => {
+      const src = img.getAttribute('src');
+      if (src && !preloadedSrcs.has(src)) {
+        preloadedSrcs.add(src);
+        const pre = new Image();
+        pre.src = src;
+      }
+    });
+  }
+
+  // Build Chapter Quick-Jump Bar if container exists
+  function buildChapters() {
+    chapters = [];
+    const seen = new Map();
+    slides.forEach((sl, idx) => {
+      const meta = deckMeta[idx] || {};
+      const sec = meta.section || sl.dataset.section || '教學成果簡報';
+      if (!seen.has(sec)) {
+        seen.set(sec, chapters.length);
+        chapters.push({ section: sec, startIdx: idx });
+      }
+    });
+    if (!chapterBar || chapters.length <= 1) return;
+    const shortChapterLabel = (sec) => sec
+      .replace(/^2026 台灣傑出永續教育人物獎$/, '永續人物獎')
+      .replace(/^開場與核心信念$/, '開場信念')
+      .replace(/^四大核心教學專區$/, '四大專區')
+      .replace(/^現場課程與跨域實踐$/, '跨域實踐')
+      .replace(/^閱讀推動與教育平權$/, '閱讀平權')
+      .replace(/^全國競賽與教案殊榮$/, '競賽教案')
+      .replace(/^TSSCI 期刊與學術發表$/, 'TSSCI 發表')
+      .replace(/^研究計畫與制度推手$/, '研究計畫')
+      .replace(/^社會影響力與跨域擴散$/, '社會影響')
+      .replace(/^典藏入口與結語$/, '典藏入口');
+    chapterBar.innerHTML = chapters.map((ch, cIdx) => {
+      const num = String(ch.startIdx + 1).padStart(2, '0');
+      const label = shortChapterLabel(ch.section);
+      return `<button type="button" class="chapter-pill" data-ch-idx="${ch.startIdx}" data-ch-pos="${cIdx}" title="跳至第 ${num} 頁：${escapeHtml(ch.section)}">${num} ${escapeHtml(label)}</button>`;
+    }).join('');
+    chapterBar.querySelectorAll('.chapter-pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        goTo(parseInt(btn.dataset.chIdx, 10));
+      });
+    });
+  }
 
   // 1. Precision 16:9 Vector Scaling
   function updateScale() {
@@ -116,16 +324,85 @@
       .replace(/"/g, '&quot;');
   }
 
+  function applyOverviewFilter() {
+    if (!overviewGrid) return;
+    const q = overviewSearchQuery.trim().toLowerCase();
+    let visibleCount = 0;
+    overviewGrid.querySelectorAll('.overview-card').forEach((card) => {
+      const sec = card.dataset.sec || '';
+      const haystack = (card.dataset.haystack || '').toLowerCase();
+      const matchSec = overviewSectionFilter === 'ALL' || sec === overviewSectionFilter;
+      const matchQ = !q || haystack.includes(q);
+      const show = matchSec && matchQ;
+      card.style.display = show ? 'flex' : 'none';
+      if (show) visibleCount += 1;
+    });
+    let emptyEl = overviewGrid.querySelector('.overview-empty');
+    if (visibleCount === 0) {
+      if (!emptyEl) {
+        emptyEl = document.createElement('div');
+        emptyEl.className = 'overview-empty';
+        emptyEl.textContent = '找不到符合篩選條件的投影片，請試試其他關鍵字。';
+        overviewGrid.appendChild(emptyEl);
+      }
+    } else if (emptyEl) {
+      emptyEl.remove();
+    }
+  }
+
   function buildOverview() {
     if (!overviewGrid) return;
+    if (total >= 10 && overviewOverlay && !overviewOverlay.querySelector('.overview-controls')) {
+      const controls = document.createElement('div');
+      controls.className = 'overview-controls';
+      const search = document.createElement('input');
+      search.type = 'search';
+      search.className = 'overview-search';
+      search.placeholder = '搜尋頁碼、關鍵字、獎項或計畫…';
+      search.setAttribute('aria-label', '搜尋投影片總覽');
+      search.addEventListener('input', () => {
+        overviewSearchQuery = search.value || '';
+        applyOverviewFilter();
+      });
+      const filterRow = document.createElement('div');
+      filterRow.className = 'overview-filter-row';
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.className = 'overview-filter-pill is-active';
+      allBtn.textContent = `全部 (${total})`;
+      allBtn.dataset.filterSec = 'ALL';
+      filterRow.appendChild(allBtn);
+      chapters.forEach((ch) => {
+        const pill = document.createElement('button');
+        pill.type = 'button';
+        pill.className = 'overview-filter-pill';
+        pill.textContent = ch.section;
+        pill.dataset.filterSec = ch.section;
+        filterRow.appendChild(pill);
+      });
+      filterRow.querySelectorAll('.overview-filter-pill').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          overviewSectionFilter = btn.dataset.filterSec || 'ALL';
+          filterRow.querySelectorAll('.overview-filter-pill').forEach((b) => {
+            b.classList.toggle('is-active', b === btn);
+          });
+          applyOverviewFilter();
+        });
+      });
+      controls.appendChild(search);
+      controls.appendChild(filterRow);
+      overviewOverlay.insertBefore(controls, overviewGrid);
+    }
+
     overviewGrid.innerHTML = slides.map((el, idx) => {
       const meta = deckMeta[idx] || {};
       const num = String(idx + 1).padStart(2, '0');
       const sec = meta.section || el.dataset.section || '教學成果簡報';
       const title = meta.title || el.dataset.title || `第 ${idx + 1} 頁`;
       const excerpt = meta.summary || meta.notes || '';
+      const haystack = `${num} ${sec} ${title} ${excerpt} ${meta.readingText || ''}`;
       return `
-        <button type="button" class="overview-card" data-jump="${idx}">
+        <button type="button" class="overview-card" data-jump="${idx}" data-sec="${escapeHtml(sec)}" data-haystack="${escapeHtml(haystack)}">
           <div class="ov-top">
             <span class="ov-num">${num}</span>
             <span class="ov-sec">${escapeHtml(sec)}</span>
@@ -155,6 +432,7 @@
       const text = meta.readingText || meta.summary || '';
       const notes = meta.notes || '';
       const links = Array.isArray(meta.links) ? meta.links : [];
+      const gallery = getSlideGallery(el);
       return `
         <article class="reading-slide-card" data-reading-idx="${idx}">
           <div class="reading-meta">
@@ -163,10 +441,20 @@
           </div>
           <h2 class="reading-h2">${escapeHtml(title)}</h2>
           <div class="reading-text">${escapeHtml(text)}</div>
+          ${gallery.length ? `
+            <div class="reading-thumbs">
+              ${gallery.map((g, gIdx) => `
+                <button type="button" class="reading-thumb-btn" data-reading-slide="${idx}" data-reading-img="${gIdx}">
+                  <img src="${g.src}" alt="${escapeHtml(g.alt)}" loading="lazy" class="${g.contain ? 'contain-thumb' : ''}">
+                  <span>${escapeHtml(g.caption || g.alt)}</span>
+                </button>
+              `).join('')}
+            </div>
+          ` : ''}
           ${notes ? `<div class="reading-note-box"><strong>🎤 講者備註：</strong>${escapeHtml(notes)}</div>` : ''}
           ${links.length ? `
             <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; padding-top: 0.25rem;">
-              ${links.map(l => `<a href="${l.url}" ${/^https?:/i.test(l.url) ? 'target="_blank" rel="noopener noreferrer"' : ''} class="link-pill">${escapeHtml(l.label)}</a>`).join('')}
+              ${links.map(l => `<a href="${l.url}" ${/^https?:/i.test(l.url) || l.url.endsWith('.pdf') ? 'target="_blank" rel="noopener noreferrer"' : ''} class="link-pill">${escapeHtml(l.label)}</a>`).join('')}
             </div>
           ` : ''}
         </article>
@@ -178,6 +466,14 @@
         const target = parseInt(btn.dataset.readingJump, 10);
         setReading(false);
         goTo(target);
+      });
+    });
+
+    readingContainer.querySelectorAll('[data-reading-img]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const sIdx = parseInt(btn.dataset.readingSlide, 10);
+        const iIdx = parseInt(btn.dataset.readingImg, 10);
+        openLightbox(getSlideGallery(slides[sIdx]), iIdx);
       });
     });
   }
@@ -212,9 +508,30 @@
     if (progressSection) progressSection.textContent = secName;
     if (progressCount) progressCount.textContent = `${clamped + 1} / ${total}`;
     if (progressFill) progressFill.style.width = `${((clamped + 1) / total) * 100}%`;
+    if (progressTrack) {
+      progressTrack.setAttribute('aria-valuemax', String(total));
+      progressTrack.setAttribute('aria-valuenow', String(clamped + 1));
+    }
     if (slideBadge) slideBadge.textContent = numStr;
     if (prevBtn) prevBtn.disabled = clamped === 0;
     if (nextBtn) nextBtn.disabled = clamped === total - 1;
+
+    // Highlight active chapter pill & scroll into view inside chapter bar
+    if (chapterBar) {
+      chapterBar.querySelectorAll('.chapter-pill').forEach((pill, pIdx) => {
+        const start = chapters[pIdx] ? chapters[pIdx].startIdx : 0;
+        const nextStart = chapters[pIdx + 1] ? chapters[pIdx + 1].startIdx : total;
+        const active = clamped >= start && clamped < nextStart;
+        pill.classList.toggle('is-active', active);
+        if (active) {
+          pill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      });
+    }
+
+    // Preload neighbors for instant switching
+    preloadSlide(clamped + 1);
+    preloadSlide(clamped - 1);
 
     // Contextual Resource Link Strip
     if (linkStrip) {
@@ -344,6 +661,24 @@
     goTo(idx);
   });
 
+  if (progressTrack && progressTooltip) {
+    progressTrack.addEventListener('mousemove', (e) => {
+      const rect = progressTrack.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      const idx = Math.min(total - 1, Math.floor(ratio * total));
+      const meta = deckMeta[idx] || {};
+      const t = meta.title || slides[idx]?.dataset.title || `第 ${idx + 1} 頁`;
+      const shortT = t.length > 20 ? `${t.slice(0, 20)}…` : t;
+      progressTooltip.textContent = `${String(idx + 1).padStart(2, '0')} / ${total} · ${shortT}`;
+      const clampedPx = Math.max(92, Math.min(rect.width - 92, e.clientX - rect.left));
+      progressTooltip.style.left = `${clampedPx}px`;
+      progressTooltip.classList.add('is-visible');
+    });
+    progressTrack.addEventListener('mouseleave', () => {
+      progressTooltip.classList.remove('is-visible');
+    });
+  }
+
   btnOverview?.addEventListener('click', () => setOverview(!overviewOpen));
   overviewClose?.addEventListener('click', () => setOverview(false));
 
@@ -364,6 +699,13 @@
     if (e.metaKey || e.ctrlKey || e.altKey) return;
 
     const key = e.key;
+    if (lightboxOpen) {
+      if (key === 'Escape') { e.preventDefault(); closeLightbox(); return; }
+      if (key === 'ArrowLeft') { e.preventDefault(); if (lightboxIndex > 0) { lightboxIndex -= 1; renderLightboxItem(); } return; }
+      if (key === 'ArrowRight') { e.preventDefault(); if (lightboxIndex < lightboxItems.length - 1) { lightboxIndex += 1; renderLightboxItem(); } return; }
+      if (key.toLowerCase() === 'z') { e.preventDefault(); toggleLightboxZoom(); return; }
+      return;
+    }
     if (key === 'Escape') {
       if (overviewOpen) { setOverview(false); return; }
       if (readingOpen) { setReading(false); return; }
@@ -444,6 +786,7 @@
   });
 
   // Initialize
+  buildChapters();
   buildOverview();
   buildReadingMode();
   goTo(parseHashIndex(), { instant: true });
