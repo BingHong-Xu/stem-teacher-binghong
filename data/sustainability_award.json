@@ -116,8 +116,8 @@
   "stats": {
     "dimensionsCount": 5,
     "evidenceCount": 99,
-    "albumsCount": 95,
-    "galleryFilesCount": 855,
+    "albumsCount": 96,
+    "galleryFilesCount": 865,
     "awardsCount": 17,
     "sdgsCount": 17
   },
@@ -2837,7 +2837,7 @@
       "code": "05",
       "name": "學生展能與校園活動",
       "sectionId": 900011,
-      "sectionTitle": "🏅 永續相簿 05：學生展能與校園活動（17場全人展能・145檔）",
+      "sectionTitle": "🏅 永續相簿 05：學生展能與校園活動（18場全人展能・155檔）",
       "defaultSdgs": [
         "SDG 3",
         "SDG 4",
@@ -14544,6 +14544,140 @@
           "isRaw": false,
           "fileSize": 386521,
           "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#09 TAISE × Wistron 2026 台灣傑出永續教育人物獎 官方放榜日程公告（12/19 官網公告・工商時報）"
+        }
+      ]
+    },
+    {
+      "id": "sdgs-album-96",
+      "themeCode": "05",
+      "themeName": "學生展能與校園活動",
+      "themeFolder": "05_學生展能與校園活動",
+      "sectionId": 900011,
+      "folderName": "2026年12月24日-2026台灣傑出永續教育人物獎得獎專刊與科環所賀榜",
+      "title": "2026台灣傑出永續教育人物獎｜得獎專刊全輯（含 p.85 個人專頁、評審名錄）與高師大科環所賀榜",
+      "dateLabel": "2026/12",
+      "createdAt": "2026-12-28T13:00:00.000Z",
+      "photoCount": 10,
+      "screenshotCount": 0,
+      "otherCount": 0,
+      "totalCount": 10,
+      "coverImage": "downloads/sustainability_award/journal_2026/journal_p85_xu_binghong.jpg",
+      "sdgs": [
+        "SDG 4",
+        "SDG 10",
+        "SDG 11",
+        "SDG 17"
+      ],
+      "files": [
+        {
+          "id": 4100000090,
+          "index": 1,
+          "fileName": "journal_p85_xu_binghong.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/journal_p85_xu_binghong.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/journal_p85_xu_binghong.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 428678,
+          "headline": "【得獎專刊 p.85】國民小學組 徐秉鴻 個人專頁（人物專輯正式印刷版）"
+        },
+        {
+          "id": 4100000091,
+          "index": 2,
+          "fileName": "nknu_congrats_poster.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/nknu_congrats_poster.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/nknu_congrats_poster.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 332673,
+          "headline": "【母校賀榜】國立高雄師範大學科環所全體師生恭賀海報（指導教授：蔡執仲教授）"
+        },
+        {
+          "id": 4100000092,
+          "index": 3,
+          "fileName": "journal_cover.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/journal_cover.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/journal_cover.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 587127,
+          "headline": "【得獎專刊 封面】2026 台灣傑出永續教育人物獎（Taiwan Outstanding Sustainability Educator Award）"
+        },
+        {
+          "id": 4100000093,
+          "index": 4,
+          "fileName": "journal_p03_jian_youxin.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/journal_p03_jian_youxin.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/journal_p03_jian_youxin.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 623227,
+          "headline": "【得獎專刊 p.3】總召集人的話：簡又新大使〈以教育為舟，載著永續理念航向新世代〉"
+        },
+        {
+          "id": 4100000094,
+          "index": 5,
+          "fileName": "journal_p04_lin_xianming.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/journal_p04_lin_xianming.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/journal_p04_lin_xianming.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 576989,
+          "headline": "【得獎專刊 p.4】共同主辦人的話：緯創資通董事長暨策略長 林憲銘〈以教育扎根永續思維，共創下一世代影響力〉"
+        },
+        {
+          "id": 4100000095,
+          "index": 6,
+          "fileName": "journal_p06_organizers_origin.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/journal_p06_organizers_origin.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/journal_p06_organizers_origin.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 475858,
+          "headline": "【得獎專刊 p.6】主辦單位 TAISE、共同主辦緯創資通介紹與獎項緣起"
+        },
+        {
+          "id": 4100000096,
+          "index": 7,
+          "fileName": "journal_p72_criteria_elementary.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/journal_p72_criteria_elementary.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/journal_p72_criteria_elementary.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 408553,
+          "headline": "【得獎專刊 p.72】CHAPTER 06 國民小學組｜五大評選構面與權重"
+        },
+        {
+          "id": 4100000097,
+          "index": 8,
+          "fileName": "journal_p73_judges_elementary.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/journal_p73_judges_elementary.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/journal_p73_judges_elementary.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 466581,
+          "headline": "【得獎專刊 p.73】國民小學組 12 位評審委員名錄（召集人：潘文忠前教育部長）"
+        },
+        {
+          "id": 4100000098,
+          "index": 9,
+          "fileName": "journal_colophon.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/journal_colophon.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/journal_colophon.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 336044,
+          "headline": "【得獎專刊 版權頁】2026 年 12 月出版（發行人：簡又新／總編輯：申永順）"
+        },
+        {
+          "id": 4100000099,
+          "index": 10,
+          "fileName": "journal_back_badge_c1_11.jpg",
+          "localFile": "downloads/sustainability_award/journal_2026/journal_back_badge_c1_11.jpg",
+          "previewImage": "downloads/sustainability_award/journal_2026/journal_back_badge_c1_11.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 618717,
+          "headline": "【得獎專刊 封底 × 典禮識別證 C1-11】「每一位投入永續教育的工作者，都是改變世界的重要力量」"
         }
       ]
     }
