@@ -3,13 +3,13 @@
     "title": "徐秉鴻－苗栗縣頭份市永貞國民小學🧑‍💻",
     "description": "徐秉鴻－苗栗縣頭份市永貞國民小學－專任教師（2024迄今）、兼任導師（2024-2026）、兼任圖書館閱讀推動教師（2025迄今）、兼任文書組長（2026迄今）／苗栗縣國際教育中心－專業工作人員（2025迄今）／國立高雄師範大學－科學教育暨環境教育研究所科學教育博士班、閱讀教學微學分學程（2026迄今在讀中）－科學教育暨環境教育研究所碩士班113級（小學教育學程）－數學系應用數學組109級（國中、高中教育學程數學領域）",
     "author": "STEM Teacher_Bing",
-    "updatedAt": "2026-12-25T16:00:00.000Z",
+    "updatedAt": "2026-12-28T01:57:38.000Z",
     "padletUrl": "https://padlet.com/binghong0124/padlet-kt3wry5jju07blei",
     "localAvatar": "downloads/site_assets/avatar.jpg",
     "localBackground": "downloads/site_assets/background.jpg",
     "totalWishes": 184,
     "totalSections": 27,
-    "totalItems": 1237
+    "totalItems": 1238
   },
   "categories": [
     {
@@ -309,7 +309,7 @@
       "title": "指導語文競賽獲獎",
       "sortIndex": 1775819498,
       "categoryId": "mentorship",
-      "itemCount": 12
+      "itemCount": 13
     },
     {
       "id": "386094343",
@@ -1527,6 +1527,30 @@
       "sdgs": [
         "SDG 4",
         "SDG 10"
+      ]
+    },
+    {
+      "id": 4100000089,
+      "headline": "【指導感謝狀】2026 明日說書人博覽會（指導陳禕璇同學）",
+      "title": "【指導感謝狀】2026 明日說書人博覽會（指導陳禕璇同學）",
+      "body": "<p><strong>頒發單位：</strong>國立中央大學（校長蕭述三）｜指導單位：教育部｜協辦單位：社團法人中華明日閱讀協會</p><p><strong>日期：</strong>中華民國 115 年 12 月 14 日｜感謝指導苗栗縣永貞國小<strong>陳禕璇</strong>同學參加「2026 明日說書人博覽會」。</p>",
+      "sectionId": 386094464,
+      "sectionTitle": "指導語文競賽獲獎",
+      "categoryId": "mentorship",
+      "categoryName": "指導學生多元展能",
+      "mediaType": "pdf",
+      "fileUrl": "downloads/attachments/4100000089_2026明日說書人博覽會感謝狀_指導陳禕璇.pdf",
+      "localFile": "downloads/attachments/4100000089_2026明日說書人博覽會感謝狀_指導陳禕璇.pdf",
+      "previewImage": "downloads/attachments/4100000089_2026明日說書人博覽會感謝狀_指導陳禕璇_cover.jpg",
+      "extension": "pdf",
+      "fileSize": 1410935,
+      "createdAt": "2026-12-14T09:00:00.000Z",
+      "updatedAt": "2026-12-28T01:57:38.000Z",
+      "isPinned": true,
+      "status": "downloaded",
+      "fileName": "4100000089_2026明日說書人博覽會感謝狀_指導陳禕璇.pdf",
+      "sdgs": [
+        "SDG 4"
       ]
     },
     {

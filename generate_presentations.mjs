@@ -384,7 +384,7 @@ function buildPillarDeck(p) {
     readingText: hlBot.map((h, i) => `0${i + 4} ${h.title}\n${h.desc}`).join('\n\n'),
     notes: `此頁接續展現【${p.title}】專區在跨界整合、公眾倡議、獲獎肯定與學術研究層面的延伸影響力。`,
     links: [
-      { label: '🗂️ 檢索 1,237 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,238 筆成果典藏庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
@@ -468,7 +468,7 @@ function buildPillarDeck(p) {
               </div>
               <div class="sl-footer">
                 <span>指導教授：呂瑞芬 校長、方金雅 教授｜四維國小：王淵智 校長、孔秀麗 老師</span>
-                <span>1,237 件實習週誌、教案與試教簡報完整典藏</span>
+                <span>1,238 件實習週誌、教案與試教簡報完整典藏</span>
               </div>
             </div>
           </section>`, {
@@ -679,7 +679,7 @@ function buildPillarDeck(p) {
     });
 
     addSlide(`
-          <section class="deck-slide" data-section="行政輪習與成長收穫" data-title="四處室行政輪習與 1,237 件高標準實習數位典藏">
+          <section class="deck-slide" data-section="行政輪習與成長收穫" data-title="四處室行政輪習與 1,238 件高標準實習數位典藏">
             <div class="sl-pad">
               <div class="sl-head">
                 <div>
@@ -687,7 +687,7 @@ function buildPillarDeck(p) {
                   <h2 class="sl-title">四處室行政輪習 × 班級經營 × 數位典藏傳承</h2>
                   <p class="sl-sub">從二年十班晨光繪本導讀到校園防震演練與四處室實務，全面鍛鍊教師專業力</p>
                 </div>
-                <span class="sl-tag-pill">📁 1,237 件完整檔案</span>
+                <span class="sl-tag-pill">📁 1,238 件完整檔案</span>
               </div>
               <div class="sl-grid-2x2">
                 <div class="sl-rich-card">
@@ -707,7 +707,7 @@ function buildPillarDeck(p) {
                 </div>
                 <div class="sl-rich-card c4">
                   <span class="kicker">💾 高標準數位典藏</span>
-                  <h3>1,237 件週誌、教案與簡報系統化留存</h3>
+                  <h3>1,238 件週誌、教案與簡報系統化留存</h3>
                   <p>以 1.61 GB 完整保存全期實習計畫、觀課紀錄、試教簡報與學習單，成為後續師培學弟妹共學參照典範。</p>
                 </div>
               </div>
@@ -719,8 +719,8 @@ function buildPillarDeck(p) {
           </section>`, {
       section: '行政輪習與成長收穫',
       title: '四處室行政輪習 × 班級經營 × 數位典藏傳承',
-      summary: '統整教務、學務、總務、輔導四處室輪習收穫與 1,237 件數位成果典藏。',
-      readingText: '四維國小集中實習涵蓋四大處室行政輪習、二年十班晨光繪本生命教育導讀、正向班級常規建立，以及 1,237 件完整實習檔案數位典藏。',
+      summary: '統整教務、學務、總務、輔導四處室輪習收穫與 1,238 件數位成果典藏。',
+      readingText: '四維國小集中實習涵蓋四大處室行政輪習、二年十班晨光繪本生命教育導讀、正向班級常規建立，以及 1,238 件完整實習檔案數位典藏。',
       notes: '這段高強度的實習總召與四處室歷練，直接奠定了後來在永貞國小身兼導師、閱讀推動教師與文書組長的多元執行力。',
       links: [{ label: '🗂️ 定位實習佐證檔案庫', url: 'index.html#portfolio-catalog' }]
     });
@@ -888,7 +888,7 @@ function buildPillarDeck(p) {
   });
   closingCards.push({
     title: `🏠 返回「四大核心專區」主站區塊`,
-    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,237 筆成果檢索庫',
+    desc: '回到首頁瀏覽四大核心專區完整燈箱、佐證原件與 1,238 筆成果檢索庫',
     url: 'index.html#teaching-three-pillars',
     go: '返回專區 ↗',
     external: false
@@ -937,7 +937,7 @@ function buildPillarDeck(p) {
     links: [
       { label: '🏠 返回四大核心專區', url: 'index.html#teaching-three-pillars' },
       { label: '🎬 18 頁全站總簡報 ↗', url: 'slides.html' },
-      { label: '🗂️ 檢索 1,237 筆成果庫', url: 'index.html#portfolio-catalog' }
+      { label: '🗂️ 檢索 1,238 筆成果庫', url: 'index.html#portfolio-catalog' }
     ]
   });
 
