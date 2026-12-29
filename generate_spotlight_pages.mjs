@@ -703,7 +703,9 @@ function createPageHtml(feat) {
     }
     .article-hero img {
       width: 100%;
-      height: 440px;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      max-height: 480px;
       object-fit: cover;
       object-position: center 25%;
       opacity: 0.94;
@@ -777,7 +779,9 @@ function createPageHtml(feat) {
     }
     @media (max-width: 1024px) {
       .article-hero img {
-        height: 320px;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        max-height: 460px;
       }
     }
     @media (max-width: 768px) {
@@ -791,7 +795,8 @@ function createPageHtml(feat) {
         gap: 0.85rem;
       }
       .article-hero img {
-        height: 220px;
+        height: auto;
+        aspect-ratio: 16 / 9;
       }
       .article-hero-badge {
         position: static;
@@ -807,7 +812,8 @@ function createPageHtml(feat) {
     }
     @media (max-width: 480px) {
       .article-hero img {
-        height: 190px;
+        height: auto;
+        aspect-ratio: 4 / 3;
       }
     }
   </style>

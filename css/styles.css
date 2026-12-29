@@ -129,7 +129,7 @@
   /* 文字系統 */
   --text-main: #0f172a;
   --text-muted: #475569;
-  --text-subtle: #94a3b8;
+  --text-subtle: #64748b;
   --text-inverse: #ffffff;
 
   /* 邊框線條 */
@@ -1932,6 +1932,29 @@ button {
   width: 100%;
   height: 275px;
   min-height: 275px;
+}
+
+.spotlight-card[data-theme="learning_map"] .spotlight-img {
+  object-fit: contain;
+  background: #0f172a;
+}
+
+@media (max-width: 1100px) {
+  .spotlight-grid.bento-grid > .spotlight-card.bento-wide .spotlight-banner,
+  .spotlight-grid.bento-grid > .spotlight-card.bento-full .spotlight-banner,
+  .spotlight-card.bento-wide .spotlight-banner,
+  .spotlight-card.bento-full .spotlight-banner {
+    height: auto;
+    min-height: 220px;
+    aspect-ratio: 16 / 9;
+    max-height: 440px;
+  }
+  .spotlight-banner,
+  .pillar-media {
+    height: auto;
+    aspect-ratio: 16 / 10;
+    min-height: 200px;
+  }
 }
 
 .spotlight-card:hover {
@@ -5708,6 +5731,29 @@ mark.highlight {
   min-height: 275px;
 }
 
+.spotlight-card[data-theme="learning_map"] .spotlight-img {
+  object-fit: contain;
+  background: #0f172a;
+}
+
+@media (max-width: 1100px) {
+  .spotlight-grid.bento-grid > .spotlight-card.bento-wide .spotlight-banner,
+  .spotlight-grid.bento-grid > .spotlight-card.bento-full .spotlight-banner,
+  .spotlight-card.bento-wide .spotlight-banner,
+  .spotlight-card.bento-full .spotlight-banner {
+    height: auto;
+    min-height: 220px;
+    aspect-ratio: 16 / 9;
+    max-height: 440px;
+  }
+  .spotlight-banner,
+  .pillar-media {
+    height: auto;
+    aspect-ratio: 16 / 10;
+    min-height: 200px;
+  }
+}
+
 @media (max-width: 1200px) {
   .spotlight-grid.bento-grid > .spotlight-card {
     grid-column: span 6;
@@ -7838,6 +7884,9 @@ body.modal-open .quick-jump-dock {
 }
 
 @media (max-width: 1600px) {
+  footer, .site-footer {
+    padding-bottom: calc(2.5rem + 74px);
+  }
   .quick-jump-dock {
     right: auto;
     left: 50%;

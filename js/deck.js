@@ -98,12 +98,14 @@
         <button type="button" class="lightbox-btn" id="lbCloseBtn" aria-label="關閉放大檢視">✕ 關閉</button>
       </div>
     </div>
-    <button type="button" class="lightbox-nav-btn lightbox-nav-prev" id="lbPrevBtn" aria-label="上一張影像">‹</button>
     <div class="lightbox-stage" id="lbStage">
       <img class="lightbox-img" id="lbImg" src="" alt="">
     </div>
-    <button type="button" class="lightbox-nav-btn lightbox-nav-next" id="lbNextBtn" aria-label="下一張影像">›</button>
-    <div class="lightbox-caption" id="lbCaption"></div>
+    <div class="lightbox-bottombar">
+      <button type="button" class="lightbox-nav-btn lightbox-nav-prev" id="lbPrevBtn" aria-label="上一張影像">‹</button>
+      <div class="lightbox-caption" id="lbCaption"></div>
+      <button type="button" class="lightbox-nav-btn lightbox-nav-next" id="lbNextBtn" aria-label="下一張影像">›</button>
+    </div>
   `;
   document.body.appendChild(lightboxEl);
 
