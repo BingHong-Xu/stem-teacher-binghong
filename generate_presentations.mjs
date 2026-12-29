@@ -1830,7 +1830,7 @@ function buildSpotlightDeck(feat) {
               <div class="sl-gallery-3">
                 ${renderPhotoCard({ url: 'downloads/feature_photos/luzhunan_tour_01.jpg', caption: '🧱 蘆竹湳古厝實地走讀：紅磚三合院建築工藝踏查' })}
                 ${renderPhotoCard({ url: 'downloads/feature_photos/luzhunan_tour_03.jpg', caption: '💧 走讀聚落風水古井與常民永續水資源智慧' })}
-                ${renderPhotoCard({ url: 'downloads/feature_photos/luzhunan_tour_04.jpg', caption: '🏺 學生動手體驗傳統紅磚陶藝與剪黏工藝技法' })}
+                ${renderPhotoCard({ url: 'downloads/feature_photos/luzhunan_pottery_workshop.jpg', caption: '🏺 學生動手體驗傳統紅磚陶藝與剪黏工藝技法' }, { forceContain: true })}
               </div>
               <div class="sl-footer">
                 <span>對應專頁：special-international.html &amp; literary.html</span>
