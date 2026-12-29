@@ -842,18 +842,18 @@ function buildPillarDeck(p) {
     });
 
     addSlide(`
-          <section class="deck-slide" data-section="晨讀現場與專業認證" data-title="高師大 PAIR 指導、MSSR 晨讀現場與聊書典範認證">
+          <section class="deck-slide" data-section="晨讀現場與專業認證" data-title="「閱讀習慣運動」交流、MSSR 晨讀現場與聊書典範認證">
             <div class="sl-pad">
               <div class="sl-head">
                 <div>
                   <div class="sl-eyebrow">MSSR FIELD &amp; CERTIFICATION</div>
-                  <h2 class="sl-title">高師大 PAIR 蒞校指導 × MSSR 晨讀 × 聊書典範認證</h2>
+                  <h2 class="sl-title">「閱讀習慣運動」× MSSR 晨讀 × 聊書典範認證</h2>
                   <p class="sl-sub">以身教晨讀營造校園書香文化，獲中華明日閱讀協會認證並於 PAIR 第 16 屆正式發表</p>
                 </div>
                 <span class="sl-tag-pill">🏆 聊書典範 · PAIR 發表</span>
               </div>
               <div class="sl-gallery-3">
-                ${renderPhotoCard({ url: 'downloads/feature_photos/reading_nknu_pair_guidance_group.jpg', caption: '🎓 高師大方金雅教授團隊蒞臨永貞國小指導與 PAIR 合影' })}
+                ${renderPhotoCard({ url: 'downloads/feature_photos/reading_habit_movement_group.jpg', caption: '🎓「閱讀習慣運動」：方金雅教授、陳德懷教授與夥伴合影' }, { forceContain: true })}
                 ${renderPhotoCard({ url: 'downloads/feature_photos/reading_classroom_01.jpg', caption: '🌅 永貞國小全校身教式持續安靜晨讀 (MSSR) 專注現場' })}
                 ${renderPhotoCard({ url: 'downloads/attachments/3994245610_明日閱讀認證-聊書典範教師.png', caption: '🏅 中華明日閱讀協會頒發「聊書典範教師」認證證書' }, { forceContain: true })}
               </div>
@@ -864,9 +864,9 @@ function buildPillarDeck(p) {
             </div>
           </section>`, {
       section: '晨讀現場與專業認證',
-      title: '高師大 PAIR 指導、MSSR 晨讀現場與聊書典範認證',
-      summary: '呈現高師大方金雅教授團隊蒞校指導、MSSR 全班沉浸閱讀現場與聊書典範教師認證。',
-      readingText: '透過高師大 PAIR 團隊長期專業指導、班級常態化 MSSR 身教式安靜閱讀，獲得「聊書典範教師」與「2026 明日閱讀典範學校」雙重肯定。',
+      title: '「閱讀習慣運動」交流、MSSR 晨讀現場與聊書典範認證',
+      summary: '呈現「閱讀習慣運動」方金雅教授與陳德懷教授合影、MSSR 全班沉浸閱讀現場與聊書典範教師認證。',
+      readingText: '響應「閱讀習慣運動 — 以閱讀習慣取代手機育兒」，透過高師大方金雅教授與陳德懷教授等學者交流指引、班級常態化 MSSR 身教式安靜閱讀，獲得「聊書典範教師」與「2026 明日閱讀典範學校」雙重肯定。',
       notes: '結合大學學術輔導、班級晨讀日常與全國認證三大環節，展現閱讀推動的扎實深度。',
       links: [
         { label: '📖 開啟閱讀深耕專題簡報 ↗', url: 'slides-special-reading.html' },
