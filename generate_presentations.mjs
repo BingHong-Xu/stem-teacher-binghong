@@ -202,7 +202,7 @@ ${slidesHtml}
   </main>
 
   <div class="site-credit">
-    <a href="slides.html">🎬 20 頁全站總簡報</a> · <a href="index.html">徐秉鴻老師 數位典藏網</a>
+    <a href="slides.html">🎬 21 頁全站總簡報</a> · <a href="index.html">徐秉鴻老師 數位典藏網</a>
   </div>
 
   <div id="overviewOverlay" class="deck-overlay" role="dialog" aria-modal="true" aria-label="全部 ${total} 頁投影片總覽">
@@ -307,7 +307,7 @@ function buildPillarDeck(p) {
     notes: `本份簡報聚焦徐秉鴻老師「四大核心專區」中的【${p.title}】完整實踐脈絡，從核心定位、六大亮點、現場實景影像到原件檔案一次呈現。`,
     links: [
       { label: '🏠 返回四大核心專區', url: 'index.html#teaching-three-pillars' },
-      { label: '🎬 20 頁全站總簡報 ↗', url: 'slides.html' },
+      { label: '🎬 21 頁全站總簡報 ↗', url: 'slides.html' },
       ...(validDocs[0] ? [{ label: `📄 ${truncateText(validDocs[0].title, 26)}`, url: validDocs[0].url }] : [])
     ]
   });
@@ -894,7 +894,7 @@ function buildPillarDeck(p) {
     external: false
   });
   closingCards.push({
-    title: '🎬 切換至 20 頁全站總覽 HTML 簡報',
+    title: '🎬 切換至 21 頁全站總覽 HTML 簡報',
     desc: '一次飽覽 2026 傑出永續人物專輯、科探雙冠、TSSCI 期刊與 9 大計畫',
     url: 'slides.html',
     go: '全站簡報 ↗',
@@ -933,10 +933,10 @@ function buildPillarDeck(p) {
     title: `${p.title}專區｜原件檔案與延伸入口`,
     summary: `彙整【${p.title}】專區核心 PDF 原件與全站互動簡報直達書籤。`,
     readingText: closingCards.slice(0, 8).map(c => `${c.title}：${c.desc}`).join('\n'),
-    notes: `簡報尾聲可直接點選卡片開啟任一份原始 PDF 審查報告或教案簡報，亦可一鍵返回主站四大核心專區或 20 頁全站總簡報。`,
+    notes: `簡報尾聲可直接點選卡片開啟任一份原始 PDF 審查報告或教案簡報，亦可一鍵返回主站四大核心專區或 21 頁全站總簡報。`,
     links: [
       { label: '🏠 返回四大核心專區', url: 'index.html#teaching-three-pillars' },
-      { label: '🎬 20 頁全站總簡報 ↗', url: 'slides.html' },
+      { label: '🎬 21 頁全站總簡報 ↗', url: 'slides.html' },
       { label: '🗂️ 檢索 1,248 筆成果庫', url: 'index.html#portfolio-catalog' }
     ]
   });
@@ -1036,7 +1036,7 @@ function buildSpotlightDeck(feat) {
     links: [
       { label: `📄 返回本專題獨立專頁`, url: `special-${feat.id}.html` },
       { label: '🌟 返回 7 大旗艦專題總覽', url: 'index.html#teaching-spotlights' },
-      { label: '🎬 20 頁全站總簡報 ↗', url: 'slides.html' }
+      { label: '🎬 21 頁全站總簡報 ↗', url: 'slides.html' }
     ]
   });
 
@@ -1920,7 +1920,7 @@ function buildSpotlightDeck(feat) {
     external: false
   });
   closingCards.push({
-    title: '🎬 前往 20 頁全站總覽 HTML 簡報',
+    title: '🎬 前往 21 頁全站總覽 HTML 簡報',
     desc: '一次瀏覽徐秉鴻老師 2026 傑出永續人物與全站教學研究成果精華',
     url: 'slides.html',
     go: '全站簡報 ↗',
@@ -1963,7 +1963,7 @@ function buildSpotlightDeck(feat) {
     links: [
       { label: `${icon} 開啟本專題獨立專頁`, url: `special-${feat.id}.html` },
       { label: '🌟 返回 7 大旗艦專題', url: 'index.html#teaching-spotlights' },
-      { label: '🎬 20 頁全站總簡報 ↗', url: 'slides.html' }
+      { label: '🎬 21 頁全站總簡報 ↗', url: 'slides.html' }
     ]
   });
 

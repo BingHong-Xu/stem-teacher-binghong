@@ -1361,19 +1361,21 @@ html, body {
   z-index: 4;
   padding: 3px 9px;
   border-radius: 999px;
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(15, 23, 42, 0.76);
   color: #f8fafc;
   font-size: 11px;
   font-weight: 700;
   pointer-events: none;
   opacity: 0;
+  visibility: hidden;
   transform: translateY(-2px);
-  transition: opacity 0.18s ease, transform 0.18s ease;
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
 }
 
 .sl-photo-frame:hover .sl-zoom-hint,
 .sl-photo-frame:focus-within .sl-zoom-hint {
   opacity: 1;
+  visibility: visible;
   transform: translateY(0);
 }
 
@@ -2041,6 +2043,70 @@ html, body {
   font-weight: 800;
   color: var(--emerald);
   letter-spacing: 0.04em;
+}
+
+.notes-timer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.42rem 0.65rem;
+  border-radius: 10px;
+  background: var(--panel-soft);
+  border: 1px solid var(--rule);
+}
+
+.notes-timer-display {
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: 0.03em;
+}
+
+.notes-timer-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.notes-timer-btn {
+  min-height: 28px;
+  padding: 0.18rem 0.58rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease;
+}
+
+.notes-timer-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.notes-timer-btn.is-running {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+}
+
+.sl-step-weight {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--panel-soft);
+  border: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--ink);
+  vertical-align: middle;
 }
 
 .notes-title {

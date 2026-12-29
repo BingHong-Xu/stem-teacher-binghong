@@ -194,6 +194,81 @@
     if (lightboxIndex < lightboxItems.length - 1) { lightboxIndex += 1; renderLightboxItem(); }
   });
 
+  // Mobile horizontal swipe inside Lightbox when not zoomed
+  let lbTouchX = 0;
+  let lbTouchY = 0;
+  lbStage.addEventListener('touchstart', (e) => {
+    if (!lightboxOpen || lightboxZoomed || !e.touches || !e.touches[0]) return;
+    lbTouchX = e.touches[0].clientX;
+    lbTouchY = e.touches[0].clientY;
+  }, { passive: true });
+  lbStage.addEventListener('touchend', (e) => {
+    if (!lightboxOpen || lightboxZoomed || !e.changedTouches || !e.changedTouches[0]) return;
+    const dx = e.changedTouches[0].clientX - lbTouchX;
+    const dy = e.changedTouches[0].clientY - lbTouchY;
+    if (Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy)) {
+      if (dx < 0 && lightboxIndex < lightboxItems.length - 1) {
+        lightboxIndex += 1;
+        renderLightboxItem();
+      } else if (dx > 0 && lightboxIndex > 0) {
+        lightboxIndex -= 1;
+        renderLightboxItem();
+      }
+    }
+  }, { passive: true });
+
+  // Inject compact Presentation Stopwatch inside Speaker Notes Panel
+  if (notesPanel && !notesPanel.querySelector('.notes-timer-bar')) {
+    const timerBar = document.createElement('div');
+    timerBar.className = 'notes-timer-bar';
+    timerBar.innerHTML = `
+      <span class="notes-timer-display" id="notesTimerDisplay" title="簡報計時器">⏱️ 00:00</span>
+      <div class="notes-timer-actions">
+        <button type="button" class="notes-timer-btn" id="notesTimerToggle">開始計時</button>
+        <button type="button" class="notes-timer-btn" id="notesTimerReset">歸零</button>
+      </div>
+    `;
+    const head = notesPanel.querySelector('.notes-head');
+    if (head && head.nextSibling) notesPanel.insertBefore(timerBar, head.nextSibling);
+    else notesPanel.appendChild(timerBar);
+
+    let elapsedSec = 0;
+    let timerId = null;
+    const displayEl = timerBar.querySelector('#notesTimerDisplay');
+    const toggleBtn = timerBar.querySelector('#notesTimerToggle');
+    const resetBtn = timerBar.querySelector('#notesTimerReset');
+
+    const renderTimer = () => {
+      const m = String(Math.floor(elapsedSec / 60)).padStart(2, '0');
+      const s = String(elapsedSec % 60).padStart(2, '0');
+      displayEl.textContent = `⏱️ ${m}:${s}`;
+    };
+
+    toggleBtn.addEventListener('click', () => {
+      if (timerId) {
+        clearInterval(timerId);
+        timerId = null;
+        toggleBtn.textContent = '繼續';
+        toggleBtn.classList.remove('is-running');
+      } else {
+        timerId = setInterval(() => {
+          elapsedSec += 1;
+          renderTimer();
+        }, 1000);
+        toggleBtn.textContent = '暫停';
+        toggleBtn.classList.add('is-running');
+      }
+    });
+
+    resetBtn.addEventListener('click', () => {
+      if (timerId) { clearInterval(timerId); timerId = null; }
+      elapsedSec = 0;
+      toggleBtn.textContent = '開始計時';
+      toggleBtn.classList.remove('is-running');
+      renderTimer();
+    });
+  }
+
   // Wire click-to-zoom affordance on all slide photos
   slides.forEach((sl) => {
     const imgs = Array.from(sl.querySelectorAll('.sl-photo-frame img, .sl-inline-cert img'));
@@ -264,7 +339,7 @@
     chapterBar.innerHTML = chapters.map((ch, cIdx) => {
       const num = String(ch.startIdx + 1).padStart(2, '0');
       const label = shortChapterLabel(ch.section);
-      return `<button type="button" class="chapter-pill" data-ch-idx="${ch.startIdx}" data-ch-pos="${cIdx}" title="跳至第 ${num} 頁：${escapeHtml(ch.section)}">${num} ${escapeHtml(label)}</button>`;
+      return `<button type="button" class="chapter-pill" data-ch-idx="${ch.startIdx}" data-ch-pos="${cIdx}" data-ch-sec="${escapeHtml(ch.section)}" title="跳至第 ${num} 頁：${escapeHtml(ch.section)}">${num} ${escapeHtml(label)}</button>`;
     }).join('');
     chapterBar.querySelectorAll('.chapter-pill').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -516,12 +591,10 @@
     if (prevBtn) prevBtn.disabled = clamped === 0;
     if (nextBtn) nextBtn.disabled = clamped === total - 1;
 
-    // Highlight active chapter pill & scroll into view inside chapter bar
+    // Highlight active chapter pill by exact section match (handles non-contiguous sections like Slide 13!)
     if (chapterBar) {
-      chapterBar.querySelectorAll('.chapter-pill').forEach((pill, pIdx) => {
-        const start = chapters[pIdx] ? chapters[pIdx].startIdx : 0;
-        const nextStart = chapters[pIdx + 1] ? chapters[pIdx + 1].startIdx : total;
-        const active = clamped >= start && clamped < nextStart;
+      chapterBar.querySelectorAll('.chapter-pill').forEach((pill) => {
+        const active = pill.dataset.chSec === secName;
         pill.classList.toggle('is-active', active);
         if (active) {
           pill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
