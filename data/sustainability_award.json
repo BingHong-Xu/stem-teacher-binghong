@@ -117,7 +117,7 @@
     "dimensionsCount": 5,
     "evidenceCount": 99,
     "albumsCount": 96,
-    "galleryFilesCount": 865,
+    "galleryFilesCount": 866,
     "awardsCount": 17,
     "sdgsCount": 17
   },
@@ -2837,7 +2837,7 @@
       "code": "05",
       "name": "學生展能與校園活動",
       "sectionId": 900011,
-      "sectionTitle": "🏅 永續相簿 05：學生展能與校園活動（18場全人展能・155檔）",
+      "sectionTitle": "🏅 永續相簿 05：學生展能與校園活動（18場全人展能・156檔）",
       "defaultSdgs": [
         "SDG 3",
         "SDG 4",
@@ -14434,10 +14434,10 @@
       "title": "2026台灣傑出永續教育人物獎｜官方榜單、工商時報全版專刊與典禮高畫質攝影",
       "dateLabel": "2026/12/19–24",
       "createdAt": "2026-12-25T16:00:00.000Z",
-      "photoCount": 9,
+      "photoCount": 10,
       "screenshotCount": 0,
       "otherCount": 0,
-      "totalCount": 9,
+      "totalCount": 10,
       "coverImage": "downloads/sustainability_award/official_2026/official_winner_poster.jpg",
       "sdgs": [
         "SDG 4",
@@ -14544,6 +14544,17 @@
           "isRaw": false,
           "fileSize": 386521,
           "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#09 TAISE × Wistron 2026 台灣傑出永續教育人物獎 官方放榜日程公告（12/19 官網公告・工商時報）"
+        },
+        {
+          "id": 4100000100,
+          "index": 10,
+          "fileName": "official_ballroom_panorama.jpg",
+          "localFile": "downloads/sustainability_award/official_2026/official_ballroom_panorama.jpg",
+          "previewImage": "downloads/sustainability_award/official_2026/official_ballroom_panorama.jpg",
+          "isScreenshot": false,
+          "isRaw": false,
+          "fileSize": 622245,
+          "headline": "【2026台灣傑出永續教育人物獎・官方典藏】#10 2026 台灣永續教育研討會暨頒獎典禮 全場貴賓與獲獎者大合影（香格里拉台北遠東國際大飯店）"
         }
       ]
     },

@@ -98,7 +98,7 @@ binghong-teaching-portfolio/
 │
 └── downloads/
     ├── sustainability_award/      # 5 份官方審查 PDF、4 張形象照、99 項佐證高清圖片 (113 張)
-    ├── sdgs_gallery/              # 5 大主題共 96 個活動相簿資料夾（865 張現場照片與 FB 截圖）
+    ├── sdgs_gallery/              # 5 大主題共 96 個活動相簿資料夾（866 張現場照片與 FB 截圖）
     ├── attachments/               # 歷年證書、獎狀、教案 PDF 與高畫質原件
     ├── feature_photos/            # 教學專題精選實況照片
     └── site_assets/               # 網站靜態視覺資產
